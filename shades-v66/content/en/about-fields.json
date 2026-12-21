@@ -1,0 +1,272 @@
+{
+  "route": "about",
+  "lang": "en",
+  "template": "about",
+  "page_type": "about",
+  "title": "About Shades Beach | Shades Beach",
+  "description": "The first beach club in Saudi Arabia, on the shores of Durrat Al Arous near Jeddah.",
+  "body_class": [],
+  "html_class": [
+    "gf"
+  ],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "About Shades",
+      "label": "hero hero-sub acc-day · p · About Shades"
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "A different",
+      "label": "hero hero-sub acc-day · span · A different"
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "shade of Jeddah.",
+      "label": "hero hero-sub acc-day · span · shade of Jeddah."
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "Location",
+      "label": "sec · p · Location"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "On the shores of Durrat Al Arous",
+      "label": "sec · h2 · On the shores of Durrat Al Arous"
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "A short drive north of Jeddah, on the Red Sea. Come for the day or stay the night.",
+      "label": "sec · p · A short drive north of Jeddah, on the Red Sea"
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "Concept",
+      "label": "sec · p · Concept"
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": "The first beach club in Saudi Arabia",
+      "label": "sec · h2 · The first beach club in Saudi Arabia"
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "A spacious, family-friendly destination with an all-inclusive beachside experience: premium service, comfort and privacy.",
+      "label": "sec · p · A spacious, family-friendly destination with "
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "How it works",
+      "label": "sec · p · How it works"
+    },
+    {
+      "name": "shades_text_11",
+      "kind": "t",
+      "default": "Members and filtered daily access",
+      "label": "sec · h2 · Members and filtered daily access"
+    },
+    {
+      "name": "shades_text_12",
+      "kind": "t",
+      "default": "Shades operates through memberships and carefully filtered daily access, so every guest fits the atmosphere of the club.",
+      "label": "sec · p · Shades operates through memberships and caref"
+    },
+    {
+      "name": "shades_text_13",
+      "kind": "t",
+      "default": "Entertainment",
+      "label": "sec · p · Entertainment"
+    },
+    {
+      "name": "shades_text_14",
+      "kind": "t",
+      "default": "Something on, all year",
+      "label": "sec · h2 · Something on, all year"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "Weekly activations and performances keep the club alive across the seasons.",
+      "label": "sec · p · Weekly activations and performances keep the "
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "Find us",
+      "label": "sec sec-sand · p · Find us"
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "Durrat Al Arous.",
+      "label": "sec sec-sand · h2 · Durrat Al Arous."
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "Durrat Al Arous, Jeddah, Saudi Arabia",
+      "label": "sec sec-sand · p · Durrat Al Arous, Jeddah, Saudi Arabia"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "Monday to Saturday",
+      "label": "sec sec-sand · span · Monday to Saturday"
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "9:00 AM to 12:00 AM",
+      "label": "sec sec-sand · b · 9:00 AM to 12:00 AM"
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "Sunday",
+      "label": "sec sec-sand · span · Sunday"
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "Closed",
+      "label": "sec sec-sand · b · Closed"
+    },
+    {
+      "name": "shades_text_23",
+      "kind": "t",
+      "default": "Customer service",
+      "label": "sec sec-sand · span · Customer service"
+    },
+    {
+      "name": "shades_text_24",
+      "kind": "t",
+      "default": "Wednesday to Saturday, 9 AM to 5 PM",
+      "label": "sec sec-sand · b · Wednesday to Saturday, 9 AM to 5 PM"
+    },
+    {
+      "name": "shades_text_25",
+      "kind": "t",
+      "default": "Get directions",
+      "label": "sec sec-sand · span · Get directions"
+    },
+    {
+      "name": "shades_text_26",
+      "kind": "t",
+      "default": "Contact",
+      "label": "sec sec-sand · span · Contact"
+    },
+    {
+      "name": "shades_text_27",
+      "kind": "t",
+      "default": "Shades Beach",
+      "label": "sec sec-sand · b · Shades Beach"
+    },
+    {
+      "name": "shades_text_28",
+      "kind": "t",
+      "default": "Durrat Al Arous, Jeddah, Saudi Arabia",
+      "label": "sec sec-sand · div · Durrat Al Arous, Jeddah, Saudi Arabia"
+    },
+    {
+      "name": "shades_text_29",
+      "kind": "t",
+      "default": "The weekend",
+      "label": "cta · h2 · The weekend"
+    },
+    {
+      "name": "shades_text_30",
+      "kind": "t",
+      "default": "starts here.",
+      "label": "cta · h2 · starts here."
+    },
+    {
+      "name": "shades_text_31",
+      "kind": "t",
+      "default": "Book a day",
+      "label": "cta · span · Book a day"
+    },
+    {
+      "name": "shades_text_32",
+      "kind": "t",
+      "default": "Explore memberships",
+      "label": "cta · span · Explore memberships"
+    },
+    {
+      "name": "shades_image_1",
+      "kind": "i",
+      "default": "{{asset}}/img/about-wide-1200.webp",
+      "label": "Image · The walkway to the restaurant at Shades Beach"
+    },
+    {
+      "name": "shades_image_2",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06503-1200.webp",
+      "label": "Image · On the shores of Durrat Al Arous"
+    },
+    {
+      "name": "shades_image_3",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06471-1200.webp",
+      "label": "Image · The first beach club in Saudi Arabia"
+    },
+    {
+      "name": "shades_image_4",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06440-1200.webp",
+      "label": "Image · Members and filtered daily access"
+    },
+    {
+      "name": "shades_image_5",
+      "kind": "i",
+      "default": "{{asset}}/img/t-2300-1200.webp",
+      "label": "Image · Something on, all year"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "https://www.google.com/maps/search/?api=1&query=Shades+Beach+Durrat+Al+Arous",
+      "label": "Link · {{t:shades_text_25}}"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "{{route:en:contact}}",
+      "label": "Link · {{t:shades_text_26}}"
+    },
+    {
+      "name": "shades_image_6",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06543-1200.webp",
+      "label": "Image · The entrance at dusk"
+    },
+    {
+      "name": "shades_image_7",
+      "kind": "i",
+      "default": "{{asset}}/img/hero-day-1200.webp",
+      "label": "Image · Page image"
+    },
+    {
+      "name": "shades_link_3",
+      "kind": "u",
+      "default": "{{route:en:visit}}",
+      "label": "Link · {{t:shades_text_31}}"
+    },
+    {
+      "name": "shades_link_4",
+      "kind": "u",
+      "default": "{{route:en:memberships}}",
+      "label": "Link · {{t:shades_text_32}}"
+    }
+  ]
+}

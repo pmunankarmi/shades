@@ -1,0 +1,324 @@
+{
+  "route": "refund-policy",
+  "lang": "ar",
+  "template": "refund-policy",
+  "page_type": "",
+  "title": "سياسة الإلغاء واسترداد المبالغ | شيدز بيتش",
+  "description": "شيدز بيتش نادٍ شاطئي راقٍ في درة العروس بالقرب من جدة. اكتشف التذاكر اليومية والفندق والشاليهات والتخييم الفاخر وباقات العضوية.",
+  "body_class": [],
+  "html_class": [],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "السياسات",
+      "label": "sec wheel-sec · p · السياسات"
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "سياسة الإلغاء واسترداد المبالغ",
+      "label": "sec wheel-sec · h1 · سياسة الإلغاء واسترداد المبالغ"
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "فيما يلي السياسة كما نشرتها شيدز بيتش. لطلب استرداد مبلغ، أرسل تفاصيل حجزك إلى فريق خدمة العملاء.",
+      "label": "sec wheel-sec · p · فيما يلي السياسة كما نشرتها شيدز بيتش. لطلب ا"
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "الشروط والأحكام",
+      "label": "sec wheel-sec · a · الشروط والأحكام"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "سياسة الإلغاء واسترداد المبالغ",
+      "label": "sec wheel-sec · a · سياسة الإلغاء واسترداد المبالغ"
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "سياسة الخصوصية",
+      "label": "sec wheel-sec · a · سياسة الخصوصية"
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "1. سياسة عامة للإلغاء والاسترداد",
+      "label": "sec wheel-sec · h2 · 1. سياسة عامة للإلغاء والاسترداد"
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": "تخضع طلبات الإلغاء والاسترداد للشروط المحددة للخدمات التي قمت بحجزها. نأمل منكم مراجعة ما يلي:",
+      "label": "sec wheel-sec · p · تخضع طلبات الإلغاء والاسترداد للشروط المحددة "
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "أ. خدمات الأنشطة الشاطئية",
+      "label": "sec wheel-sec · h3 · أ. خدمات الأنشطة الشاطئية"
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "الإلغاء من قِبَل الضيف:",
+      "label": "sec wheel-sec · strong · الإلغاء من قِبَل الضيف:"
+    },
+    {
+      "name": "shades_text_11",
+      "kind": "t",
+      "default": "لا يحق للضيف استرداد المبالغ المدفوعة تحت أي ظرف من الظروف. ولكن، يمكن إعادة جدولة النشاط بعد التحقق من توفر المواعيد.",
+      "label": "sec wheel-sec · p · لا يحق للضيف استرداد المبالغ المدفوعة تحت أي "
+    },
+    {
+      "name": "shades_text_12",
+      "kind": "t",
+      "default": "الإلغاء من قِبَل شاطئ الظلال:",
+      "label": "sec wheel-sec · strong · الإلغاء من قِبَل شاطئ الظلال:"
+    },
+    {
+      "name": "shades_text_13",
+      "kind": "t",
+      "default": "في حال قمنا بإلغاء النشاط بسبب ظروف الطقس، أو مخاوف تتعلق بالسلامة، أو ظروف خارجة عن إرادتنا، سيتم منح الضيف خيار إعادة الجدولة أو استرداد كامل المبلغ بناءً على مراجعة منتجع شاطئ الظلال.",
+      "label": "sec wheel-sec · p · في حال قمنا بإلغاء النشاط بسبب ظروف الطقس، أو"
+    },
+    {
+      "name": "shades_text_14",
+      "kind": "t",
+      "default": "ب. خدمات المنتجع (الإقامة)",
+      "label": "sec wheel-sec · h3 · ب. خدمات المنتجع (الإقامة)"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "الاسترداد عند الإلغاء:",
+      "label": "sec wheel-sec · strong · الاسترداد عند الإلغاء:"
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "لا يحق للضيوف استرداد المبالغ المدفوعة تحت أي ظرف من الظروف ما لم يتم إخطار شاطئ الظلال قبل 24 ساعة من تاريخ الحجز، وسيعتمد مبلغ الاسترداد على دراسة إدارة شاطئ الظلال للموضوع المعني. وبالإضافة إلى ذلك، يمكن توفير إعادة الجدولة على أساس التوافر.",
+      "label": "sec wheel-sec · p · لا يحق للضيوف استرداد المبالغ المدفوعة تحت أي"
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "سياسة عدم الحضور:",
+      "label": "sec wheel-sec · strong · سياسة عدم الحضور:"
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "ستتم مراجعة الطلب بموجب إجراءات إدارة شاطئ الظلال.",
+      "label": "sec wheel-sec · p · ستتم مراجعة الطلب بموجب إجراءات إدارة شاطئ ال"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "ج. الفعاليات الترفيهية",
+      "label": "sec wheel-sec · h3 · ج. الفعاليات الترفيهية"
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "التذاكر الخاصة بالفعاليات الترفيهية غير قابلة للاسترداد إلا في الحالات التالية:",
+      "label": "sec wheel-sec · strong · التذاكر الخاصة بالفعاليات الترفيهية غير قابلة"
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "إذا تم إلغاء أو إعادة جدولة الفعالية من قبل شاطئ الظلال.",
+      "label": "sec wheel-sec · p · إذا تم إلغاء أو إعادة جدولة الفعالية من قبل ش"
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "في هذه الحالة، سيتم تقديم خيارات استرداد المبلغ أو إعادة الجدولة.",
+      "label": "sec wheel-sec · p · في هذه الحالة، سيتم تقديم خيارات استرداد المب"
+    },
+    {
+      "name": "shades_text_23",
+      "kind": "t",
+      "default": "2. معالجة طلبات الاسترداد",
+      "label": "sec wheel-sec · h2 · 2. معالجة طلبات الاسترداد"
+    },
+    {
+      "name": "shades_text_24",
+      "kind": "t",
+      "default": "تتم معالجة طلبات الاسترداد من خلال طريقة الدفع الأصلية خلال مدة تتراوح بين 7 إلى 14 أيام عمل من تاريخ الموافقة.",
+      "label": "sec wheel-sec · li · تتم معالجة طلبات الاسترداد من خلال طريقة الدف"
+    },
+    {
+      "name": "shades_text_25",
+      "kind": "t",
+      "default": "في حالة المعاملات الدولية، قد تتطلب عملية الاسترداد وقتًا إضافيًا بناءً على سياسات المؤسسة المالية المعنية.",
+      "label": "sec wheel-sec · li · في حالة المعاملات الدولية، قد تتطلب عملية الا"
+    },
+    {
+      "name": "shades_text_26",
+      "kind": "t",
+      "default": "3. تعديلات الحجز",
+      "label": "sec wheel-sec · h2 · 3. تعديلات الحجز"
+    },
+    {
+      "name": "shades_text_27",
+      "kind": "t",
+      "default": "يمكن للضيوف طلب تعديلات على حجوزاتهم (مثل إعادة جدولة نشاط أو تغيير تواريخ الإقامة) بناءً على توفر المواعيد.",
+      "label": "sec wheel-sec · li · يمكن للضيوف طلب تعديلات على حجوزاتهم (مثل إعا"
+    },
+    {
+      "name": "shades_text_28",
+      "kind": "t",
+      "default": "يجب تقديم طلبات التعديلات قبل 24 ساعة على الأقل من موعد الخدمة المحدد.",
+      "label": "sec wheel-sec · li · يجب تقديم طلبات التعديلات قبل 24 ساعة على الأ"
+    },
+    {
+      "name": "shades_text_29",
+      "kind": "t",
+      "default": "قد يتم فرض رسوم إضافية بناءً على التعديلات المطلوبة.",
+      "label": "sec wheel-sec · li · قد يتم فرض رسوم إضافية بناءً على التعديلات ال"
+    },
+    {
+      "name": "shades_text_30",
+      "kind": "t",
+      "default": "4. الحالات الاستثنائية",
+      "label": "sec wheel-sec · h2 · 4. الحالات الاستثنائية"
+    },
+    {
+      "name": "shades_text_31",
+      "kind": "t",
+      "default": "في الحالات الاستثنائية (مثل الكوارث الطبيعية، أو القيود المفروضة من قبل الحكومة، أو حالات القوة القاهرة)، قد يتم تعديل شروط الاسترداد بناءً على تقدير الإدارة ووفقًا للقوانين السعودية.",
+      "label": "sec wheel-sec · p · في الحالات الاستثنائية (مثل الكوارث الطبيعية،"
+    },
+    {
+      "name": "shades_text_32",
+      "kind": "t",
+      "default": "5. الاتصال بنا لطلبات الاسترداد أو الإلغاء",
+      "label": "sec wheel-sec · h2 · 5. الاتصال بنا لطلبات الاسترداد أو الإلغاء"
+    },
+    {
+      "name": "shades_text_33",
+      "kind": "t",
+      "default": "للطلبات المتعلقة بالإلغاء أو الاسترداد، نأمل منكم التواصل مع فريق خدمة العملاء لدينا:",
+      "label": "sec wheel-sec · p · للطلبات المتعلقة بالإلغاء أو الاسترداد، نأمل "
+    },
+    {
+      "name": "shades_text_34",
+      "kind": "t",
+      "default": "البريد الإلكتروني:",
+      "label": "sec wheel-sec · li · البريد الإلكتروني:"
+    },
+    {
+      "name": "shades_text_35",
+      "kind": "t",
+      "default": "INFO@SHADESBEACH.COM",
+      "label": "sec wheel-sec · bdi · INFO@SHADESBEACH.COM"
+    },
+    {
+      "name": "shades_text_36",
+      "kind": "t",
+      "default": "الهاتف:",
+      "label": "sec wheel-sec · li · الهاتف:"
+    },
+    {
+      "name": "shades_text_37",
+      "kind": "t",
+      "default": "+966 549028080",
+      "label": "sec wheel-sec · bdi · +966 549028080"
+    },
+    {
+      "name": "shades_text_38",
+      "kind": "t",
+      "default": "و",
+      "label": "sec wheel-sec · li · و"
+    },
+    {
+      "name": "shades_text_39",
+      "kind": "t",
+      "default": "+966 563834496",
+      "label": "sec wheel-sec · bdi · +966 563834496"
+    },
+    {
+      "name": "shades_text_40",
+      "kind": "t",
+      "default": "ساعات العمل: من الأربعاء إلى السبت، من الساعة 9 صباحًا إلى الساعة 5 مساءً",
+      "label": "sec wheel-sec · li · ساعات العمل: من الأربعاء إلى السبت، من الساعة"
+    },
+    {
+      "name": "shades_text_41",
+      "kind": "t",
+      "default": "نأمل منكم تقديم تفاصيل الحجز (مثل رقم الحجز، تاريخ النشاط/الفعالية) لتسهيل عملية المعالجة.",
+      "label": "sec wheel-sec · li · نأمل منكم تقديم تفاصيل الحجز (مثل رقم الحجز، "
+    },
+    {
+      "name": "shades_text_42",
+      "kind": "t",
+      "default": "نقدر ثقتكم بشاطئ الظلال ونؤكد لكم ضمان رضاكم مع الامتثال الكامل للقوانين واللوائح المحلية.",
+      "label": "sec wheel-sec · p · نقدر ثقتكم بشاطئ الظلال ونؤكد لكم ضمان رضاكم "
+    },
+    {
+      "name": "shades_text_43",
+      "kind": "t",
+      "default": "تنزيل السياسة (PDF)",
+      "label": "sec wheel-sec · span · تنزيل السياسة (PDF)"
+    },
+    {
+      "name": "shades_text_44",
+      "kind": "t",
+      "default": "للاستفسار، تواصل معنا",
+      "label": "sec wheel-sec · p · للاستفسار، تواصل معنا"
+    },
+    {
+      "name": "shades_text_45",
+      "kind": "t",
+      "default": "info@shadesbeach.com",
+      "label": "sec wheel-sec · span · info@shadesbeach.com"
+    },
+    {
+      "name": "shades_text_46",
+      "kind": "t",
+      "default": "·",
+      "label": "sec wheel-sec · p · ·"
+    },
+    {
+      "name": "shades_text_47",
+      "kind": "t",
+      "default": "+966 54 902 8080",
+      "label": "sec wheel-sec · a · +966 54 902 8080"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "{{route:ar:terms}}",
+      "label": "Link · {{t:shades_text_4}}"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "{{route:ar:refund-policy}}",
+      "label": "Link · {{t:shades_text_5}}"
+    },
+    {
+      "name": "shades_link_3",
+      "kind": "u",
+      "default": "{{route:ar:privacy}}",
+      "label": "Link · {{t:shades_text_6}}"
+    },
+    {
+      "name": "shades_link_4",
+      "kind": "u",
+      "default": "{{asset}}/policies/sbcancel.pdf",
+      "label": "Link · {{t:shades_text_43}}"
+    },
+    {
+      "name": "shades_link_5",
+      "kind": "u",
+      "default": "tel:+966549028080",
+      "label": "Link · {{t:shades_text_47}}"
+    }
+  ]
+}

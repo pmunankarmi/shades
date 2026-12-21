@@ -1,0 +1,20 @@
+{
+  "route": "book/stay",
+  "lang": "ar",
+  "template": "book-stay",
+  "page_type": "stay",
+  "title": "احجز إقامتك | شيدز بيتش",
+  "description": "شيدز بيتش نادٍ شاطئي راقٍ في درة العروس بالقرب من جدة. اكتشف التذاكر اليومية والفندق والشاليهات والتخييم الفاخر وباقات العضوية.",
+  "body_class": [
+    "no-mobcta"
+  ],
+  "html_class": [],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "احجز إقامتك",
+      "label": "sec-tight wheel-sec · p · احجز إقامتك"
+    }
+  ]
+}

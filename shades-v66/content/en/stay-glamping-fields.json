@@ -1,0 +1,290 @@
+{
+  "route": "stay/glamping",
+  "lang": "en",
+  "template": "stay-glamping",
+  "page_type": "stay",
+  "title": "Glamping Pods | Shades Beach",
+  "description": "Glamping Pods at Shades Beach, Durrat Al Arous: rates, open dates and booking.",
+  "body_class": [],
+  "html_class": [
+    "gf"
+  ],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "Sleep closer",
+      "label": "sec-tight wheel-sec · h2 · Sleep closer"
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "to the sea.",
+      "label": "sec-tight wheel-sec · h2 · to the sea."
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "Arched pods on the lawn, a few steps from the water. Fall asleep to the sea and wake up in it.",
+      "label": "sec-tight wheel-sec · p · Arched pods on the lawn, a few steps from the"
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "1 bedroom",
+      "label": "sec-tight wheel-sec · span · 1 bedroom"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "Up to 2 guests",
+      "label": "sec-tight wheel-sec · span · Up to 2 guests"
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "Amenities: to be supplied by Shades",
+      "label": "sec-tight wheel-sec · span · Amenities: to be supplied by Shades"
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "How it works",
+      "label": "sec-tight wheel-sec · h3 · How it works"
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": "Check-in Monday to Friday, up to 14 nights.",
+      "label": "sec-tight wheel-sec · span · Check-in Monday to Friday, up to 14 nights."
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "Up to 2 guests per reservation.",
+      "label": "sec-tight wheel-sec · span · Up to 2 guests per reservation."
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "Confirmation and quote by email; payment within 24 hours.",
+      "label": "sec-tight wheel-sec · span · Confirmation and quote by email; payment with"
+    },
+    {
+      "name": "shades_text_11",
+      "kind": "t",
+      "default": "SAR 500 cash deposit on arrival.",
+      "label": "sec-tight wheel-sec · span · SAR 500 cash deposit on arrival."
+    },
+    {
+      "name": "shades_text_12",
+      "kind": "t",
+      "default": "Nightly rates",
+      "label": "sec-tight wheel-sec · h3 · Nightly rates"
+    },
+    {
+      "name": "shades_text_13",
+      "kind": "t",
+      "default": "Check-in night",
+      "label": "sec-tight wheel-sec · th · Check-in night"
+    },
+    {
+      "name": "shades_text_14",
+      "kind": "t",
+      "default": "Per night",
+      "label": "sec-tight wheel-sec · th · Per night"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "Monday to Wednesday",
+      "label": "sec-tight wheel-sec · td · Monday to Wednesday"
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "SAR 1,150",
+      "label": "sec-tight wheel-sec · td · SAR 1,150"
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "Thursday",
+      "label": "sec-tight wheel-sec · td · Thursday"
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "SAR 1,350",
+      "label": "sec-tight wheel-sec · td · SAR 1,350"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "Friday",
+      "label": "sec-tight wheel-sec · td · Friday"
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "SAR 1,750",
+      "label": "sec-tight wheel-sec · td · SAR 1,750"
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "Incl. 15% VAT and 2.5% municipality fee. No check-in Saturday or Sunday.",
+      "label": "sec-tight wheel-sec · p · Incl. 15% VAT and 2.5% municipality fee. No c"
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "Open dates",
+      "label": "sec-tight wheel-sec · h3 · Open dates"
+    },
+    {
+      "name": "shades_text_23",
+      "kind": "t",
+      "default": "Glamping Pods",
+      "label": "sec-tight wheel-sec · h3 · Glamping Pods"
+    },
+    {
+      "name": "shades_text_24",
+      "kind": "t",
+      "default": "From SAR 1,150",
+      "label": "sec-tight wheel-sec · b · From SAR 1,150"
+    },
+    {
+      "name": "shades_text_25",
+      "kind": "t",
+      "default": "/ night",
+      "label": "sec-tight wheel-sec · span · / night"
+    },
+    {
+      "name": "shades_text_26",
+      "kind": "t",
+      "default": "Book this stay",
+      "label": "sec-tight wheel-sec · span · Book this stay"
+    },
+    {
+      "name": "shades_text_27",
+      "kind": "t",
+      "default": "Includes VAT and fees. Nothing is charged online.",
+      "label": "sec-tight wheel-sec · p · Includes VAT and fees. Nothing is charged onl"
+    },
+    {
+      "name": "shades_text_28",
+      "kind": "t",
+      "default": "Policies",
+      "label": "sec-tight wheel-sec · a · Policies"
+    },
+    {
+      "name": "shades_text_29",
+      "kind": "t",
+      "default": "Other ways to stay",
+      "label": "sec-tight sec-sand · p · Other ways to stay"
+    },
+    {
+      "name": "shades_text_30",
+      "kind": "t",
+      "default": "Or try this.",
+      "label": "sec-tight sec-sand · h2 · Or try this."
+    },
+    {
+      "name": "shades_text_31",
+      "kind": "t",
+      "default": "Single-Bedroom Chalet",
+      "label": "sec-tight sec-sand · h3 · Single-Bedroom Chalet"
+    },
+    {
+      "name": "shades_text_32",
+      "kind": "t",
+      "default": "From SAR 1,700 / night",
+      "label": "sec-tight sec-sand · span · From SAR 1,700 / night"
+    },
+    {
+      "name": "shades_text_33",
+      "kind": "t",
+      "default": "Double Room",
+      "label": "sec-tight sec-sand · h3 · Double Room"
+    },
+    {
+      "name": "shades_text_34",
+      "kind": "t",
+      "default": "See the room",
+      "label": "sec-tight sec-sand · span · See the room"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06525-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_1",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06525-1200.webp",
+      "label": "Image · Glamping Pods"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "{{asset}}/img/glamping-int-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_2",
+      "kind": "i",
+      "default": "{{asset}}/img/glamping-int-1200.webp",
+      "label": "Image · Glamping Pods"
+    },
+    {
+      "name": "shades_link_3",
+      "kind": "u",
+      "default": "{{asset}}/img/glamping-ext-morning-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_3",
+      "kind": "i",
+      "default": "{{asset}}/img/glamping-ext-morning-1200.webp",
+      "label": "Image · Glamping Pods"
+    },
+    {
+      "name": "shades_link_4",
+      "kind": "u",
+      "default": "{{route:en:book/stay}}?type=glamp-1",
+      "label": "Link · {{t:shades_text_26}}"
+    },
+    {
+      "name": "shades_link_5",
+      "kind": "u",
+      "default": "{{route:en:refund-policy}}",
+      "label": "Link · {{t:shades_text_28}}"
+    },
+    {
+      "name": "shades_link_6",
+      "kind": "u",
+      "default": "{{route:en:stay/chalets/single-bedroom}}",
+      "label": "Link · {{t:shades_text_31}} {{t:shades_text_32}"
+    },
+    {
+      "name": "shades_image_4",
+      "kind": "i",
+      "default": "{{asset}}/img/card-chalets-1200.webp",
+      "label": "Image · Single-Bedroom Chalet"
+    },
+    {
+      "name": "shades_link_7",
+      "kind": "u",
+      "default": "{{route:en:stay/hotel/double-room}}",
+      "label": "Link · {{t:shades_text_33}} {{t:shades_text_34}"
+    },
+    {
+      "name": "shades_image_5",
+      "kind": "i",
+      "default": "{{asset}}/img/hotel-double-1200.webp",
+      "label": "Image · Double Room"
+    }
+  ]
+}

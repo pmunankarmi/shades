@@ -1,0 +1,188 @@
+{
+  "route": "whats-on",
+  "lang": "en",
+  "template": "whats-on",
+  "page_type": "whats-on",
+  "title": "What's on | Shades Beach",
+  "description": "Upcoming events and weekly activations at Shades Beach.",
+  "body_class": [],
+  "html_class": [
+    "gf"
+  ],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "What's on",
+      "label": "hero hero-short acc-events · span · What's on"
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "at Shades.",
+      "label": "hero hero-short acc-events · span · at Shades."
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "18",
+      "label": "upcoming · b · 18"
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "Dec",
+      "label": "upcoming · span · Dec"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "Jazz Night",
+      "label": "upcoming · h2 · Jazz Night"
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "Friday 18 December",
+      "label": "upcoming · b · Friday 18 December"
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "Start time to be confirmed",
+      "label": "upcoming · span · Start time to be confirmed"
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": "An evening of live jazz by the sea.",
+      "label": "upcoming · p · An evening of live jazz by the sea."
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "Ladies",
+      "label": "upcoming · span · Ladies"
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "SAR 150",
+      "label": "upcoming · b · SAR 150"
+    },
+    {
+      "name": "shades_text_11",
+      "kind": "t",
+      "default": "Gentlemen",
+      "label": "upcoming · span · Gentlemen"
+    },
+    {
+      "name": "shades_text_12",
+      "kind": "t",
+      "default": "SAR 200",
+      "label": "upcoming · b · SAR 200"
+    },
+    {
+      "name": "shades_text_13",
+      "kind": "t",
+      "default": "Couple",
+      "label": "upcoming · span · Couple"
+    },
+    {
+      "name": "shades_text_14",
+      "kind": "t",
+      "default": "SAR 250",
+      "label": "upcoming · b · SAR 250"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "Per person, or per couple. VAT included.",
+      "label": "upcoming · p · Per person, or per couple. VAT included."
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "Book Jazz Night",
+      "label": "upcoming · span · Book Jazz Night"
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "Details",
+      "label": "upcoming · span · Details"
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "No events this week",
+      "label": "upcoming · h3 · No events this week"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "The beach is still open.",
+      "label": "upcoming · p · The beach is still open."
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "Book a day",
+      "label": "upcoming · span · Book a day"
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "See what is coming next on Instagram.",
+      "label": "upcoming · p · See what is coming next on Instagram."
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "Follow @shadesbeach",
+      "label": "upcoming · span · Follow @shadesbeach"
+    },
+    {
+      "name": "shades_image_1",
+      "kind": "i",
+      "default": "{{asset}}/img/ev-music-1200.webp",
+      "label": "Image · Live music at night at Shades Beach"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "{{route:en:whats-on/jazz-night}}",
+      "label": "Link · {{t:shades_text_3}} {{t:shades_text_4}}"
+    },
+    {
+      "name": "shades_image_2",
+      "kind": "i",
+      "default": "{{asset}}/img/ev-music-1200.webp",
+      "label": "Image · Page image"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "{{route:en:visit}}?date=2026-12-18&slot=JazzNight",
+      "label": "Link · {{t:shades_text_16}}"
+    },
+    {
+      "name": "shades_link_3",
+      "kind": "u",
+      "default": "{{route:en:whats-on/jazz-night}}",
+      "label": "Link · {{t:shades_text_17}}"
+    },
+    {
+      "name": "shades_link_4",
+      "kind": "u",
+      "default": "{{route:en:visit}}",
+      "label": "Link · {{t:shades_text_20}}"
+    },
+    {
+      "name": "shades_link_5",
+      "kind": "u",
+      "default": "https://www.instagram.com/shadesbeach/",
+      "label": "Link · {{t:shades_text_22}}"
+    }
+  ]
+}

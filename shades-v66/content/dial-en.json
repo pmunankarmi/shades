@@ -1,0 +1,75 @@
+{
+  "min": 9,
+  "max": 24,
+  "switchAt": 19,
+  "defaultHour": 11.0,
+  "stops": [
+    {
+      "id": "morning",
+      "h": 9.0,
+      "title": "Sun up.",
+      "acc": "#52C3BE"
+    },
+    {
+      "id": "noon",
+      "h": 13.0,
+      "title": "Sun up.",
+      "acc": "#77C6C5"
+    },
+    {
+      "id": "golden",
+      "h": 17.5,
+      "title": "Golden hour.",
+      "acc": "#8DCECC"
+    },
+    {
+      "id": "sunset",
+      "h": 20.0,
+      "title": "Stay for sunset.",
+      "acc": "#A1D5D4"
+    },
+    {
+      "id": "night",
+      "h": 23.0,
+      "title": "One more song.",
+      "acc": "#B3DDDC"
+    }
+  ],
+  "offers": {
+    "day": {
+      "name": "Day Access",
+      "time": "9:00 AM – 7:00 PM",
+      "href": "{{route:en:visit}}?slot=Before6PM"
+    },
+    "night": {
+      "name": "Night Access",
+      "time": "7:00 PM – 12:00 AM",
+      "href": "{{route:en:visit}}?slot=After6PM_NoDinner"
+    }
+  },
+  "film": {
+    "base": "{{asset}}film/",
+    "n": 145,
+    "stops": [
+      9.0,
+      13.0,
+      17.5,
+      20.0,
+      23.0
+    ]
+  },
+  "sky": {
+    "p": {
+      "w": 760,
+      "h": 1351,
+      "hz": 0.592,
+      "sx": 0.5
+    },
+    "l": {
+      "w": 1600,
+      "h": 900,
+      "hz": 0.652,
+      "sx": 0.93
+    }
+  }
+}

@@ -1,0 +1,1052 @@
+{
+  "route": "memberships",
+  "lang": "en",
+  "template": "memberships",
+  "page_type": "memberships",
+  "title": "Memberships | Shades Beach",
+  "description": "Compare Shades Beach memberships: Solo, Duo and Group for 1 year or 6 months, with guest privileges and stay discounts.",
+  "body_class": [],
+  "html_class": [
+    "gf"
+  ],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "Memberships · Monday to Saturday, 9:00 AM to 12:00 AM",
+      "label": "hero hero-sub acc-membership · p · Memberships · Monday to Saturday, 9:00 AM to "
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "Don't just visit.",
+      "label": "hero hero-sub acc-membership · span · Don't just visit."
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "Belong.",
+      "label": "hero hero-sub acc-membership · span · Belong."
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "See plans",
+      "label": "hero hero-sub acc-membership · span · See plans"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "Plans",
+      "label": "plans · p · Plans"
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "Pick your season.",
+      "label": "plans · h2 · Pick your season."
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "1 year",
+      "label": "plans · button · 1 year"
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": "6 months",
+      "label": "plans · button · 6 months"
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "Solo: Ladies",
+      "label": "plans · button · Solo: Ladies"
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "Solo: Gentlemen",
+      "label": "plans · button · Solo: Gentlemen"
+    },
+    {
+      "name": "shades_text_11",
+      "kind": "t",
+      "default": "Gentlemen's Solo is offered as a 1-year membership.",
+      "label": "plans · p · Gentlemen's Solo is offered as a 1-year membe"
+    },
+    {
+      "name": "shades_text_12",
+      "kind": "t",
+      "default": "Solo (Ladies)",
+      "label": "plans · h3 · Solo (Ladies)"
+    },
+    {
+      "name": "shades_text_13",
+      "kind": "t",
+      "default": "1 year · One member. Your beach, your schedule.",
+      "label": "plans · small · 1 year · One member. Your beach, your schedul"
+    },
+    {
+      "name": "shades_text_14",
+      "kind": "t",
+      "default": "SAR 12,000",
+      "label": "plans · span · SAR 12,000"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "for 1 year",
+      "label": "plans · span · for 1 year"
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "1 member",
+      "label": "plans · span · 1 member"
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "4 paid + 2 free guests per month",
+      "label": "plans · span · 4 paid + 2 free guests per month"
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "20% off stays, special event rates",
+      "label": "plans · span · 20% off stays, special event rates"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "Apply now",
+      "label": "plans · span · Apply now"
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "Solo (Gentlemen)",
+      "label": "plans · h3 · Solo (Gentlemen)"
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "1 year · One member. Your beach, your schedule.",
+      "label": "plans · small · 1 year · One member. Your beach, your schedul"
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "SAR 16,500",
+      "label": "plans · span · SAR 16,500"
+    },
+    {
+      "name": "shades_text_23",
+      "kind": "t",
+      "default": "for 1 year",
+      "label": "plans · span · for 1 year"
+    },
+    {
+      "name": "shades_text_24",
+      "kind": "t",
+      "default": "1 member",
+      "label": "plans · span · 1 member"
+    },
+    {
+      "name": "shades_text_25",
+      "kind": "t",
+      "default": "4 paid + 2 free guests per month",
+      "label": "plans · span · 4 paid + 2 free guests per month"
+    },
+    {
+      "name": "shades_text_26",
+      "kind": "t",
+      "default": "20% off stays, special event rates",
+      "label": "plans · span · 20% off stays, special event rates"
+    },
+    {
+      "name": "shades_text_27",
+      "kind": "t",
+      "default": "Apply now",
+      "label": "plans · span · Apply now"
+    },
+    {
+      "name": "shades_text_28",
+      "kind": "t",
+      "default": "Solo (Ladies)",
+      "label": "plans · h3 · Solo (Ladies)"
+    },
+    {
+      "name": "shades_text_29",
+      "kind": "t",
+      "default": "6 months · One member. Your beach, your schedule.",
+      "label": "plans · small · 6 months · One member. Your beach, your sched"
+    },
+    {
+      "name": "shades_text_30",
+      "kind": "t",
+      "default": "SAR 8,000",
+      "label": "plans · span · SAR 8,000"
+    },
+    {
+      "name": "shades_text_31",
+      "kind": "t",
+      "default": "for 6 months",
+      "label": "plans · span · for 6 months"
+    },
+    {
+      "name": "shades_text_32",
+      "kind": "t",
+      "default": "1 member",
+      "label": "plans · span · 1 member"
+    },
+    {
+      "name": "shades_text_33",
+      "kind": "t",
+      "default": "4 paid + 2 free guests per month",
+      "label": "plans · span · 4 paid + 2 free guests per month"
+    },
+    {
+      "name": "shades_text_34",
+      "kind": "t",
+      "default": "20% off stays, special event rates",
+      "label": "plans · span · 20% off stays, special event rates"
+    },
+    {
+      "name": "shades_text_35",
+      "kind": "t",
+      "default": "Apply now",
+      "label": "plans · span · Apply now"
+    },
+    {
+      "name": "shades_text_36",
+      "kind": "t",
+      "default": "Duo",
+      "label": "plans · h3 · Duo"
+    },
+    {
+      "name": "shades_text_37",
+      "kind": "t",
+      "default": "1 year · For couples. Two members on one membership.",
+      "label": "plans · small · 1 year · For couples. Two members on one memb"
+    },
+    {
+      "name": "shades_text_38",
+      "kind": "t",
+      "default": "SAR 24,000",
+      "label": "plans · span · SAR 24,000"
+    },
+    {
+      "name": "shades_text_39",
+      "kind": "t",
+      "default": "for 1 year",
+      "label": "plans · span · for 1 year"
+    },
+    {
+      "name": "shades_text_40",
+      "kind": "t",
+      "default": "2 members",
+      "label": "plans · span · 2 members"
+    },
+    {
+      "name": "shades_text_41",
+      "kind": "t",
+      "default": "6 paid + 3 free guests per month",
+      "label": "plans · span · 6 paid + 3 free guests per month"
+    },
+    {
+      "name": "shades_text_42",
+      "kind": "t",
+      "default": "20% off stays, special event rates",
+      "label": "plans · span · 20% off stays, special event rates"
+    },
+    {
+      "name": "shades_text_43",
+      "kind": "t",
+      "default": "Apply now",
+      "label": "plans · span · Apply now"
+    },
+    {
+      "name": "shades_text_44",
+      "kind": "t",
+      "default": "Duo",
+      "label": "plans · h3 · Duo"
+    },
+    {
+      "name": "shades_text_45",
+      "kind": "t",
+      "default": "6 months · For couples. Two members on one membership.",
+      "label": "plans · small · 6 months · For couples. Two members on one me"
+    },
+    {
+      "name": "shades_text_46",
+      "kind": "t",
+      "default": "SAR 16,000",
+      "label": "plans · span · SAR 16,000"
+    },
+    {
+      "name": "shades_text_47",
+      "kind": "t",
+      "default": "for 6 months",
+      "label": "plans · span · for 6 months"
+    },
+    {
+      "name": "shades_text_48",
+      "kind": "t",
+      "default": "2 members",
+      "label": "plans · span · 2 members"
+    },
+    {
+      "name": "shades_text_49",
+      "kind": "t",
+      "default": "6 paid + 3 free guests per month",
+      "label": "plans · span · 6 paid + 3 free guests per month"
+    },
+    {
+      "name": "shades_text_50",
+      "kind": "t",
+      "default": "20% off stays, special event rates",
+      "label": "plans · span · 20% off stays, special event rates"
+    },
+    {
+      "name": "shades_text_51",
+      "kind": "t",
+      "default": "Apply now",
+      "label": "plans · span · Apply now"
+    },
+    {
+      "name": "shades_text_52",
+      "kind": "t",
+      "default": "Group",
+      "label": "plans · h3 · Group"
+    },
+    {
+      "name": "shades_text_53",
+      "kind": "t",
+      "default": "1 year · Up to four members. The whole crew, all season.",
+      "label": "plans · small · 1 year · Up to four members. The whole crew, "
+    },
+    {
+      "name": "shades_text_54",
+      "kind": "t",
+      "default": "SAR 42,000",
+      "label": "plans · span · SAR 42,000"
+    },
+    {
+      "name": "shades_text_55",
+      "kind": "t",
+      "default": "for 1 year",
+      "label": "plans · span · for 1 year"
+    },
+    {
+      "name": "shades_text_56",
+      "kind": "t",
+      "default": "4 members",
+      "label": "plans · span · 4 members"
+    },
+    {
+      "name": "shades_text_57",
+      "kind": "t",
+      "default": "10 paid + 4 free guests per month",
+      "label": "plans · span · 10 paid + 4 free guests per month"
+    },
+    {
+      "name": "shades_text_58",
+      "kind": "t",
+      "default": "20% off stays, special event rates",
+      "label": "plans · span · 20% off stays, special event rates"
+    },
+    {
+      "name": "shades_text_59",
+      "kind": "t",
+      "default": "Apply now",
+      "label": "plans · span · Apply now"
+    },
+    {
+      "name": "shades_text_60",
+      "kind": "t",
+      "default": "Group",
+      "label": "plans · h3 · Group"
+    },
+    {
+      "name": "shades_text_61",
+      "kind": "t",
+      "default": "6 months · Up to four members. The whole crew, all season.",
+      "label": "plans · small · 6 months · Up to four members. The whole crew"
+    },
+    {
+      "name": "shades_text_62",
+      "kind": "t",
+      "default": "SAR 26,000",
+      "label": "plans · span · SAR 26,000"
+    },
+    {
+      "name": "shades_text_63",
+      "kind": "t",
+      "default": "for 6 months",
+      "label": "plans · span · for 6 months"
+    },
+    {
+      "name": "shades_text_64",
+      "kind": "t",
+      "default": "4 members",
+      "label": "plans · span · 4 members"
+    },
+    {
+      "name": "shades_text_65",
+      "kind": "t",
+      "default": "10 paid + 4 free guests per month",
+      "label": "plans · span · 10 paid + 4 free guests per month"
+    },
+    {
+      "name": "shades_text_66",
+      "kind": "t",
+      "default": "20% off stays, special event rates",
+      "label": "plans · span · 20% off stays, special event rates"
+    },
+    {
+      "name": "shades_text_67",
+      "kind": "t",
+      "default": "Apply now",
+      "label": "plans · span · Apply now"
+    },
+    {
+      "name": "shades_text_68",
+      "kind": "t",
+      "default": "No plan for that combination",
+      "label": "plans · h3 · No plan for that combination"
+    },
+    {
+      "name": "shades_text_69",
+      "kind": "t",
+      "default": "Try another duration.",
+      "label": "plans · p · Try another duration."
+    },
+    {
+      "name": "shades_text_70",
+      "kind": "t",
+      "default": "Solo membership is priced separately for ladies and gentlemen. Gentlemen's Solo is currently offered as a 1-year membership.",
+      "label": "plans · p · Solo membership is priced separately for ladi"
+    },
+    {
+      "name": "shades_text_71",
+      "kind": "t",
+      "default": "Compare",
+      "label": "compare · p · Compare"
+    },
+    {
+      "name": "shades_text_72",
+      "kind": "t",
+      "default": "Side by side.",
+      "label": "compare · h2 · Side by side."
+    },
+    {
+      "name": "shades_text_73",
+      "kind": "t",
+      "default": "1 year",
+      "label": "compare · th · 1 year"
+    },
+    {
+      "name": "shades_text_74",
+      "kind": "t",
+      "default": "Solo",
+      "label": "compare · th · Solo"
+    },
+    {
+      "name": "shades_text_75",
+      "kind": "t",
+      "default": "Ladies",
+      "label": "compare · small · Ladies"
+    },
+    {
+      "name": "shades_text_76",
+      "kind": "t",
+      "default": "Solo",
+      "label": "compare · th · Solo"
+    },
+    {
+      "name": "shades_text_77",
+      "kind": "t",
+      "default": "Gentlemen",
+      "label": "compare · small · Gentlemen"
+    },
+    {
+      "name": "shades_text_78",
+      "kind": "t",
+      "default": "Duo",
+      "label": "compare · th · Duo"
+    },
+    {
+      "name": "shades_text_79",
+      "kind": "t",
+      "default": "Group",
+      "label": "compare · th · Group"
+    },
+    {
+      "name": "shades_text_80",
+      "kind": "t",
+      "default": "Members included",
+      "label": "compare · th · Members included"
+    },
+    {
+      "name": "shades_text_81",
+      "kind": "t",
+      "default": "1",
+      "label": "compare · td · 1"
+    },
+    {
+      "name": "shades_text_82",
+      "kind": "t",
+      "default": "1",
+      "label": "compare · td · 1"
+    },
+    {
+      "name": "shades_text_83",
+      "kind": "t",
+      "default": "2",
+      "label": "compare · td · 2"
+    },
+    {
+      "name": "shades_text_84",
+      "kind": "t",
+      "default": "4",
+      "label": "compare · td · 4"
+    },
+    {
+      "name": "shades_text_85",
+      "kind": "t",
+      "default": "Paid guest allowance",
+      "label": "compare · th · Paid guest allowance"
+    },
+    {
+      "name": "shades_text_86",
+      "kind": "t",
+      "default": "4 per month",
+      "label": "compare · td · 4 per month"
+    },
+    {
+      "name": "shades_text_87",
+      "kind": "t",
+      "default": "4 per month",
+      "label": "compare · td · 4 per month"
+    },
+    {
+      "name": "shades_text_88",
+      "kind": "t",
+      "default": "6 per month",
+      "label": "compare · td · 6 per month"
+    },
+    {
+      "name": "shades_text_89",
+      "kind": "t",
+      "default": "10 per month",
+      "label": "compare · td · 10 per month"
+    },
+    {
+      "name": "shades_text_90",
+      "kind": "t",
+      "default": "Complimentary guests",
+      "label": "compare · th · Complimentary guests"
+    },
+    {
+      "name": "shades_text_91",
+      "kind": "t",
+      "default": "2 per month",
+      "label": "compare · td · 2 per month"
+    },
+    {
+      "name": "shades_text_92",
+      "kind": "t",
+      "default": "2 per month",
+      "label": "compare · td · 2 per month"
+    },
+    {
+      "name": "shades_text_93",
+      "kind": "t",
+      "default": "3 per month",
+      "label": "compare · td · 3 per month"
+    },
+    {
+      "name": "shades_text_94",
+      "kind": "t",
+      "default": "4 per month",
+      "label": "compare · td · 4 per month"
+    },
+    {
+      "name": "shades_text_95",
+      "kind": "t",
+      "default": "Accommodation discount",
+      "label": "compare · th · Accommodation discount"
+    },
+    {
+      "name": "shades_text_96",
+      "kind": "t",
+      "default": "20%",
+      "label": "compare · td · 20%"
+    },
+    {
+      "name": "shades_text_97",
+      "kind": "t",
+      "default": "20%",
+      "label": "compare · td · 20%"
+    },
+    {
+      "name": "shades_text_98",
+      "kind": "t",
+      "default": "20%",
+      "label": "compare · td · 20%"
+    },
+    {
+      "name": "shades_text_99",
+      "kind": "t",
+      "default": "20%",
+      "label": "compare · td · 20%"
+    },
+    {
+      "name": "shades_text_100",
+      "kind": "t",
+      "default": "Event benefits",
+      "label": "compare · th · Event benefits"
+    },
+    {
+      "name": "shades_text_101",
+      "kind": "t",
+      "default": "Special rates",
+      "label": "compare · td · Special rates"
+    },
+    {
+      "name": "shades_text_102",
+      "kind": "t",
+      "default": "Special rates",
+      "label": "compare · td · Special rates"
+    },
+    {
+      "name": "shades_text_103",
+      "kind": "t",
+      "default": "Special rates",
+      "label": "compare · td · Special rates"
+    },
+    {
+      "name": "shades_text_104",
+      "kind": "t",
+      "default": "Special rates",
+      "label": "compare · td · Special rates"
+    },
+    {
+      "name": "shades_text_105",
+      "kind": "t",
+      "default": "Duration",
+      "label": "compare · th · Duration"
+    },
+    {
+      "name": "shades_text_106",
+      "kind": "t",
+      "default": "1 year",
+      "label": "compare · td · 1 year"
+    },
+    {
+      "name": "shades_text_107",
+      "kind": "t",
+      "default": "1 year",
+      "label": "compare · td · 1 year"
+    },
+    {
+      "name": "shades_text_108",
+      "kind": "t",
+      "default": "1 year",
+      "label": "compare · td · 1 year"
+    },
+    {
+      "name": "shades_text_109",
+      "kind": "t",
+      "default": "1 year",
+      "label": "compare · td · 1 year"
+    },
+    {
+      "name": "shades_text_110",
+      "kind": "t",
+      "default": "Price",
+      "label": "compare · th · Price"
+    },
+    {
+      "name": "shades_text_111",
+      "kind": "t",
+      "default": "SAR 12,000",
+      "label": "compare · span · SAR 12,000"
+    },
+    {
+      "name": "shades_text_112",
+      "kind": "t",
+      "default": "SAR 16,500",
+      "label": "compare · span · SAR 16,500"
+    },
+    {
+      "name": "shades_text_113",
+      "kind": "t",
+      "default": "SAR 24,000",
+      "label": "compare · span · SAR 24,000"
+    },
+    {
+      "name": "shades_text_114",
+      "kind": "t",
+      "default": "SAR 42,000",
+      "label": "compare · span · SAR 42,000"
+    },
+    {
+      "name": "shades_text_115",
+      "kind": "t",
+      "default": "Apply",
+      "label": "compare · span · Apply"
+    },
+    {
+      "name": "shades_text_116",
+      "kind": "t",
+      "default": "Apply",
+      "label": "compare · span · Apply"
+    },
+    {
+      "name": "shades_text_117",
+      "kind": "t",
+      "default": "Apply",
+      "label": "compare · span · Apply"
+    },
+    {
+      "name": "shades_text_118",
+      "kind": "t",
+      "default": "Apply",
+      "label": "compare · span · Apply"
+    },
+    {
+      "name": "shades_text_119",
+      "kind": "t",
+      "default": "6 months",
+      "label": "compare · th · 6 months"
+    },
+    {
+      "name": "shades_text_120",
+      "kind": "t",
+      "default": "Solo",
+      "label": "compare · th · Solo"
+    },
+    {
+      "name": "shades_text_121",
+      "kind": "t",
+      "default": "Ladies",
+      "label": "compare · small · Ladies"
+    },
+    {
+      "name": "shades_text_122",
+      "kind": "t",
+      "default": "Duo",
+      "label": "compare · th · Duo"
+    },
+    {
+      "name": "shades_text_123",
+      "kind": "t",
+      "default": "Group",
+      "label": "compare · th · Group"
+    },
+    {
+      "name": "shades_text_124",
+      "kind": "t",
+      "default": "Members included",
+      "label": "compare · th · Members included"
+    },
+    {
+      "name": "shades_text_125",
+      "kind": "t",
+      "default": "1",
+      "label": "compare · td · 1"
+    },
+    {
+      "name": "shades_text_126",
+      "kind": "t",
+      "default": "2",
+      "label": "compare · td · 2"
+    },
+    {
+      "name": "shades_text_127",
+      "kind": "t",
+      "default": "4",
+      "label": "compare · td · 4"
+    },
+    {
+      "name": "shades_text_128",
+      "kind": "t",
+      "default": "Paid guest allowance",
+      "label": "compare · th · Paid guest allowance"
+    },
+    {
+      "name": "shades_text_129",
+      "kind": "t",
+      "default": "4 per month",
+      "label": "compare · td · 4 per month"
+    },
+    {
+      "name": "shades_text_130",
+      "kind": "t",
+      "default": "6 per month",
+      "label": "compare · td · 6 per month"
+    },
+    {
+      "name": "shades_text_131",
+      "kind": "t",
+      "default": "10 per month",
+      "label": "compare · td · 10 per month"
+    },
+    {
+      "name": "shades_text_132",
+      "kind": "t",
+      "default": "Complimentary guests",
+      "label": "compare · th · Complimentary guests"
+    },
+    {
+      "name": "shades_text_133",
+      "kind": "t",
+      "default": "2 per month",
+      "label": "compare · td · 2 per month"
+    },
+    {
+      "name": "shades_text_134",
+      "kind": "t",
+      "default": "3 per month",
+      "label": "compare · td · 3 per month"
+    },
+    {
+      "name": "shades_text_135",
+      "kind": "t",
+      "default": "4 per month",
+      "label": "compare · td · 4 per month"
+    },
+    {
+      "name": "shades_text_136",
+      "kind": "t",
+      "default": "Accommodation discount",
+      "label": "compare · th · Accommodation discount"
+    },
+    {
+      "name": "shades_text_137",
+      "kind": "t",
+      "default": "20%",
+      "label": "compare · td · 20%"
+    },
+    {
+      "name": "shades_text_138",
+      "kind": "t",
+      "default": "20%",
+      "label": "compare · td · 20%"
+    },
+    {
+      "name": "shades_text_139",
+      "kind": "t",
+      "default": "20%",
+      "label": "compare · td · 20%"
+    },
+    {
+      "name": "shades_text_140",
+      "kind": "t",
+      "default": "Event benefits",
+      "label": "compare · th · Event benefits"
+    },
+    {
+      "name": "shades_text_141",
+      "kind": "t",
+      "default": "Special rates",
+      "label": "compare · td · Special rates"
+    },
+    {
+      "name": "shades_text_142",
+      "kind": "t",
+      "default": "Special rates",
+      "label": "compare · td · Special rates"
+    },
+    {
+      "name": "shades_text_143",
+      "kind": "t",
+      "default": "Special rates",
+      "label": "compare · td · Special rates"
+    },
+    {
+      "name": "shades_text_144",
+      "kind": "t",
+      "default": "Duration",
+      "label": "compare · th · Duration"
+    },
+    {
+      "name": "shades_text_145",
+      "kind": "t",
+      "default": "6 months",
+      "label": "compare · td · 6 months"
+    },
+    {
+      "name": "shades_text_146",
+      "kind": "t",
+      "default": "6 months",
+      "label": "compare · td · 6 months"
+    },
+    {
+      "name": "shades_text_147",
+      "kind": "t",
+      "default": "6 months",
+      "label": "compare · td · 6 months"
+    },
+    {
+      "name": "shades_text_148",
+      "kind": "t",
+      "default": "Price",
+      "label": "compare · th · Price"
+    },
+    {
+      "name": "shades_text_149",
+      "kind": "t",
+      "default": "SAR 8,000",
+      "label": "compare · span · SAR 8,000"
+    },
+    {
+      "name": "shades_text_150",
+      "kind": "t",
+      "default": "SAR 16,000",
+      "label": "compare · span · SAR 16,000"
+    },
+    {
+      "name": "shades_text_151",
+      "kind": "t",
+      "default": "SAR 26,000",
+      "label": "compare · span · SAR 26,000"
+    },
+    {
+      "name": "shades_text_152",
+      "kind": "t",
+      "default": "Apply",
+      "label": "compare · span · Apply"
+    },
+    {
+      "name": "shades_text_153",
+      "kind": "t",
+      "default": "Apply",
+      "label": "compare · span · Apply"
+    },
+    {
+      "name": "shades_text_154",
+      "kind": "t",
+      "default": "Apply",
+      "label": "compare · span · Apply"
+    },
+    {
+      "name": "shades_text_155",
+      "kind": "t",
+      "default": "Questions",
+      "label": "compare · h3 · Questions"
+    },
+    {
+      "name": "shades_text_156",
+      "kind": "t",
+      "default": "How do memberships work?",
+      "label": "compare · summary · How do memberships work?"
+    },
+    {
+      "name": "shades_text_157",
+      "kind": "t",
+      "default": "Choose Solo, Duo or Group for 1 year or 6 months, then apply online. Shades reviews each application and emails the decision. Members receive a bracelet that is worn on site.",
+      "label": "compare · div · Choose Solo, Duo or Group for 1 year or 6 mon"
+    },
+    {
+      "name": "shades_image_1",
+      "kind": "i",
+      "default": "{{asset}}/img/hero-member-1200.webp",
+      "label": "Image · Friends by the pool at Shades Beach"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "#plans",
+      "label": "Link · {{t:shades_text_4}}"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "{{route:en:memberships/apply}}?package=1",
+      "label": "Link · {{t:shades_text_19}}"
+    },
+    {
+      "name": "shades_link_3",
+      "kind": "u",
+      "default": "{{route:en:memberships/apply}}?package=11",
+      "label": "Link · {{t:shades_text_27}}"
+    },
+    {
+      "name": "shades_link_4",
+      "kind": "u",
+      "default": "{{route:en:memberships/apply}}?package=4",
+      "label": "Link · {{t:shades_text_35}}"
+    },
+    {
+      "name": "shades_link_5",
+      "kind": "u",
+      "default": "{{route:en:memberships/apply}}?package=2",
+      "label": "Link · {{t:shades_text_43}}"
+    },
+    {
+      "name": "shades_link_6",
+      "kind": "u",
+      "default": "{{route:en:memberships/apply}}?package=5",
+      "label": "Link · {{t:shades_text_51}}"
+    },
+    {
+      "name": "shades_link_7",
+      "kind": "u",
+      "default": "{{route:en:memberships/apply}}?package=3",
+      "label": "Link · {{t:shades_text_59}}"
+    },
+    {
+      "name": "shades_link_8",
+      "kind": "u",
+      "default": "{{route:en:memberships/apply}}?package=6",
+      "label": "Link · {{t:shades_text_67}}"
+    },
+    {
+      "name": "shades_link_9",
+      "kind": "u",
+      "default": "{{route:en:memberships/apply}}?package=1",
+      "label": "Link · {{t:shades_text_115}}"
+    },
+    {
+      "name": "shades_link_10",
+      "kind": "u",
+      "default": "{{route:en:memberships/apply}}?package=11",
+      "label": "Link · {{t:shades_text_116}}"
+    },
+    {
+      "name": "shades_link_11",
+      "kind": "u",
+      "default": "{{route:en:memberships/apply}}?package=2",
+      "label": "Link · {{t:shades_text_117}}"
+    },
+    {
+      "name": "shades_link_12",
+      "kind": "u",
+      "default": "{{route:en:memberships/apply}}?package=3",
+      "label": "Link · {{t:shades_text_118}}"
+    },
+    {
+      "name": "shades_link_13",
+      "kind": "u",
+      "default": "{{route:en:memberships/apply}}?package=4",
+      "label": "Link · {{t:shades_text_152}}"
+    },
+    {
+      "name": "shades_link_14",
+      "kind": "u",
+      "default": "{{route:en:memberships/apply}}?package=5",
+      "label": "Link · {{t:shades_text_153}}"
+    },
+    {
+      "name": "shades_link_15",
+      "kind": "u",
+      "default": "{{route:en:memberships/apply}}?package=6",
+      "label": "Link · {{t:shades_text_154}}"
+    }
+  ]
+}

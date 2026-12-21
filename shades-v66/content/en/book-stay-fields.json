@@ -1,0 +1,22 @@
+{
+  "route": "book/stay",
+  "lang": "en",
+  "template": "book-stay",
+  "page_type": "stay",
+  "title": "Book a stay | Shades Beach",
+  "description": "Shades Beach is a premium beach club in Durrat Al Arous near Jeddah: day access, a hotel, chalets, glamping and memberships.",
+  "body_class": [
+    "no-mobcta"
+  ],
+  "html_class": [
+    "gf"
+  ],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "Book a stay",
+      "label": "sec-tight wheel-sec · p · Book a stay"
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "route": "visit",
+  "lang": "en",
+  "template": "visit",
+  "page_type": "visit",
+  "title": "Day access in Durrat Al Arous | Shades Beach",
+  "description": "Book beach access at Shades Beach, Durrat Al Arous near Jeddah: day, night, dinner and premium access with real prices.",
+  "body_class": [
+    "no-mobcta"
+  ],
+  "html_class": [
+    "gf"
+  ],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "Monday to Saturday · 9:00 AM to 12:00 AM",
+      "label": "hero hero-sub acc-day · span · Monday to Saturday · 9:00 AM to 12:00 AM"
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "Today looks",
+      "label": "hero hero-sub acc-day · span · Today looks"
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "better from here.",
+      "label": "hero hero-sub acc-day · span · better from here."
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "Start booking",
+      "label": "hero hero-sub acc-day · span · Start booking"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "Good to know",
+      "label": "included · p · Good to know"
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "Before you come.",
+      "label": "included · h2 · Before you come."
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "Hours & location",
+      "label": "included · h3 · Hours & location"
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": "Monday to Saturday",
+      "label": "included · b · Monday to Saturday"
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "9:00 AM to 12:00 AM · Closed on Sundays",
+      "label": "included · p · 9:00 AM to 12:00 AM · Closed on Sundays"
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "Durrat Al Arous, Jeddah, Saudi Arabia",
+      "label": "included · p · Durrat Al Arous, Jeddah, Saudi Arabia"
+    },
+    {
+      "name": "shades_text_11",
+      "kind": "t",
+      "default": "Get directions",
+      "label": "included · span · Get directions"
+    },
+    {
+      "name": "shades_text_12",
+      "kind": "t",
+      "default": "Access",
+      "label": "included · h3 · Access"
+    },
+    {
+      "name": "shades_text_13",
+      "kind": "t",
+      "default": "Day Access",
+      "label": "included · b · Day Access"
+    },
+    {
+      "name": "shades_text_14",
+      "kind": "t",
+      "default": "9:00 AM – 7:00 PM",
+      "label": "included · span · 9:00 AM – 7:00 PM"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "Premium Access",
+      "label": "included · b · Premium Access"
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "9:00 AM – 12:00 AM",
+      "label": "included · span · 9:00 AM – 12:00 AM"
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "Night Access",
+      "label": "included · b · Night Access"
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "7:00 PM – 12:00 AM",
+      "label": "included · span · 7:00 PM – 12:00 AM"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "Night Access + Dinner",
+      "label": "included · b · Night Access + Dinner"
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "7:00 PM – 12:00 AM",
+      "label": "included · span · 7:00 PM – 12:00 AM"
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "Padel and food are charged separately. Premium Access includes all facilities.",
+      "label": "included · p · Padel and food are charged separately. Premiu"
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "What to know",
+      "label": "included · h3 · What to know"
+    },
+    {
+      "name": "shades_text_23",
+      "kind": "t",
+      "default": "Valid official ID for every guest.",
+      "label": "included · span · Valid official ID for every guest."
+    },
+    {
+      "name": "shades_text_24",
+      "kind": "t",
+      "default": "At least one adult, up to 20 guests.",
+      "label": "included · span · At least one adult, up to 20 guests."
+    },
+    {
+      "name": "shades_text_25",
+      "kind": "t",
+      "default": "Kids 3 to 10 and young adults 11 to 18 have their own rates.",
+      "label": "included · span · Kids 3 to 10 and young adults 11 to 18 have t"
+    },
+    {
+      "name": "shades_text_26",
+      "kind": "t",
+      "default": "Under 8s stay with a parent.",
+      "label": "included · span · Under 8s stay with a parent."
+    },
+    {
+      "name": "shades_text_27",
+      "kind": "t",
+      "default": "Non-refundable; rescheduling subject to availability.",
+      "label": "included · span · Non-refundable; rescheduling subject to avail"
+    },
+    {
+      "name": "shades_text_28",
+      "kind": "t",
+      "default": "No outside food or drinks.",
+      "label": "included · span · No outside food or drinks."
+    },
+    {
+      "name": "shades_text_29",
+      "kind": "t",
+      "default": "Sunbeds are first come, first served.",
+      "label": "included · span · Sunbeds are first come, first served."
+    },
+    {
+      "name": "shades_text_30",
+      "kind": "t",
+      "default": "Questions",
+      "label": "included · h3 · Questions"
+    },
+    {
+      "name": "shades_text_31",
+      "kind": "t",
+      "default": "When is Shades open?",
+      "label": "included · summary · When is Shades open?"
+    },
+    {
+      "name": "shades_text_32",
+      "kind": "t",
+      "default": "Monday to Saturday, 9:00 AM to 12:00 AM. Shades is closed on Sundays. Hours can change for private events and holidays.",
+      "label": "included · div · Monday to Saturday, 9:00 AM to 12:00 AM. Shad"
+    },
+    {
+      "name": "shades_text_33",
+      "kind": "t",
+      "default": "What does day access include?",
+      "label": "included · summary · What does day access include?"
+    },
+    {
+      "name": "shades_text_34",
+      "kind": "t",
+      "default": "Entry to the beach and pool for your chosen period. Sunbeds are limited and first come, first served. Padel courts and food are charged separately. Premium Access includes all facilities.",
+      "label": "included · div · Entry to the beach and pool for your chosen p"
+    },
+    {
+      "name": "shades_text_35",
+      "kind": "t",
+      "default": "Do I need an ID to enter?",
+      "label": "included · summary · Do I need an ID to enter?"
+    },
+    {
+      "name": "shades_text_36",
+      "kind": "t",
+      "default": "Yes. Every visitor presents a valid official ID (national ID, residency permit or passport) at reception. The details you enter when booking must match.",
+      "label": "included · div · Yes. Every visitor presents a valid official "
+    },
+    {
+      "name": "shades_text_37",
+      "kind": "t",
+      "default": "Is Shades suitable for children?",
+      "label": "included · summary · Is Shades suitable for children?"
+    },
+    {
+      "name": "shades_text_38",
+      "kind": "t",
+      "default": "Shades is family friendly. Kids (3 to 10) and young adults (11 to 18) have their own day-access rates. Children under 8 are supervised by a parent or guardian at all times, and a booking cannot be made for under-18s only.",
+      "label": "included · div · Shades is family friendly. Kids (3 to 10) and"
+    },
+    {
+      "name": "shades_text_39",
+      "kind": "t",
+      "default": "Can I bring my own food?",
+      "label": "included · summary · Can I bring my own food?"
+    },
+    {
+      "name": "shades_text_40",
+      "kind": "t",
+      "default": "No. Outside food, beverages, coolers and grills are not permitted. The on-site restaurant serves throughout the day.",
+      "label": "included · div · No. Outside food, beverages, coolers and gril"
+    },
+    {
+      "name": "shades_text_41",
+      "kind": "t",
+      "default": "Can I cancel or get a refund?",
+      "label": "included · summary · Can I cancel or get a refund?"
+    },
+    {
+      "name": "shades_text_42",
+      "kind": "t",
+      "default": "Day access is non-refundable, but can be rescheduled subject to availability. For stays, refunds are considered only when Shades is notified at least 24 hours before the reservation date. Full details are in the Cancellation and Refund Policy.",
+      "label": "included · div · Day access is non-refundable, but can be resc"
+    },
+    {
+      "name": "shades_text_43",
+      "kind": "t",
+      "default": "Can I change my booking date?",
+      "label": "included · summary · Can I change my booking date?"
+    },
+    {
+      "name": "shades_text_44",
+      "kind": "t",
+      "default": "Yes, subject to availability. The General Terms allow one date change requested at least seven days in advance; the Refund Policy asks for modification requests at least 24 hours before the service. Contact the team to arrange it.",
+      "label": "included · div · Yes, subject to availability. The General Ter"
+    },
+    {
+      "name": "shades_text_45",
+      "kind": "t",
+      "default": "Can I take photos?",
+      "label": "included · summary · Can I take photos?"
+    },
+    {
+      "name": "shades_text_46",
+      "kind": "t",
+      "default": "Photos and videos for personal use are fine. Commercial photography needs written approval from Shades management, and cameras are not allowed in locker rooms.",
+      "label": "included · div · Photos and videos for personal use are fine. "
+    },
+    {
+      "name": "shades_text_47",
+      "kind": "t",
+      "default": "Are there lockers?",
+      "label": "included · summary · Are there lockers?"
+    },
+    {
+      "name": "shades_text_48",
+      "kind": "t",
+      "default": "Yes. Visitors are responsible for their locker and key; a lost key is charged at SAR 100.",
+      "label": "included · div · Yes. Visitors are responsible for their locke"
+    },
+    {
+      "name": "shades_text_49",
+      "kind": "t",
+      "default": "Terms & Conditions",
+      "label": "included · a · Terms & Conditions"
+    },
+    {
+      "name": "shades_text_50",
+      "kind": "t",
+      "default": "·",
+      "label": "included · p · ·"
+    },
+    {
+      "name": "shades_text_51",
+      "kind": "t",
+      "default": "Cancellation & Refund Policy",
+      "label": "included · a · Cancellation & Refund Policy"
+    },
+    {
+      "name": "shades_image_1",
+      "kind": "i",
+      "default": "{{asset}}/img/visit-hero-1200.webp",
+      "label": "Image · Morning on the beach at Shades Beach"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "#book",
+      "label": "Link · {{t:shades_text_4}}"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "https://www.google.com/maps/search/?api=1&query=Shades+Beach+Durrat+Al+Arous",
+      "label": "Link · {{t:shades_text_11}}"
+    },
+    {
+      "name": "shades_link_3",
+      "kind": "u",
+      "default": "{{route:en:terms}}",
+      "label": "Link · {{t:shades_text_49}}"
+    },
+    {
+      "name": "shades_link_4",
+      "kind": "u",
+      "default": "{{route:en:refund-policy}}",
+      "label": "Link · {{t:shades_text_51}}"
+    }
+  ]
+}

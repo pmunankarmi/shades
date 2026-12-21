@@ -1,0 +1,758 @@
+[
+  {
+    "name": "shades_global_en_95871a641c27",
+    "kind": "t",
+    "default": "Skip to content",
+    "label": "Site · a · Skip to content"
+  },
+  {
+    "name": "shades_global_en_377ef15d0c02",
+    "kind": "t",
+    "default": "Home",
+    "label": "Site · span · Home"
+  },
+  {
+    "name": "shades_global_en_170444e951c5",
+    "kind": "t",
+    "default": "Visit",
+    "label": "Site · span · Visit"
+  },
+  {
+    "name": "shades_global_en_efb6079dcd64",
+    "kind": "t",
+    "default": "Stay",
+    "label": "Site · span · Stay"
+  },
+  {
+    "name": "shades_global_en_42f60749f00c",
+    "kind": "t",
+    "default": "Hotel",
+    "label": "Site · span · Hotel"
+  },
+  {
+    "name": "shades_global_en_d789c040c967",
+    "kind": "t",
+    "default": "Chalets",
+    "label": "ft · a · Chalets"
+  },
+  {
+    "name": "shades_global_en_84140ae86761",
+    "kind": "t",
+    "default": "Glamping",
+    "label": "Site · span · Glamping"
+  },
+  {
+    "name": "shades_global_en_66a3407aaf1e",
+    "kind": "t",
+    "default": "Memberships",
+    "label": "ft · a · Memberships"
+  },
+  {
+    "name": "shades_global_en_962022e614ad",
+    "kind": "t",
+    "default": "Experience",
+    "label": "ft · a · Experience"
+  },
+  {
+    "name": "shades_global_en_4ccd346e6716",
+    "kind": "t",
+    "default": "The Beach",
+    "label": "hdr · a · The Beach"
+  },
+  {
+    "name": "shades_global_en_e12c0f720123",
+    "kind": "t",
+    "default": "Swimming Pool",
+    "label": "hdr · a · Swimming Pool"
+  },
+  {
+    "name": "shades_global_en_780168b25367",
+    "kind": "t",
+    "default": "Padel",
+    "label": "hdr · a · Padel"
+  },
+  {
+    "name": "shades_global_en_a2ae97f8c33a",
+    "kind": "t",
+    "default": "Food & Beverage",
+    "label": "hdr · a · Food & Beverage"
+  },
+  {
+    "name": "shades_global_en_717728ca7c0b",
+    "kind": "t",
+    "default": "Gazebo",
+    "label": "hdr · a · Gazebo"
+  },
+  {
+    "name": "shades_global_en_9a76c04acb65",
+    "kind": "t",
+    "default": "Hookah",
+    "label": "hdr · a · Hookah"
+  },
+  {
+    "name": "shades_global_en_fa1d588e1600",
+    "kind": "t",
+    "default": "What's on",
+    "label": "ft · a · What's on"
+  },
+  {
+    "name": "shades_global_en_1f47fdc68d51",
+    "kind": "t",
+    "default": "Gallery",
+    "label": "ft · a · Gallery"
+  },
+  {
+    "name": "shades_global_en_32216af73d21",
+    "kind": "t",
+    "default": "About",
+    "label": "ft · a · About"
+  },
+  {
+    "name": "shades_global_en_f10477d7d747",
+    "kind": "t",
+    "default": "عربي",
+    "label": "Site · a · عربي"
+  },
+  {
+    "name": "shades_global_en_8ee2a46da5a6",
+    "kind": "t",
+    "default": "Book now",
+    "label": "Site · span · Book now"
+  },
+  {
+    "name": "shades_global_en_d79acaabe9bf",
+    "kind": "t",
+    "default": "Contact",
+    "label": "ft · h3 · Contact"
+  },
+  {
+    "name": "shades_global_en_f6c8043a297c",
+    "kind": "t",
+    "default": "My Shades",
+    "label": "Site · a · My Shades"
+  },
+  {
+    "name": "shades_global_en_61251b36e093",
+    "kind": "t",
+    "default": "Beach club, Durrat Al Arous, Jeddah.",
+    "label": "ft · p · Beach club, Durrat Al Arous, Jeddah."
+  },
+  {
+    "name": "shades_global_en_ddeb860f32d6",
+    "kind": "t",
+    "default": "Book",
+    "label": "ft · h3 · Book"
+  },
+  {
+    "name": "shades_global_en_7d5204cc2ebf",
+    "kind": "t",
+    "default": "Day access",
+    "label": "ft · a · Day access"
+  },
+  {
+    "name": "shades_global_en_b22ccf59c147",
+    "kind": "t",
+    "default": "Discover",
+    "label": "ft · h3 · Discover"
+  },
+  {
+    "name": "shades_global_en_51b1309966ac",
+    "kind": "t",
+    "default": "Policies",
+    "label": "ft · h3 · Policies"
+  },
+  {
+    "name": "shades_global_en_6ca73aef0f80",
+    "kind": "t",
+    "default": "Privacy Policy",
+    "label": "ft · a · Privacy Policy"
+  },
+  {
+    "name": "shades_global_en_b2d3b2c16714",
+    "kind": "t",
+    "default": "Cancellation & Refund Policy",
+    "label": "ft · a · Cancellation & Refund Policy"
+  },
+  {
+    "name": "shades_global_en_04da6c41b1f9",
+    "kind": "t",
+    "default": "Terms & Conditions",
+    "label": "ft · a · Terms & Conditions"
+  },
+  {
+    "name": "shades_global_en_d4bf19fc14c4",
+    "kind": "t",
+    "default": "+966 54 902 8080",
+    "label": "ft · a · +966 54 902 8080"
+  },
+  {
+    "name": "shades_global_en_4a14fbf54f1d",
+    "kind": "t",
+    "default": "WhatsApp",
+    "label": "Site · a · WhatsApp"
+  },
+  {
+    "name": "shades_global_en_19deeced9d3d",
+    "kind": "t",
+    "default": "info@shadesbeach.com",
+    "label": "ft · span · info@shadesbeach.com"
+  },
+  {
+    "name": "shades_global_en_8b20695d8261",
+    "kind": "t",
+    "default": "Durrat Al Arous, Jeddah, Saudi Arabia",
+    "label": "ft · li · Durrat Al Arous, Jeddah, Saudi Arabia"
+  },
+  {
+    "name": "shades_global_en_46f02503a1ff",
+    "kind": "t",
+    "default": "Monday to Saturday",
+    "label": "ft · strong · Monday to Saturday"
+  },
+  {
+    "name": "shades_global_en_a940f512bd37",
+    "kind": "t",
+    "default": "9:00 AM to 12:00 AM",
+    "label": "ft · li · 9:00 AM to 12:00 AM"
+  },
+  {
+    "name": "shades_global_en_1647fc323121",
+    "kind": "t",
+    "default": "© 2026 Shades Beach. All rights reserved. Operated by 360Live.",
+    "label": "ft · span · © 2026 Shades Beach. All rights reserved. Ope"
+  },
+  {
+    "name": "shades_global_en_c0a3f3312d11",
+    "kind": "t",
+    "default": "What are you looking for?",
+    "label": "Site · h2 · What are you looking for?"
+  },
+  {
+    "name": "shades_global_en_27ab58ed90c5",
+    "kind": "t",
+    "default": "Day at Shades",
+    "label": "Site · span · Day at Shades"
+  },
+  {
+    "name": "shades_global_en_39896d99fbe2",
+    "kind": "t",
+    "default": "Beach, pool and everything in between, for a day.",
+    "label": "Site · span · Beach, pool and everything in between, for a "
+  },
+  {
+    "name": "shades_global_en_2a64bbadb13c",
+    "kind": "t",
+    "default": "Single, double or triple room.",
+    "label": "Site · span · Single, double or triple room."
+  },
+  {
+    "name": "shades_global_en_a8da31cbab8e",
+    "kind": "t",
+    "default": "Chalet",
+    "label": "Site · span · Chalet"
+  },
+  {
+    "name": "shades_global_en_3e1b32cde468",
+    "kind": "t",
+    "default": "Single or double bedroom, steps from the sand.",
+    "label": "Site · span · Single or double bedroom, steps from the sand"
+  },
+  {
+    "name": "shades_global_en_9a19d13aa4b4",
+    "kind": "t",
+    "default": "Sleep closer to the sea.",
+    "label": "Site · span · Sleep closer to the sea."
+  },
+  {
+    "name": "shades_global_en_6379e82a2623",
+    "kind": "t",
+    "default": "Membership",
+    "label": "Site · span · Membership"
+  },
+  {
+    "name": "shades_global_en_0a2b7cb3919e",
+    "kind": "t",
+    "default": "Make Shades your second home.",
+    "label": "Site · span · Make Shades your second home."
+  },
+  {
+    "name": "shades_global_en_f46a68c57e77",
+    "kind": "t",
+    "default": "Questions or a complex booking? Message us on WhatsApp.",
+    "label": "Site · p · Questions or a complex booking? Message us on"
+  },
+  {
+    "name": "shades_global_en_f92cdb702509",
+    "kind": "t",
+    "default": "Chat",
+    "label": "Site · span · Chat"
+  },
+  {
+    "name": "shades_global_en_8d176427694e",
+    "kind": "u",
+    "default": "#main",
+    "label": "Link · {{t:shades_global_en_95871a641c27}}"
+  },
+  {
+    "name": "shades_global_en_b2da657ace0a",
+    "kind": "u",
+    "default": "{{route:en:}}",
+    "label": "Link · Shades Beach, home"
+  },
+  {
+    "name": "shades_global_en_4fccbeabb163",
+    "kind": "i",
+    "default": "{{asset}}/brand/logo-secondary-turquoise.svg",
+    "label": "Image · lg lg-bar"
+  },
+  {
+    "name": "shades_global_en_bc0bc11fb2c6",
+    "kind": "u",
+    "default": "{{route:en:visit}}",
+    "label": "Link · {{t:shades_global_en_27ab58ed90c5}} {{t:"
+  },
+  {
+    "name": "shades_global_en_46b469f57afb",
+    "kind": "u",
+    "default": "{{route:en:stay}}",
+    "label": "Link · {{t:shades_global_en_efb6079dcd64}}"
+  },
+  {
+    "name": "shades_global_en_dca80ed53134",
+    "kind": "u",
+    "default": "{{route:en:stay/hotel}}",
+    "label": "Link · {{t:shades_global_en_42f60749f00c}}"
+  },
+  {
+    "name": "shades_global_en_f85384511279",
+    "kind": "u",
+    "default": "{{route:en:stay/chalets}}",
+    "label": "Link · {{t:shades_global_en_d789c040c967}}"
+  },
+  {
+    "name": "shades_global_en_a0eee3b0caf4",
+    "kind": "u",
+    "default": "{{route:en:stay/glamping}}",
+    "label": "Link · {{t:shades_global_en_84140ae86761}}"
+  },
+  {
+    "name": "shades_global_en_e80162e419a9",
+    "kind": "u",
+    "default": "{{route:en:memberships}}",
+    "label": "Link · {{t:shades_global_en_6379e82a2623}} {{t:"
+  },
+  {
+    "name": "shades_global_en_f28295a3c73d",
+    "kind": "u",
+    "default": "{{route:en:experience}}",
+    "label": "Link · {{t:shades_global_en_962022e614ad}}"
+  },
+  {
+    "name": "shades_global_en_6633f2d05c0d",
+    "kind": "u",
+    "default": "{{route:en:experience}}#beach",
+    "label": "Link · {{t:shades_global_en_4ccd346e6716}}"
+  },
+  {
+    "name": "shades_global_en_a295d2fde032",
+    "kind": "u",
+    "default": "{{route:en:experience}}#pool",
+    "label": "Link · {{t:shades_global_en_e12c0f720123}}"
+  },
+  {
+    "name": "shades_global_en_8739a7c6622c",
+    "kind": "u",
+    "default": "{{route:en:experience}}#padel",
+    "label": "Link · {{t:shades_global_en_780168b25367}}"
+  },
+  {
+    "name": "shades_global_en_a7c18b1de6aa",
+    "kind": "u",
+    "default": "{{route:en:experience}}#fnb",
+    "label": "Link · {{t:shades_global_en_a2ae97f8c33a}}"
+  },
+  {
+    "name": "shades_global_en_dec7c638f70a",
+    "kind": "u",
+    "default": "{{route:en:experience}}#gazebo",
+    "label": "Link · {{t:shades_global_en_717728ca7c0b}}"
+  },
+  {
+    "name": "shades_global_en_2b67f1a5470e",
+    "kind": "u",
+    "default": "{{route:en:experience}}#hookah",
+    "label": "Link · {{t:shades_global_en_9a76c04acb65}}"
+  },
+  {
+    "name": "shades_global_en_de7ed0ecc34c",
+    "kind": "u",
+    "default": "{{route:en:whats-on}}",
+    "label": "Link · {{t:shades_global_en_fa1d588e1600}}"
+  },
+  {
+    "name": "shades_global_en_1406f6ced417",
+    "kind": "u",
+    "default": "{{route:en:gallery}}",
+    "label": "Link · {{t:shades_global_en_1f47fdc68d51}}"
+  },
+  {
+    "name": "shades_global_en_dc9d881fc840",
+    "kind": "u",
+    "default": "{{route:en:about}}",
+    "label": "Link · {{t:shades_global_en_32216af73d21}}"
+  },
+  {
+    "name": "shades_global_en_1b9b55fbb037",
+    "kind": "u",
+    "default": "{{route:ar:404}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_a9d8cd701d1f",
+    "kind": "u",
+    "default": "{{route:en:account}}",
+    "label": "Link · {{t:shades_global_en_f6c8043a297c}}"
+  },
+  {
+    "name": "shades_global_en_eb46e3c9c4e0",
+    "kind": "i",
+    "default": "{{asset}}/img/b-2000-1200.webp",
+    "label": "Image · bg-l"
+  },
+  {
+    "name": "shades_global_en_f358f42bd15c",
+    "kind": "i",
+    "default": "{{asset}}/img/b-2000-p-1200.webp",
+    "label": "Image · bg-p"
+  },
+  {
+    "name": "shades_global_en_e95860815817",
+    "kind": "i",
+    "default": "{{asset}}/brand/logo-primary-white.svg",
+    "label": "Image · lg"
+  },
+  {
+    "name": "shades_global_en_54badb032172",
+    "kind": "u",
+    "default": "{{route:en:contact}}",
+    "label": "Link · {{t:shades_global_en_d79acaabe9bf}}"
+  },
+  {
+    "name": "shades_global_en_a057d48f0bf0",
+    "kind": "u",
+    "default": "https://www.instagram.com/shadesbeach/",
+    "label": "Link · Instagram"
+  },
+  {
+    "name": "shades_global_en_cc693239589d",
+    "kind": "u",
+    "default": "https://www.tiktok.com/@shadesbeach",
+    "label": "Link · TikTok"
+  },
+  {
+    "name": "shades_global_en_800fbae1561d",
+    "kind": "u",
+    "default": "https://twitter.com/shadesbeachksa",
+    "label": "Link · X"
+  },
+  {
+    "name": "shades_global_en_8ee961f84644",
+    "kind": "u",
+    "default": "https://t.snapchat.com/mzRcAzzF",
+    "label": "Link · Snapchat"
+  },
+  {
+    "name": "shades_global_en_9c98b99a0da2",
+    "kind": "u",
+    "default": "{{route:en:privacy}}",
+    "label": "Link · {{t:shades_global_en_6ca73aef0f80}}"
+  },
+  {
+    "name": "shades_global_en_e775310b0d62",
+    "kind": "u",
+    "default": "{{route:en:refund-policy}}",
+    "label": "Link · {{t:shades_global_en_b2d3b2c16714}}"
+  },
+  {
+    "name": "shades_global_en_ab8d34ff0b1b",
+    "kind": "u",
+    "default": "{{route:en:terms}}",
+    "label": "Link · {{t:shades_global_en_04da6c41b1f9}}"
+  },
+  {
+    "name": "shades_global_en_17beab18ae76",
+    "kind": "u",
+    "default": "tel:+966549028080",
+    "label": "Link · {{t:shades_global_en_d4bf19fc14c4}}"
+  },
+  {
+    "name": "shades_global_en_4a9e985dc8d0",
+    "kind": "u",
+    "default": "https://api.whatsapp.com/send/?phone=966548028080&text&type=phone_number&app_absent=0",
+    "label": "Link · Chat on WhatsApp"
+  },
+  {
+    "name": "shades_global_en_1403aee3779e",
+    "kind": "i",
+    "default": "{{asset}}/img/card-day-1200.webp",
+    "label": "Image · launch-img"
+  },
+  {
+    "name": "shades_global_en_12466f1a5a35",
+    "kind": "u",
+    "default": "{{route:en:book/stay}}?kind=hotel",
+    "label": "Link · {{t:shades_global_en_42f60749f00c}} {{t:"
+  },
+  {
+    "name": "shades_global_en_b73a435d8003",
+    "kind": "i",
+    "default": "{{asset}}/img/card-hotel-1200.webp",
+    "label": "Image · launch-img"
+  },
+  {
+    "name": "shades_global_en_f85d57a725a8",
+    "kind": "u",
+    "default": "{{route:en:book/stay}}?type=chalet-1",
+    "label": "Link · {{t:shades_global_en_a8da31cbab8e}} {{t:"
+  },
+  {
+    "name": "shades_global_en_b6f69fd1ef6f",
+    "kind": "i",
+    "default": "{{asset}}/img/card-chalets-1200.webp",
+    "label": "Image · launch-img"
+  },
+  {
+    "name": "shades_global_en_237759abb616",
+    "kind": "u",
+    "default": "{{route:en:book/stay}}?type=glamp-1",
+    "label": "Link · {{t:shades_global_en_84140ae86761}} {{t:"
+  },
+  {
+    "name": "shades_global_en_f0b28a1b5442",
+    "kind": "i",
+    "default": "{{asset}}/img/card-glamping-1200.webp",
+    "label": "Image · launch-img"
+  },
+  {
+    "name": "shades_global_en_68f20edeec98",
+    "kind": "i",
+    "default": "{{asset}}/img/card-membership-1200.webp",
+    "label": "Image · launch-img"
+  },
+  {
+    "name": "shades_global_en_05c6bbe07436",
+    "kind": "u",
+    "default": "{{route:ar:about}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_fa9ba6ca95a7",
+    "kind": "u",
+    "default": "{{route:ar:account}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_dbd6a7774cb0",
+    "kind": "u",
+    "default": "{{route:ar:book/stay}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_59b349e1799a",
+    "kind": "u",
+    "default": "{{route:ar:contact}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_b50ae2a41504",
+    "kind": "u",
+    "default": "{{route:ar:experience}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_c186aba7ac96",
+    "kind": "u",
+    "default": "{{route:ar:gallery}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_185c9a443b3d",
+    "kind": "u",
+    "default": "{{route:ar:}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_0dda4869e640",
+    "kind": "u",
+    "default": "{{route:ar:memberships/apply}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_9bfa2dbe3f51",
+    "kind": "t",
+    "default": "Apply now",
+    "label": "Site · span · Apply now"
+  },
+  {
+    "name": "shades_global_en_3ddee1e0f30c",
+    "kind": "u",
+    "default": "{{route:ar:memberships}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_056d559b532c",
+    "kind": "u",
+    "default": "{{route:en:memberships/apply}}",
+    "label": "Link · {{t:shades_global_en_9bfa2dbe3f51}}"
+  },
+  {
+    "name": "shades_global_en_0f90f95e15ef",
+    "kind": "u",
+    "default": "{{route:ar:my-shades}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_5d4c981f5a19",
+    "kind": "u",
+    "default": "{{route:ar:privacy}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_d144d928a542",
+    "kind": "u",
+    "default": "{{route:ar:refund-policy}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_1e1a24be9434",
+    "kind": "t",
+    "default": "Book this stay",
+    "label": "Site · span · Book this stay"
+  },
+  {
+    "name": "shades_global_en_051ced2aaea5",
+    "kind": "u",
+    "default": "{{route:ar:stay/chalets/double-bedroom}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_d2861ac1a4b3",
+    "kind": "u",
+    "default": "{{route:en:book/stay}}?type=villa-1",
+    "label": "Link · {{t:shades_global_en_1e1a24be9434}}"
+  },
+  {
+    "name": "shades_global_en_a2ea2fcd7973",
+    "kind": "u",
+    "default": "{{route:ar:stay/chalets}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_4421da472b22",
+    "kind": "u",
+    "default": "{{route:ar:stay/chalets/single-bedroom}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_f37657fd3ee9",
+    "kind": "u",
+    "default": "{{route:ar:stay/glamping}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_6fa6e26c7d12",
+    "kind": "t",
+    "default": "Book this room",
+    "label": "Site · span · Book this room"
+  },
+  {
+    "name": "shades_global_en_954724c557cd",
+    "kind": "u",
+    "default": "{{route:ar:stay/hotel/double-room}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_850a274ecac4",
+    "kind": "u",
+    "default": "{{route:en:book/stay}}?type=hotel-2",
+    "label": "Link · {{t:shades_global_en_6fa6e26c7d12}}"
+  },
+  {
+    "name": "shades_global_en_adf93edb881d",
+    "kind": "t",
+    "default": "Book a room",
+    "label": "Site · span · Book a room"
+  },
+  {
+    "name": "shades_global_en_e1a551d41377",
+    "kind": "u",
+    "default": "{{route:ar:stay/hotel}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_6a9e0ccf49d7",
+    "kind": "u",
+    "default": "{{route:ar:stay/hotel/single-room}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_7b4443c9abbe",
+    "kind": "u",
+    "default": "{{route:en:book/stay}}?type=hotel-1",
+    "label": "Link · {{t:shades_global_en_6fa6e26c7d12}}"
+  },
+  {
+    "name": "shades_global_en_3d5e19f3d25d",
+    "kind": "u",
+    "default": "{{route:ar:stay/hotel/triple-room}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_dbddbb65f314",
+    "kind": "u",
+    "default": "{{route:en:book/stay}}?type=hotel-3",
+    "label": "Link · {{t:shades_global_en_6fa6e26c7d12}}"
+  },
+  {
+    "name": "shades_global_en_0230464512a8",
+    "kind": "t",
+    "default": "Book a stay",
+    "label": "Site · span · Book a stay"
+  },
+  {
+    "name": "shades_global_en_f1d21a81aa83",
+    "kind": "u",
+    "default": "{{route:ar:stay}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_084950036f35",
+    "kind": "u",
+    "default": "{{route:en:book/stay}}",
+    "label": "Link · {{t:shades_global_en_0230464512a8}}"
+  },
+  {
+    "name": "shades_global_en_3f830106568a",
+    "kind": "u",
+    "default": "{{route:ar:terms}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_80f8f5527f82",
+    "kind": "u",
+    "default": "{{route:ar:visit}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_6752275e4cd1",
+    "kind": "u",
+    "default": "{{route:ar:whats-on}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_178340c1194f",
+    "kind": "u",
+    "default": "{{route:ar:whats-on/jazz-night}}",
+    "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  }
+]

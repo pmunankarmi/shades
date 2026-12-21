@@ -1,0 +1,578 @@
+{
+  "route": "stay",
+  "lang": "en",
+  "template": "stay",
+  "page_type": "stay",
+  "title": "Stay: hotel, chalets and glamping | Shades Beach",
+  "description": "Hotel rooms, chalets and glamping pods at Shades Beach, Durrat Al Arous, with a simple reservation request.",
+  "body_class": [],
+  "html_class": [
+    "gf"
+  ],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "Stay",
+      "label": "hero hero-sub acc-stay · p · Stay"
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "Stay for",
+      "label": "hero hero-sub acc-stay · span · Stay for"
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "the sunset.",
+      "label": "hero hero-sub acc-stay · span · the sunset."
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "Stay",
+      "label": "sec-tight · label · Stay"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "Single Room",
+      "label": "sec-tight · option · Single Room"
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "Double Room",
+      "label": "sec-tight · option · Double Room"
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "Triple Room",
+      "label": "sec-tight · option · Triple Room"
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": "Single-Bedroom Chalet",
+      "label": "sec-tight · option · Single-Bedroom Chalet"
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "Double-Bedroom Chalet",
+      "label": "sec-tight · option · Double-Bedroom Chalet"
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "Glamping Pods",
+      "label": "sec-tight · option · Glamping Pods"
+    },
+    {
+      "name": "shades_text_11",
+      "kind": "t",
+      "default": "Check-in",
+      "label": "sec-tight · b · Check-in"
+    },
+    {
+      "name": "shades_text_12",
+      "kind": "t",
+      "default": "Select a date",
+      "label": "sec-tight · span · Select a date"
+    },
+    {
+      "name": "shades_text_13",
+      "kind": "t",
+      "default": "Nights",
+      "label": "sec-tight · b · Nights"
+    },
+    {
+      "name": "shades_text_14",
+      "kind": "t",
+      "default": "1 night",
+      "label": "sec-tight · span · 1 night"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "Guests",
+      "label": "sec-tight · b · Guests"
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "2 guests",
+      "label": "sec-tight · span · 2 guests"
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "Search",
+      "label": "sec-tight · span · Search"
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "Hotel",
+      "label": "sec-tight · p · Hotel"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "Single Room",
+      "label": "sec-tight · a · Single Room"
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "1 guest",
+      "label": "sec-tight · span · 1 guest"
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "Price on request",
+      "label": "sec-tight · b · Price on request"
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "Book this room",
+      "label": "sec-tight · span · Book this room"
+    },
+    {
+      "name": "shades_text_23",
+      "kind": "t",
+      "default": "Details",
+      "label": "sec-tight · a · Details"
+    },
+    {
+      "name": "shades_text_24",
+      "kind": "t",
+      "default": "Hotel",
+      "label": "sec-tight · p · Hotel"
+    },
+    {
+      "name": "shades_text_25",
+      "kind": "t",
+      "default": "Double Room",
+      "label": "sec-tight · a · Double Room"
+    },
+    {
+      "name": "shades_text_26",
+      "kind": "t",
+      "default": "Up to 2 guests",
+      "label": "sec-tight · span · Up to 2 guests"
+    },
+    {
+      "name": "shades_text_27",
+      "kind": "t",
+      "default": "Price on request",
+      "label": "sec-tight · b · Price on request"
+    },
+    {
+      "name": "shades_text_28",
+      "kind": "t",
+      "default": "Book this room",
+      "label": "sec-tight · span · Book this room"
+    },
+    {
+      "name": "shades_text_29",
+      "kind": "t",
+      "default": "Details",
+      "label": "sec-tight · a · Details"
+    },
+    {
+      "name": "shades_text_30",
+      "kind": "t",
+      "default": "Hotel",
+      "label": "sec-tight · p · Hotel"
+    },
+    {
+      "name": "shades_text_31",
+      "kind": "t",
+      "default": "Triple Room",
+      "label": "sec-tight · a · Triple Room"
+    },
+    {
+      "name": "shades_text_32",
+      "kind": "t",
+      "default": "Up to 3 guests",
+      "label": "sec-tight · span · Up to 3 guests"
+    },
+    {
+      "name": "shades_text_33",
+      "kind": "t",
+      "default": "Price on request",
+      "label": "sec-tight · b · Price on request"
+    },
+    {
+      "name": "shades_text_34",
+      "kind": "t",
+      "default": "Book this room",
+      "label": "sec-tight · span · Book this room"
+    },
+    {
+      "name": "shades_text_35",
+      "kind": "t",
+      "default": "Details",
+      "label": "sec-tight · a · Details"
+    },
+    {
+      "name": "shades_text_36",
+      "kind": "t",
+      "default": "Chalet",
+      "label": "sec-tight · p · Chalet"
+    },
+    {
+      "name": "shades_text_37",
+      "kind": "t",
+      "default": "Single-Bedroom Chalet",
+      "label": "sec-tight · a · Single-Bedroom Chalet"
+    },
+    {
+      "name": "shades_text_38",
+      "kind": "t",
+      "default": "1 bedroom",
+      "label": "sec-tight · span · 1 bedroom"
+    },
+    {
+      "name": "shades_text_39",
+      "kind": "t",
+      "default": "Up to 2 guests",
+      "label": "sec-tight · span · Up to 2 guests"
+    },
+    {
+      "name": "shades_text_40",
+      "kind": "t",
+      "default": "From SAR 1,700",
+      "label": "sec-tight · b · From SAR 1,700"
+    },
+    {
+      "name": "shades_text_41",
+      "kind": "t",
+      "default": "/ night, incl. VAT and fees",
+      "label": "sec-tight · span · / night, incl. VAT and fees"
+    },
+    {
+      "name": "shades_text_42",
+      "kind": "t",
+      "default": "Check availability",
+      "label": "sec-tight · span · Check availability"
+    },
+    {
+      "name": "shades_text_43",
+      "kind": "t",
+      "default": "Details",
+      "label": "sec-tight · a · Details"
+    },
+    {
+      "name": "shades_text_44",
+      "kind": "t",
+      "default": "Chalet",
+      "label": "sec-tight · p · Chalet"
+    },
+    {
+      "name": "shades_text_45",
+      "kind": "t",
+      "default": "Double-Bedroom Chalet",
+      "label": "sec-tight · a · Double-Bedroom Chalet"
+    },
+    {
+      "name": "shades_text_46",
+      "kind": "t",
+      "default": "2 bedrooms",
+      "label": "sec-tight · span · 2 bedrooms"
+    },
+    {
+      "name": "shades_text_47",
+      "kind": "t",
+      "default": "Up to 2 guests",
+      "label": "sec-tight · span · Up to 2 guests"
+    },
+    {
+      "name": "shades_text_48",
+      "kind": "t",
+      "default": "From SAR 3,850",
+      "label": "sec-tight · b · From SAR 3,850"
+    },
+    {
+      "name": "shades_text_49",
+      "kind": "t",
+      "default": "/ night, incl. VAT and fees",
+      "label": "sec-tight · span · / night, incl. VAT and fees"
+    },
+    {
+      "name": "shades_text_50",
+      "kind": "t",
+      "default": "Check availability",
+      "label": "sec-tight · span · Check availability"
+    },
+    {
+      "name": "shades_text_51",
+      "kind": "t",
+      "default": "Details",
+      "label": "sec-tight · a · Details"
+    },
+    {
+      "name": "shades_text_52",
+      "kind": "t",
+      "default": "Glamping",
+      "label": "sec-tight · p · Glamping"
+    },
+    {
+      "name": "shades_text_53",
+      "kind": "t",
+      "default": "Glamping Pods",
+      "label": "sec-tight · a · Glamping Pods"
+    },
+    {
+      "name": "shades_text_54",
+      "kind": "t",
+      "default": "1 bedroom",
+      "label": "sec-tight · span · 1 bedroom"
+    },
+    {
+      "name": "shades_text_55",
+      "kind": "t",
+      "default": "Up to 2 guests",
+      "label": "sec-tight · span · Up to 2 guests"
+    },
+    {
+      "name": "shades_text_56",
+      "kind": "t",
+      "default": "From SAR 1,150",
+      "label": "sec-tight · b · From SAR 1,150"
+    },
+    {
+      "name": "shades_text_57",
+      "kind": "t",
+      "default": "/ night, incl. VAT and fees",
+      "label": "sec-tight · span · / night, incl. VAT and fees"
+    },
+    {
+      "name": "shades_text_58",
+      "kind": "t",
+      "default": "Check availability",
+      "label": "sec-tight · span · Check availability"
+    },
+    {
+      "name": "shades_text_59",
+      "kind": "t",
+      "default": "Details",
+      "label": "sec-tight · a · Details"
+    },
+    {
+      "name": "shades_text_60",
+      "kind": "t",
+      "default": "Annual or monthly chalet rental is arranged directly with the team.",
+      "label": "sec-tight · p · Annual or monthly chalet rental is arranged d"
+    },
+    {
+      "name": "shades_text_61",
+      "kind": "t",
+      "default": "+966 54 902 8080",
+      "label": "sec-tight · a · +966 54 902 8080"
+    },
+    {
+      "name": "shades_image_1",
+      "kind": "i",
+      "default": "{{asset}}/img/hero-stay-1200.webp",
+      "label": "Image · Chalets under the palms"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "{{route:en:book/stay}}?type=hotel-2",
+      "label": "Link · {{t:shades_text_17}}"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "{{route:en:stay/hotel/single-room}}",
+      "label": "Link · Single Room"
+    },
+    {
+      "name": "shades_image_2",
+      "kind": "i",
+      "default": "{{asset}}/img/hotel-single-1200.webp",
+      "label": "Image · Single Room"
+    },
+    {
+      "name": "shades_link_3",
+      "kind": "u",
+      "default": "{{route:en:stay/hotel/single-room}}",
+      "label": "Link · {{t:shades_text_19}}"
+    },
+    {
+      "name": "shades_link_4",
+      "kind": "u",
+      "default": "{{route:en:book/stay}}?type=hotel-1",
+      "label": "Link · {{t:shades_text_22}}"
+    },
+    {
+      "name": "shades_link_5",
+      "kind": "u",
+      "default": "{{route:en:stay/hotel/single-room}}",
+      "label": "Link · {{t:shades_text_23}}"
+    },
+    {
+      "name": "shades_link_6",
+      "kind": "u",
+      "default": "{{route:en:stay/hotel/double-room}}",
+      "label": "Link · Double Room"
+    },
+    {
+      "name": "shades_image_3",
+      "kind": "i",
+      "default": "{{asset}}/img/hotel-double-1200.webp",
+      "label": "Image · Double Room"
+    },
+    {
+      "name": "shades_link_7",
+      "kind": "u",
+      "default": "{{route:en:stay/hotel/double-room}}",
+      "label": "Link · {{t:shades_text_25}}"
+    },
+    {
+      "name": "shades_link_8",
+      "kind": "u",
+      "default": "{{route:en:book/stay}}?type=hotel-2",
+      "label": "Link · {{t:shades_text_28}}"
+    },
+    {
+      "name": "shades_link_9",
+      "kind": "u",
+      "default": "{{route:en:stay/hotel/double-room}}",
+      "label": "Link · {{t:shades_text_29}}"
+    },
+    {
+      "name": "shades_link_10",
+      "kind": "u",
+      "default": "{{route:en:stay/hotel/triple-room}}",
+      "label": "Link · Triple Room"
+    },
+    {
+      "name": "shades_image_4",
+      "kind": "i",
+      "default": "{{asset}}/img/hotel-triple-1200.webp",
+      "label": "Image · Triple Room"
+    },
+    {
+      "name": "shades_link_11",
+      "kind": "u",
+      "default": "{{route:en:stay/hotel/triple-room}}",
+      "label": "Link · {{t:shades_text_31}}"
+    },
+    {
+      "name": "shades_link_12",
+      "kind": "u",
+      "default": "{{route:en:book/stay}}?type=hotel-3",
+      "label": "Link · {{t:shades_text_34}}"
+    },
+    {
+      "name": "shades_link_13",
+      "kind": "u",
+      "default": "{{route:en:stay/hotel/triple-room}}",
+      "label": "Link · {{t:shades_text_35}}"
+    },
+    {
+      "name": "shades_link_14",
+      "kind": "u",
+      "default": "{{route:en:stay/chalets/single-bedroom}}",
+      "label": "Link · Single-Bedroom Chalet"
+    },
+    {
+      "name": "shades_image_5",
+      "kind": "i",
+      "default": "{{asset}}/img/card-chalets-1200.webp",
+      "label": "Image · Single-Bedroom Chalet"
+    },
+    {
+      "name": "shades_link_15",
+      "kind": "u",
+      "default": "{{route:en:stay/chalets/single-bedroom}}",
+      "label": "Link · {{t:shades_text_37}}"
+    },
+    {
+      "name": "shades_link_16",
+      "kind": "u",
+      "default": "{{route:en:book/stay}}?type=chalet-1",
+      "label": "Link · {{t:shades_text_42}}"
+    },
+    {
+      "name": "shades_link_17",
+      "kind": "u",
+      "default": "{{route:en:stay/chalets/single-bedroom}}",
+      "label": "Link · {{t:shades_text_43}}"
+    },
+    {
+      "name": "shades_link_18",
+      "kind": "u",
+      "default": "{{route:en:stay/chalets/double-bedroom}}",
+      "label": "Link · Double-Bedroom Chalet"
+    },
+    {
+      "name": "shades_image_6",
+      "kind": "i",
+      "default": "{{asset}}/img/chalet-double-int-1200.webp",
+      "label": "Image · Double-Bedroom Chalet"
+    },
+    {
+      "name": "shades_link_19",
+      "kind": "u",
+      "default": "{{route:en:stay/chalets/double-bedroom}}",
+      "label": "Link · {{t:shades_text_45}}"
+    },
+    {
+      "name": "shades_link_20",
+      "kind": "u",
+      "default": "{{route:en:book/stay}}?type=villa-1",
+      "label": "Link · {{t:shades_text_50}}"
+    },
+    {
+      "name": "shades_link_21",
+      "kind": "u",
+      "default": "{{route:en:stay/chalets/double-bedroom}}",
+      "label": "Link · {{t:shades_text_51}}"
+    },
+    {
+      "name": "shades_link_22",
+      "kind": "u",
+      "default": "{{route:en:stay/glamping}}",
+      "label": "Link · Glamping Pods"
+    },
+    {
+      "name": "shades_image_7",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06525-1200.webp",
+      "label": "Image · Glamping Pods"
+    },
+    {
+      "name": "shades_link_23",
+      "kind": "u",
+      "default": "{{route:en:stay/glamping}}",
+      "label": "Link · {{t:shades_text_53}}"
+    },
+    {
+      "name": "shades_link_24",
+      "kind": "u",
+      "default": "{{route:en:book/stay}}?type=glamp-1",
+      "label": "Link · {{t:shades_text_58}}"
+    },
+    {
+      "name": "shades_link_25",
+      "kind": "u",
+      "default": "{{route:en:stay/glamping}}",
+      "label": "Link · {{t:shades_text_59}}"
+    },
+    {
+      "name": "shades_link_26",
+      "kind": "u",
+      "default": "tel:+966549028080",
+      "label": "Link · {{t:shades_text_61}}"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "label": "Home",
+    "route": "",
+    "children": [],
+    "fragment": ""
+  },
+  {
+    "label": "Visit",
+    "route": "visit",
+    "children": [],
+    "fragment": ""
+  },
+  {
+    "label": "Stay",
+    "route": "stay",
+    "children": [
+      {
+        "label": "Hotel",
+        "route": "stay/hotel",
+        "fragment": ""
+      },
+      {
+        "label": "Chalets",
+        "route": "stay/chalets",
+        "fragment": ""
+      },
+      {
+        "label": "Glamping",
+        "route": "stay/glamping",
+        "fragment": ""
+      }
+    ],
+    "fragment": ""
+  },
+  {
+    "label": "Memberships",
+    "route": "memberships",
+    "children": [],
+    "fragment": ""
+  },
+  {
+    "label": "Experience",
+    "route": "experience",
+    "children": [
+      {
+        "label": "The Beach",
+        "route": "experience",
+        "fragment": "beach"
+      },
+      {
+        "label": "Swimming Pool",
+        "route": "experience",
+        "fragment": "pool"
+      },
+      {
+        "label": "Padel",
+        "route": "experience",
+        "fragment": "padel"
+      },
+      {
+        "label": "Food & Beverage",
+        "route": "experience",
+        "fragment": "fnb"
+      },
+      {
+        "label": "Gazebo",
+        "route": "experience",
+        "fragment": "gazebo"
+      },
+      {
+        "label": "Hookah",
+        "route": "experience",
+        "fragment": "hookah"
+      }
+    ],
+    "fragment": ""
+  },
+  {
+    "label": "What's on",
+    "route": "whats-on",
+    "children": [],
+    "fragment": ""
+  },
+  {
+    "label": "Gallery",
+    "route": "gallery",
+    "children": [],
+    "fragment": ""
+  },
+  {
+    "label": "About",
+    "route": "about",
+    "children": [],
+    "fragment": ""
+  }
+]

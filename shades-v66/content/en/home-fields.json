@@ -1,0 +1,1112 @@
+{
+  "route": "",
+  "lang": "en",
+  "template": "home",
+  "page_type": "home",
+  "title": "Shades Beach | Beach club in Durrat Al Arous, Jeddah",
+  "description": "Shades Beach is a premium beach club in Durrat Al Arous near Jeddah: day access, a hotel, chalets, glamping and memberships.",
+  "body_class": [],
+  "html_class": [
+    "gf"
+  ],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "09:00",
+      "label": "dial · span · 09:00"
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "Sun up.",
+      "label": "dial · span · Sun up."
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "FIND YOUR SHADE OF SUMMER. Beach days, late sunsets and everything in between. Welcome to Shades.",
+      "label": "dial · h1 · FIND YOUR SHADE OF SUMMER. Beach days, late s"
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "Book this shade",
+      "label": "dial · span · Book this shade"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "Book your shade",
+      "label": "Site · h2 · Book your shade"
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "Period",
+      "label": "Site · h3 · Period"
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "Day Access",
+      "label": "Site · b · Day Access"
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": "9:00 AM – 7:00 PM",
+      "label": "Site · small · 9:00 AM – 7:00 PM"
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "Premium Access",
+      "label": "Site · b · Premium Access"
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "9:00 AM – 12:00 AM",
+      "label": "Site · small · 9:00 AM – 12:00 AM"
+    },
+    {
+      "name": "shades_text_11",
+      "kind": "t",
+      "default": "Night Access",
+      "label": "Site · b · Night Access"
+    },
+    {
+      "name": "shades_text_12",
+      "kind": "t",
+      "default": "7:00 PM – 12:00 AM",
+      "label": "Site · small · 7:00 PM – 12:00 AM"
+    },
+    {
+      "name": "shades_text_13",
+      "kind": "t",
+      "default": "Night Access + Dinner",
+      "label": "Site · b · Night Access + Dinner"
+    },
+    {
+      "name": "shades_text_14",
+      "kind": "t",
+      "default": "7:00 PM – 12:00 AM",
+      "label": "Site · small · 7:00 PM – 12:00 AM"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "Date",
+      "label": "Site · h3 · Date"
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "Guests",
+      "label": "Site · h3 · Guests"
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "Couples, young adults, kids and helpers",
+      "label": "Site · button · Couples, young adults, kids and helpers"
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "incl. VAT",
+      "label": "Site · small · incl. VAT"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "Continue",
+      "label": "Site · span · Continue"
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "Five ways in",
+      "label": "choose · p · Five ways in"
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "Choose your shade.",
+      "label": "choose · h2 · Choose your shade."
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "Day access",
+      "label": "choose · span · Day access"
+    },
+    {
+      "name": "shades_text_23",
+      "kind": "t",
+      "default": "Your day. Your shade.",
+      "label": "choose · h3 · Your day. Your shade."
+    },
+    {
+      "name": "shades_text_24",
+      "kind": "t",
+      "default": "Book a day",
+      "label": "choose · span · Book a day"
+    },
+    {
+      "name": "shades_text_25",
+      "kind": "t",
+      "default": "Hotel",
+      "label": "choose · span · Hotel"
+    },
+    {
+      "name": "shades_text_26",
+      "kind": "t",
+      "default": "Wake up at Shades.",
+      "label": "choose · h3 · Wake up at Shades."
+    },
+    {
+      "name": "shades_text_27",
+      "kind": "t",
+      "default": "See the rooms",
+      "label": "choose · span · See the rooms"
+    },
+    {
+      "name": "shades_text_28",
+      "kind": "t",
+      "default": "Chalets",
+      "label": "choose · span · Chalets"
+    },
+    {
+      "name": "shades_text_29",
+      "kind": "t",
+      "default": "Sleep steps from the sand.",
+      "label": "choose · h3 · Sleep steps from the sand."
+    },
+    {
+      "name": "shades_text_30",
+      "kind": "t",
+      "default": "See chalets",
+      "label": "choose · span · See chalets"
+    },
+    {
+      "name": "shades_text_31",
+      "kind": "t",
+      "default": "Glamping",
+      "label": "choose · span · Glamping"
+    },
+    {
+      "name": "shades_text_32",
+      "kind": "t",
+      "default": "Closer to the sea.",
+      "label": "choose · h3 · Closer to the sea."
+    },
+    {
+      "name": "shades_text_33",
+      "kind": "t",
+      "default": "See glamping",
+      "label": "choose · span · See glamping"
+    },
+    {
+      "name": "shades_text_34",
+      "kind": "t",
+      "default": "Memberships",
+      "label": "choose · span · Memberships"
+    },
+    {
+      "name": "shades_text_35",
+      "kind": "t",
+      "default": "Don't just visit. Belong.",
+      "label": "choose · h3 · Don't just visit. Belong."
+    },
+    {
+      "name": "shades_text_36",
+      "kind": "t",
+      "default": "Compare memberships",
+      "label": "choose · span · Compare memberships"
+    },
+    {
+      "name": "shades_text_37",
+      "kind": "t",
+      "default": "A day at Shades",
+      "label": "journey · p · A day at Shades"
+    },
+    {
+      "name": "shades_text_38",
+      "kind": "t",
+      "default": "From first dip",
+      "label": "journey · h2 · From first dip"
+    },
+    {
+      "name": "shades_text_39",
+      "kind": "t",
+      "default": "to last song.",
+      "label": "journey · h2 · to last song."
+    },
+    {
+      "name": "shades_text_40",
+      "kind": "t",
+      "default": "09:00",
+      "label": "journey · span · 09:00"
+    },
+    {
+      "name": "shades_text_41",
+      "kind": "t",
+      "default": "09:00",
+      "label": "journey · span · 09:00"
+    },
+    {
+      "name": "shades_text_42",
+      "kind": "t",
+      "default": "Good morning",
+      "label": "journey · h3 · Good morning"
+    },
+    {
+      "name": "shades_text_43",
+      "kind": "t",
+      "default": "13:00",
+      "label": "journey · span · 13:00"
+    },
+    {
+      "name": "shades_text_44",
+      "kind": "t",
+      "default": "Sun mode",
+      "label": "journey · h3 · Sun mode"
+    },
+    {
+      "name": "shades_text_45",
+      "kind": "t",
+      "default": "17:30",
+      "label": "journey · span · 17:30"
+    },
+    {
+      "name": "shades_text_46",
+      "kind": "t",
+      "default": "Golden hour",
+      "label": "journey · h3 · Golden hour"
+    },
+    {
+      "name": "shades_text_47",
+      "kind": "t",
+      "default": "20:00",
+      "label": "journey · span · 20:00"
+    },
+    {
+      "name": "shades_text_48",
+      "kind": "t",
+      "default": "Stay for sunset",
+      "label": "journey · h3 · Stay for sunset"
+    },
+    {
+      "name": "shades_text_49",
+      "kind": "t",
+      "default": "23:00",
+      "label": "journey · span · 23:00"
+    },
+    {
+      "name": "shades_text_50",
+      "kind": "t",
+      "default": "One more song.",
+      "label": "journey · h3 · One more song."
+    },
+    {
+      "name": "shades_text_51",
+      "kind": "t",
+      "default": "Facilities",
+      "label": "facilities · p · Facilities"
+    },
+    {
+      "name": "shades_text_52",
+      "kind": "t",
+      "default": "More than a beach.",
+      "label": "facilities · h2 · More than a beach."
+    },
+    {
+      "name": "shades_text_53",
+      "kind": "t",
+      "default": "The Beach",
+      "label": "facilities · b · The Beach"
+    },
+    {
+      "name": "shades_text_54",
+      "kind": "t",
+      "default": "Swimming Pool",
+      "label": "facilities · b · Swimming Pool"
+    },
+    {
+      "name": "shades_text_55",
+      "kind": "t",
+      "default": "Padel",
+      "label": "facilities · b · Padel"
+    },
+    {
+      "name": "shades_text_56",
+      "kind": "t",
+      "default": "Food & Beverage",
+      "label": "facilities · b · Food & Beverage"
+    },
+    {
+      "name": "shades_text_57",
+      "kind": "t",
+      "default": "Gazebo",
+      "label": "facilities · b · Gazebo"
+    },
+    {
+      "name": "shades_text_58",
+      "kind": "t",
+      "default": "Hookah",
+      "label": "facilities · b · Hookah"
+    },
+    {
+      "name": "shades_text_59",
+      "kind": "t",
+      "default": "Family",
+      "label": "facilities · b · Family"
+    },
+    {
+      "name": "shades_text_60",
+      "kind": "t",
+      "default": "Entertainment",
+      "label": "facilities · b · Entertainment"
+    },
+    {
+      "name": "shades_text_61",
+      "kind": "t",
+      "default": "Sunset & Night",
+      "label": "facilities · b · Sunset & Night"
+    },
+    {
+      "name": "shades_text_62",
+      "kind": "t",
+      "default": "Explore the beach",
+      "label": "facilities · span · Explore the beach"
+    },
+    {
+      "name": "shades_text_63",
+      "kind": "t",
+      "default": "Stay",
+      "label": "stay · p · Stay"
+    },
+    {
+      "name": "shades_text_64",
+      "kind": "t",
+      "default": "Stay a little longer.",
+      "label": "stay · h2 · Stay a little longer."
+    },
+    {
+      "name": "shades_text_65",
+      "kind": "t",
+      "default": "Hotel",
+      "label": "stay · span · Hotel"
+    },
+    {
+      "name": "shades_text_66",
+      "kind": "t",
+      "default": "A room by the beach.",
+      "label": "stay · h3 · A room by the beach."
+    },
+    {
+      "name": "shades_text_67",
+      "kind": "t",
+      "default": "Single",
+      "label": "stay · span · Single"
+    },
+    {
+      "name": "shades_text_68",
+      "kind": "t",
+      "default": "Double",
+      "label": "stay · span · Double"
+    },
+    {
+      "name": "shades_text_69",
+      "kind": "t",
+      "default": "Triple",
+      "label": "stay · span · Triple"
+    },
+    {
+      "name": "shades_text_70",
+      "kind": "t",
+      "default": "See the rooms",
+      "label": "stay · span · See the rooms"
+    },
+    {
+      "name": "shades_text_71",
+      "kind": "t",
+      "default": "Chalets",
+      "label": "stay · span · Chalets"
+    },
+    {
+      "name": "shades_text_72",
+      "kind": "t",
+      "default": "A private door to the beach.",
+      "label": "stay · h3 · A private door to the beach."
+    },
+    {
+      "name": "shades_text_73",
+      "kind": "t",
+      "default": "1 or 2 bedrooms",
+      "label": "stay · span · 1 or 2 bedrooms"
+    },
+    {
+      "name": "shades_text_74",
+      "kind": "t",
+      "default": "Check availability",
+      "label": "stay · span · Check availability"
+    },
+    {
+      "name": "shades_text_75",
+      "kind": "t",
+      "default": "Glamping",
+      "label": "stay · span · Glamping"
+    },
+    {
+      "name": "shades_text_76",
+      "kind": "t",
+      "default": "Sleep closer to the sea.",
+      "label": "stay · h3 · Sleep closer to the sea."
+    },
+    {
+      "name": "shades_text_77",
+      "kind": "t",
+      "default": "Up to 2 guests",
+      "label": "stay · span · Up to 2 guests"
+    },
+    {
+      "name": "shades_text_78",
+      "kind": "t",
+      "default": "Check availability",
+      "label": "stay · span · Check availability"
+    },
+    {
+      "name": "shades_text_79",
+      "kind": "t",
+      "default": "Memberships",
+      "label": "membership · p · Memberships"
+    },
+    {
+      "name": "shades_text_80",
+      "kind": "t",
+      "default": "Don't just visit.",
+      "label": "membership · h2 · Don't just visit."
+    },
+    {
+      "name": "shades_text_81",
+      "kind": "t",
+      "default": "Belong.",
+      "label": "membership · h2 · Belong."
+    },
+    {
+      "name": "shades_text_82",
+      "kind": "t",
+      "default": "Solo",
+      "label": "membership · b · Solo"
+    },
+    {
+      "name": "shades_text_83",
+      "kind": "t",
+      "default": "From SAR 8,000",
+      "label": "membership · span · From SAR 8,000"
+    },
+    {
+      "name": "shades_text_84",
+      "kind": "t",
+      "default": "Duo",
+      "label": "membership · b · Duo"
+    },
+    {
+      "name": "shades_text_85",
+      "kind": "t",
+      "default": "From SAR 16,000",
+      "label": "membership · span · From SAR 16,000"
+    },
+    {
+      "name": "shades_text_86",
+      "kind": "t",
+      "default": "Group",
+      "label": "membership · b · Group"
+    },
+    {
+      "name": "shades_text_87",
+      "kind": "t",
+      "default": "From SAR 26,000",
+      "label": "membership · span · From SAR 26,000"
+    },
+    {
+      "name": "shades_text_88",
+      "kind": "t",
+      "default": "Compare memberships",
+      "label": "membership · span · Compare memberships"
+    },
+    {
+      "name": "shades_text_89",
+      "kind": "t",
+      "default": "Member access",
+      "label": "membership · b · Member access"
+    },
+    {
+      "name": "shades_text_90",
+      "kind": "t",
+      "default": "Guest privileges",
+      "label": "membership · b · Guest privileges"
+    },
+    {
+      "name": "shades_text_91",
+      "kind": "t",
+      "default": "20% off stays",
+      "label": "membership · b · 20% off stays"
+    },
+    {
+      "name": "shades_text_92",
+      "kind": "t",
+      "default": "Event rates",
+      "label": "membership · b · Event rates"
+    },
+    {
+      "name": "shades_text_93",
+      "kind": "t",
+      "default": "#ShadesBeach",
+      "label": "gallery · h2 · #ShadesBeach"
+    },
+    {
+      "name": "shades_text_94",
+      "kind": "t",
+      "default": "@shadesbeach",
+      "label": "gallery · a · @shadesbeach"
+    },
+    {
+      "name": "shades_text_95",
+      "kind": "t",
+      "default": "Your next beach day",
+      "label": "book · h2 · Your next beach day"
+    },
+    {
+      "name": "shades_text_96",
+      "kind": "t",
+      "default": "starts here.",
+      "label": "book · h2 · starts here."
+    },
+    {
+      "name": "shades_text_97",
+      "kind": "t",
+      "default": "Book a day",
+      "label": "book · span · Book a day"
+    },
+    {
+      "name": "shades_text_98",
+      "kind": "t",
+      "default": "Book a stay",
+      "label": "book · span · Book a stay"
+    },
+    {
+      "name": "shades_image_1",
+      "kind": "i",
+      "default": "{{asset}}/img/b-0900-1200.webp",
+      "label": "Image · Page image"
+    },
+    {
+      "name": "shades_image_2",
+      "kind": "i",
+      "default": "{{asset}}/img/b-1300-1200.webp",
+      "label": "Image · Page image"
+    },
+    {
+      "name": "shades_image_3",
+      "kind": "i",
+      "default": "{{asset}}/img/b-1730-1200.webp",
+      "label": "Image · Page image"
+    },
+    {
+      "name": "shades_image_4",
+      "kind": "i",
+      "default": "{{asset}}/img/b-2000-1200.webp",
+      "label": "Image · Page image"
+    },
+    {
+      "name": "shades_image_5",
+      "kind": "i",
+      "default": "{{asset}}/img/b-2300-1200.webp",
+      "label": "Image · Page image"
+    },
+    {
+      "name": "shades_image_6",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-sun.webp",
+      "label": "Image · sky-day"
+    },
+    {
+      "name": "shades_image_7",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-low.webp",
+      "label": "Image · sky-low"
+    },
+    {
+      "name": "shades_image_8",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-moon.webp",
+      "label": "Image · Page image"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "{{route:en:visit}}?slot=Before6PM",
+      "label": "Link · {{t:shades_text_4}}"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "{{route:en:visit}}",
+      "label": "Link · {{t:shades_text_19}}"
+    },
+    {
+      "name": "shades_link_3",
+      "kind": "u",
+      "default": "{{route:en:visit}}",
+      "label": "Link · {{t:shades_text_22}} {{t:shades_text_23}"
+    },
+    {
+      "name": "shades_image_9",
+      "kind": "i",
+      "default": "{{asset}}/img/card-day-1200.webp",
+      "label": "Image · Your day. Your shade."
+    },
+    {
+      "name": "shades_link_4",
+      "kind": "u",
+      "default": "{{route:en:stay/hotel}}",
+      "label": "Link · {{t:shades_text_25}} {{t:shades_text_26}"
+    },
+    {
+      "name": "shades_image_10",
+      "kind": "i",
+      "default": "{{asset}}/img/card-hotel-1200.webp",
+      "label": "Image · Wake up at Shades."
+    },
+    {
+      "name": "shades_link_5",
+      "kind": "u",
+      "default": "{{route:en:stay/chalets}}",
+      "label": "Link · {{t:shades_text_28}} {{t:shades_text_29}"
+    },
+    {
+      "name": "shades_image_11",
+      "kind": "i",
+      "default": "{{asset}}/img/card-chalets-1200.webp",
+      "label": "Image · Sleep steps from the sand."
+    },
+    {
+      "name": "shades_link_6",
+      "kind": "u",
+      "default": "{{route:en:stay/glamping}}",
+      "label": "Link · {{t:shades_text_31}} {{t:shades_text_32}"
+    },
+    {
+      "name": "shades_image_12",
+      "kind": "i",
+      "default": "{{asset}}/img/card-glamping-1200.webp",
+      "label": "Image · Closer to the sea."
+    },
+    {
+      "name": "shades_link_7",
+      "kind": "u",
+      "default": "{{route:en:memberships}}",
+      "label": "Link · {{t:shades_text_34}} {{t:shades_text_35}"
+    },
+    {
+      "name": "shades_image_13",
+      "kind": "i",
+      "default": "{{asset}}/img/card-membership-1200.webp",
+      "label": "Image · Don't just visit. Belong."
+    },
+    {
+      "name": "shades_image_14",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-0-morning-1200.webp",
+      "label": "Image · jplate"
+    },
+    {
+      "name": "shades_image_15",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-1-noon-1200.webp",
+      "label": "Image · jplate"
+    },
+    {
+      "name": "shades_image_16",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-2-afternoon-1200.webp",
+      "label": "Image · jplate"
+    },
+    {
+      "name": "shades_image_17",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-3-golden-1200.webp",
+      "label": "Image · jplate"
+    },
+    {
+      "name": "shades_image_18",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-4-sunset-1200.webp",
+      "label": "Image · jplate"
+    },
+    {
+      "name": "shades_image_19",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-5-dusk-1200.webp",
+      "label": "Image · jplate"
+    },
+    {
+      "name": "shades_image_20",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-6-night-1200.webp",
+      "label": "Image · jplate"
+    },
+    {
+      "name": "shades_image_21",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-sun.webp",
+      "label": "Image · jsun-day"
+    },
+    {
+      "name": "shades_image_22",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-low.webp",
+      "label": "Image · jsun-low"
+    },
+    {
+      "name": "shades_image_23",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-moon.webp",
+      "label": "Image · jsun-moon"
+    },
+    {
+      "name": "shades_link_8",
+      "kind": "u",
+      "default": "{{route:en:visit}}",
+      "label": "Link · {{t:shades_text_41}} {{t:shades_text_42}"
+    },
+    {
+      "name": "shades_image_24",
+      "kind": "i",
+      "default": "{{asset}}/img/t-0900-1200.webp",
+      "label": "Image · Good morning"
+    },
+    {
+      "name": "shades_link_9",
+      "kind": "u",
+      "default": "{{route:en:visit}}",
+      "label": "Link · {{t:shades_text_43}} {{t:shades_text_44}"
+    },
+    {
+      "name": "shades_image_25",
+      "kind": "i",
+      "default": "{{asset}}/img/t-1300-1200.webp",
+      "label": "Image · Sun mode"
+    },
+    {
+      "name": "shades_link_10",
+      "kind": "u",
+      "default": "{{route:en:visit}}",
+      "label": "Link · {{t:shades_text_45}} {{t:shades_text_46}"
+    },
+    {
+      "name": "shades_image_26",
+      "kind": "i",
+      "default": "{{asset}}/img/t-1730-1200.webp",
+      "label": "Image · Golden hour"
+    },
+    {
+      "name": "shades_link_11",
+      "kind": "u",
+      "default": "{{route:en:visit}}",
+      "label": "Link · {{t:shades_text_47}} {{t:shades_text_48}"
+    },
+    {
+      "name": "shades_image_27",
+      "kind": "i",
+      "default": "{{asset}}/img/t-2000-1200.webp",
+      "label": "Image · Stay for sunset"
+    },
+    {
+      "name": "shades_link_12",
+      "kind": "u",
+      "default": "{{route:en:visit}}",
+      "label": "Link · {{t:shades_text_49}} {{t:shades_text_50}"
+    },
+    {
+      "name": "shades_image_28",
+      "kind": "i",
+      "default": "{{asset}}/img/t-2300-1200.webp",
+      "label": "Image · One more song."
+    },
+    {
+      "name": "shades_link_13",
+      "kind": "u",
+      "default": "{{route:en:experience}}#beach",
+      "label": "Link · {{t:shades_text_53}}"
+    },
+    {
+      "name": "shades_image_29",
+      "kind": "i",
+      "default": "{{asset}}/img/f-beach-1200.webp",
+      "label": "Image · The Beach"
+    },
+    {
+      "name": "shades_link_14",
+      "kind": "u",
+      "default": "{{route:en:experience}}#pool",
+      "label": "Link · {{t:shades_text_54}}"
+    },
+    {
+      "name": "shades_image_30",
+      "kind": "i",
+      "default": "{{asset}}/img/f-pool-1200.webp",
+      "label": "Image · Swimming Pool"
+    },
+    {
+      "name": "shades_link_15",
+      "kind": "u",
+      "default": "{{route:en:experience}}#padel",
+      "label": "Link · {{t:shades_text_55}}"
+    },
+    {
+      "name": "shades_image_31",
+      "kind": "i",
+      "default": "{{asset}}/img/f-padel-1200.webp",
+      "label": "Image · Padel"
+    },
+    {
+      "name": "shades_link_16",
+      "kind": "u",
+      "default": "{{route:en:experience}}#fnb",
+      "label": "Link · {{t:shades_text_56}}"
+    },
+    {
+      "name": "shades_image_32",
+      "kind": "i",
+      "default": "{{asset}}/img/f-fnb-1200.webp",
+      "label": "Image · Food & Beverage"
+    },
+    {
+      "name": "shades_link_17",
+      "kind": "u",
+      "default": "{{route:en:experience}}#gazebo",
+      "label": "Link · {{t:shades_text_57}}"
+    },
+    {
+      "name": "shades_image_33",
+      "kind": "i",
+      "default": "{{asset}}/img/f-gazebo-1200.webp",
+      "label": "Image · Gazebo"
+    },
+    {
+      "name": "shades_link_18",
+      "kind": "u",
+      "default": "{{route:en:experience}}#hookah",
+      "label": "Link · {{t:shades_text_58}}"
+    },
+    {
+      "name": "shades_image_34",
+      "kind": "i",
+      "default": "{{asset}}/img/f-hookah-1200.webp",
+      "label": "Image · Hookah"
+    },
+    {
+      "name": "shades_link_19",
+      "kind": "u",
+      "default": "{{route:en:experience}}#family",
+      "label": "Link · {{t:shades_text_59}}"
+    },
+    {
+      "name": "shades_image_35",
+      "kind": "i",
+      "default": "{{asset}}/img/f-family-1200.webp",
+      "label": "Image · Family"
+    },
+    {
+      "name": "shades_link_20",
+      "kind": "u",
+      "default": "{{route:en:experience}}#entertainment",
+      "label": "Link · {{t:shades_text_60}}"
+    },
+    {
+      "name": "shades_image_36",
+      "kind": "i",
+      "default": "{{asset}}/img/f-entertainment-1200.webp",
+      "label": "Image · Entertainment"
+    },
+    {
+      "name": "shades_link_21",
+      "kind": "u",
+      "default": "{{route:en:experience}}#sunset",
+      "label": "Link · {{t:shades_text_61}}"
+    },
+    {
+      "name": "shades_image_37",
+      "kind": "i",
+      "default": "{{asset}}/img/f-sunset-1200.webp",
+      "label": "Image · Sunset & Night"
+    },
+    {
+      "name": "shades_link_22",
+      "kind": "u",
+      "default": "{{route:en:experience}}",
+      "label": "Link · {{t:shades_text_62}}"
+    },
+    {
+      "name": "shades_link_23",
+      "kind": "u",
+      "default": "{{route:en:stay/hotel}}",
+      "label": "Link · {{t:shades_text_65}} {{t:shades_text_66}"
+    },
+    {
+      "name": "shades_image_38",
+      "kind": "i",
+      "default": "{{asset}}/img/hero-hotel-1200.webp",
+      "label": "Image · The hotel"
+    },
+    {
+      "name": "shades_link_24",
+      "kind": "u",
+      "default": "{{route:en:stay/chalets}}",
+      "label": "Link · {{t:shades_text_71}} {{t:shades_text_72}"
+    },
+    {
+      "name": "shades_image_39",
+      "kind": "i",
+      "default": "{{asset}}/img/card-chalets-1200.webp",
+      "label": "Image · Chalets"
+    },
+    {
+      "name": "shades_link_25",
+      "kind": "u",
+      "default": "{{route:en:stay/glamping}}",
+      "label": "Link · {{t:shades_text_75}} {{t:shades_text_76}"
+    },
+    {
+      "name": "shades_image_40",
+      "kind": "i",
+      "default": "{{asset}}/img/hero-glamping-1200.webp",
+      "label": "Image · Glamping pods"
+    },
+    {
+      "name": "shades_link_26",
+      "kind": "u",
+      "default": "{{route:en:memberships}}?tier=solo",
+      "label": "Link · {{t:shades_text_82}} {{t:shades_text_83}"
+    },
+    {
+      "name": "shades_link_27",
+      "kind": "u",
+      "default": "{{route:en:memberships}}?tier=duo",
+      "label": "Link · {{t:shades_text_84}} {{t:shades_text_85}"
+    },
+    {
+      "name": "shades_link_28",
+      "kind": "u",
+      "default": "{{route:en:memberships}}?tier=group",
+      "label": "Link · {{t:shades_text_86}} {{t:shades_text_87}"
+    },
+    {
+      "name": "shades_link_29",
+      "kind": "u",
+      "default": "{{route:en:memberships}}#compare",
+      "label": "Link · {{t:shades_text_88}}"
+    },
+    {
+      "name": "shades_link_30",
+      "kind": "u",
+      "default": "https://www.instagram.com/shadesbeach/",
+      "label": "Link · {{t:shades_text_94}}"
+    },
+    {
+      "name": "shades_link_31",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06503-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_41",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06503-1200.webp",
+      "label": "Image · Loungers and umbrellas along the shoreline"
+    },
+    {
+      "name": "shades_link_32",
+      "kind": "u",
+      "default": "{{asset}}/img/g-sunglasses-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_42",
+      "kind": "i",
+      "default": "{{asset}}/img/g-sunglasses-1200.webp",
+      "label": "Image · Fresh drinks made at the bar"
+    },
+    {
+      "name": "shades_link_33",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06429-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_43",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06429-1200.webp",
+      "label": "Image · The pool and palm garden"
+    },
+    {
+      "name": "shades_link_34",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06456-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_44",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06456-1200.webp",
+      "label": "Image · Chalets under the palms"
+    },
+    {
+      "name": "shades_link_35",
+      "kind": "u",
+      "default": "{{asset}}/img/g-mocktail-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_45",
+      "kind": "i",
+      "default": "{{asset}}/img/g-mocktail-1200.webp",
+      "label": "Image · A cold drink in the shade"
+    },
+    {
+      "name": "shades_link_36",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06496-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_46",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06496-1200.webp",
+      "label": "Image · Fringed umbrellas under the palms"
+    },
+    {
+      "name": "shades_image_47",
+      "kind": "i",
+      "default": "{{asset}}/img/cta-1200.webp",
+      "label": "Image · Page image"
+    },
+    {
+      "name": "shades_link_37",
+      "kind": "u",
+      "default": "{{route:en:visit}}",
+      "label": "Link · {{t:shades_text_97}}"
+    },
+    {
+      "name": "shades_link_38",
+      "kind": "u",
+      "default": "{{route:en:stay}}",
+      "label": "Link · {{t:shades_text_98}}"
+    }
+  ]
+}

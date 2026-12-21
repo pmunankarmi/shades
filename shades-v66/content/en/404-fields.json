@@ -1,0 +1,44 @@
+{
+  "route": "404",
+  "lang": "en",
+  "template": "404",
+  "page_type": "",
+  "title": "Page not found | Shades Beach",
+  "description": "Shades Beach is a premium beach club in Durrat Al Arous near Jeddah: day access, a hotel, chalets, glamping and memberships.",
+  "body_class": [],
+  "html_class": [
+    "gf"
+  ],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "Lost the shade?",
+      "label": "sec wheel-sec · h2 · Lost the shade?"
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "That page is not here. The beach is.",
+      "label": "sec wheel-sec · p · That page is not here. The beach is."
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "Home",
+      "label": "sec wheel-sec · span · Home"
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "Book now",
+      "label": "sec wheel-sec · span · Book now"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "{{route:en:}}",
+      "label": "Link · {{t:shades_text_3}}"
+    }
+  ]
+}

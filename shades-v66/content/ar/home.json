@@ -1,0 +1,1038 @@
+{
+  "lang": "ar",
+  "dir": "rtl",
+  "buildDate": "2026-12-17",
+  "site": {
+    "contact": {
+      "phone": "+966549028080",
+      "phone_display": "+966 54 902 8080",
+      "phone_alt": "+966563834496",
+      "phone_alt_display": "+966 56 383 4496",
+      "email": "info@shadesbeach.com",
+      "whatsapp": "966548028080",
+      "address": {
+        "en": "Durrat Al Arous, Jeddah, Saudi Arabia",
+        "ar": "درة العروس، جدة، المملكة العربية السعودية"
+      },
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Shades+Beach+Durrat+Al+Arous"
+    },
+    "hours": {
+      "days": {
+        "en": "Monday to Saturday",
+        "ar": "من الاثنين إلى السبت"
+      },
+      "time": {
+        "en": "9:00 AM to 12:00 AM",
+        "ar": "من 9 صباحًا حتى منتصف الليل"
+      },
+      "open": "09:00",
+      "close": "24:00",
+      "closed_weekdays": [
+        0
+      ],
+      "closed_note": {
+        "en": "Closed on Sundays",
+        "ar": "نغلق أبوابنا أيام الأحد"
+      },
+      "customer_service": {
+        "days": {
+          "en": "Wednesday to Saturday",
+          "ar": "من الأربعاء إلى السبت"
+        },
+        "time": {
+          "en": "9 AM to 5 PM",
+          "ar": "من 9 صباحًا إلى 5 مساءً"
+        }
+      }
+    },
+    "booking": {
+      "max_guests_per_visit": 20,
+      "max_guests_per_stay_booking": 2,
+      "max_nights": 14,
+      "stay_deposit_sar": 500,
+      "advance_window_months": 3,
+      "no_online_payment": true,
+      "payment_note": {
+        "en": "Bookings are submitted as requests and confirmed by Shades by email. Payment is settled after confirmation; for stays, within 24 hours during working hours.",
+        "ar": "بعد إرسال طلب الحجز، نؤكّده لك عبر البريد الإلكتروني. يتم السداد بعد التأكيد، ولحجوزات الإقامة مهلة سداد قدرها 24 ساعة مع مراعاة أوقات العمل الرسمية."
+      }
+    },
+    "taxes": {
+      "vat_rate": 0.15,
+      "municipality_fee_rate_stays": 0.025,
+      "municipality_fee_rate_visits": 0.0
+    }
+  },
+  "pricing": {
+    "sampled_on": "2026-09-30",
+    "vat_rate": 0.15,
+    "visit": {
+      "day_types": {
+        "weekday": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "weekend": [
+          5,
+          6
+        ],
+        "closed": [
+          0
+        ]
+      },
+      "categories": [
+        "couples",
+        "ladies",
+        "gentlemen",
+        "youngAdults",
+        "kids",
+        "householdAssistants"
+      ],
+      "unit_pre_tax": {
+        "weekday": {
+          "Before6PM": {
+            "couples": 347.83,
+            "ladies": 173.91,
+            "gentlemen": 304.35,
+            "youngAdults": 173.91,
+            "kids": 52.17,
+            "householdAssistants": 52.17
+          },
+          "PremiumSlot": {
+            "couples": 608.7,
+            "ladies": 304.34,
+            "gentlemen": 565.22,
+            "youngAdults": 304.35,
+            "kids": 52.17,
+            "householdAssistants": 52.17
+          },
+          "After6PM_NoDinner": {
+            "couples": 208.7,
+            "ladies": 104.35,
+            "gentlemen": 104.35,
+            "youngAdults": 104.35,
+            "kids": 52.17,
+            "householdAssistants": 52.17
+          },
+          "After6PM_Dinner": {
+            "couples": 347.83,
+            "ladies": 173.91,
+            "gentlemen": 173.91,
+            "youngAdults": 173.91,
+            "kids": 52.17,
+            "householdAssistants": 52.17
+          }
+        },
+        "weekend": {
+          "Before6PM": {
+            "couples": 486.96,
+            "ladies": 243.48,
+            "gentlemen": 434.78,
+            "youngAdults": 243.48,
+            "kids": 52.17,
+            "householdAssistants": 52.17
+          },
+          "PremiumSlot": {
+            "couples": 608.7,
+            "ladies": 304.34,
+            "gentlemen": 565.22,
+            "youngAdults": 304.35,
+            "kids": 52.17,
+            "householdAssistants": 52.17
+          },
+          "After6PM_NoDinner": {
+            "couples": 240,
+            "ladies": 120,
+            "gentlemen": 120,
+            "youngAdults": 120,
+            "kids": 52.17,
+            "householdAssistants": 52.17
+          },
+          "After6PM_Dinner": {
+            "couples": 400,
+            "ladies": 200,
+            "gentlemen": 200,
+            "youngAdults": 200,
+            "kids": 52.17,
+            "householdAssistants": 52.17
+          }
+        }
+      },
+      "couple_rule": "Adult ladies and gentlemen are paired into couples: couples = min(ladies+couples, gentlemen+couples). Kids, young adults and household assistants never form couples.",
+      "min_adults": 1,
+      "max_guests": 30
+    },
+    "stay": {
+      "muni_rate": 0.025,
+      "by_type": {
+        "chalet-1": {
+          "mon_wed": 1700,
+          "thu": 2300,
+          "fri": 2300
+        },
+        "villa-1": {
+          "mon_wed": 3850,
+          "thu": 5150,
+          "fri": 5150
+        },
+        "glamp-1": {
+          "mon_wed": 1150,
+          "thu": 1350,
+          "fri": 1750
+        }
+      },
+      "closed_checkin_weekdays": [
+        6,
+        0
+      ]
+    }
+  },
+  "timeslots": [
+    {
+      "name": "Before6PM",
+      "order": 0,
+      "start": "09:00",
+      "end": "19:00",
+      "label": {
+        "en": "Day Access",
+        "ar": "الدخول النهاري"
+      },
+      "time": {
+        "en": "9:00 AM – 7:00 PM",
+        "ar": "من 9 صباحًا إلى 7 مساءً"
+      },
+      "note": {
+        "en": "Beach and pool day",
+        "ar": "يوم بين الشاطئ والمسبح"
+      }
+    },
+    {
+      "name": "PremiumSlot",
+      "order": 2,
+      "start": "09:00",
+      "end": "24:00",
+      "label": {
+        "en": "Premium Access",
+        "ar": "الدخول المميّز"
+      },
+      "time": {
+        "en": "9:00 AM – 12:00 AM",
+        "ar": "من 9 صباحًا حتى منتصف الليل"
+      },
+      "note": {
+        "en": "All facilities included",
+        "ar": "يشمل جميع المرافق"
+      }
+    },
+    {
+      "name": "After6PM_NoDinner",
+      "order": 3,
+      "start": "19:00",
+      "end": "24:00",
+      "label": {
+        "en": "Night Access",
+        "ar": "الدخول المسائي"
+      },
+      "time": {
+        "en": "7:00 PM – 12:00 AM",
+        "ar": "من 7 مساءً حتى منتصف الليل"
+      },
+      "note": {
+        "en": "Evening atmosphere",
+        "ar": "أجواء مسائية"
+      }
+    },
+    {
+      "name": "After6PM_Dinner",
+      "order": 4,
+      "start": "19:00",
+      "end": "24:00",
+      "label": {
+        "en": "Night Access + Dinner",
+        "ar": "الدخول المسائي مع العشاء"
+      },
+      "time": {
+        "en": "7:00 PM – 12:00 AM",
+        "ar": "من 7 مساءً حتى منتصف الليل"
+      },
+      "note": {
+        "en": "Dinner included",
+        "ar": "يشمل العشاء"
+      }
+    }
+  ],
+  "stays": {
+    "items": [
+      {
+        "id": "hotel-1",
+        "slug": "single-room",
+        "kind": "hotel",
+        "request_only": true,
+        "name": {
+          "en": "Single Room",
+          "ar": "غرفة فردية"
+        },
+        "short": {
+          "en": "Single",
+          "ar": "فردية"
+        },
+        "bedrooms": 1,
+        "guests_per_booking": 1,
+        "blurb": {
+          "en": "A quiet room for one, with the beach and the club right outside.",
+          "ar": "غرفة هادئة لشخص واحد، وعلى بُعد خطوات منها الشاطئ ومرافق النادي."
+        },
+        "hero": "hotel-single",
+        "images": [
+          "hotel-single",
+          "hero-hotel",
+          "hotel-lobby"
+        ],
+        "accent": "t1",
+        "search": {
+          "en": "Single Room at the Shades Beach hotel, Durrat Al Arous. Choose your dates and send a request.",
+          "ar": "اختر تواريخ إقامتك في غرفة فردية بفندق شيدز بيتش في درة العروس وأرسل طلب الحجز."
+        }
+      },
+      {
+        "id": "hotel-2",
+        "slug": "double-room",
+        "kind": "hotel",
+        "request_only": true,
+        "name": {
+          "en": "Double Room",
+          "ar": "غرفة مزدوجة"
+        },
+        "short": {
+          "en": "Double",
+          "ar": "مزدوجة"
+        },
+        "bedrooms": 1,
+        "guests_per_booking": 2,
+        "blurb": {
+          "en": "A room for two. Swim, dine, sleep, and do it again tomorrow.",
+          "ar": "غرفة لشخصين. استمتعا بالسباحة والعشاء وليلة هادئة، وفي الغد لكما أن تعيدا الكرّة."
+        },
+        "hero": "hotel-double",
+        "images": [
+          "hotel-double",
+          "hero-hotel",
+          "hotel-lobby"
+        ],
+        "accent": "t2",
+        "search": {
+          "en": "Double Room at the Shades Beach hotel, Durrat Al Arous. Choose your dates and send a request.",
+          "ar": "اختر تواريخ إقامتك في غرفة مزدوجة بفندق شيدز بيتش في درة العروس وأرسل طلب الحجز."
+        }
+      },
+      {
+        "id": "hotel-3",
+        "slug": "triple-room",
+        "kind": "hotel",
+        "request_only": true,
+        "name": {
+          "en": "Triple Room",
+          "ar": "غرفة ثلاثية"
+        },
+        "short": {
+          "en": "Triple",
+          "ar": "ثلاثية"
+        },
+        "bedrooms": 1,
+        "guests_per_booking": 3,
+        "blurb": {
+          "en": "Room for three, so nobody has to leave before sunset.",
+          "ar": "غرفة تتّسع لثلاثة، لتستمتعوا جميعًا بالغروب دون أن يضطر أحد إلى المغادرة مبكرًا."
+        },
+        "hero": "hotel-triple",
+        "images": [
+          "hotel-triple",
+          "hero-hotel",
+          "hotel-lobby"
+        ],
+        "accent": "t3",
+        "search": {
+          "en": "Triple Room at the Shades Beach hotel, Durrat Al Arous. Choose your dates and send a request.",
+          "ar": "اختر تواريخ إقامتك في غرفة ثلاثية بفندق شيدز بيتش في درة العروس وأرسل طلب الحجز."
+        }
+      },
+      {
+        "id": "chalet-1",
+        "slug": "single-bedroom-chalet",
+        "kind": "chalet",
+        "name": {
+          "en": "Single-Bedroom Chalet",
+          "ar": "شاليه بغرفة نوم واحدة"
+        },
+        "short": {
+          "en": "Single-bedroom",
+          "ar": "غرفة نوم واحدة"
+        },
+        "bedrooms": 1,
+        "guests_per_booking": 2,
+        "blurb": {
+          "en": "A private chalet steps from the pool and the sand, with the whole club as your garden.",
+          "ar": "شاليه خاص على بُعد خطوات من المسبح والرمال، كأنّ النادي بأكمله حديقتك."
+        },
+        "hero": "chalet-int",
+        "images": [
+          "card-chalets",
+          "chalet-int",
+          "DSC06456",
+          "hero-stay"
+        ],
+        "accent": "t5",
+        "search": {
+          "en": "Single-Bedroom Chalet at Shades Beach, Durrat Al Arous: rates, open dates and booking.",
+          "ar": "اطّلع على الأسعار والتواريخ المتاحة واحجز شاليهًا بغرفة نوم واحدة في شيدز بيتش بدرة العروس."
+        }
+      },
+      {
+        "id": "villa-1",
+        "slug": "double-bedroom-chalet",
+        "kind": "chalet",
+        "name": {
+          "en": "Double-Bedroom Chalet",
+          "ar": "شاليه بغرفتي نوم"
+        },
+        "short": {
+          "en": "Double-bedroom",
+          "ar": "غرفتا نوم"
+        },
+        "bedrooms": 2,
+        "guests_per_booking": 2,
+        "blurb": {
+          "en": "Two bedrooms and a shared living space for a longer, easier stay by the sea.",
+          "ar": "غرفتا نوم وصالة تجمعكم، لتستمتعوا بإقامة أطول وأكثر راحة على شاطئ البحر."
+        },
+        "hero": "chalet-double-int",
+        "images": [
+          "chalet-double-int",
+          "DSC06456",
+          "DSC06440",
+          "hero-stay"
+        ],
+        "accent": "t4",
+        "search": {
+          "en": "Double-Bedroom Chalet at Shades Beach, Durrat Al Arous: rates, open dates and booking.",
+          "ar": "اطّلع على الأسعار والتواريخ المتاحة واحجز شاليهًا بغرفتي نوم في شيدز بيتش بدرة العروس."
+        }
+      },
+      {
+        "id": "glamp-1",
+        "slug": "glamping",
+        "kind": "glamping",
+        "name": {
+          "en": "Glamping Pods",
+          "ar": "أكواخ التخييم الفاخر"
+        },
+        "short": {
+          "en": "Glamping pod",
+          "ar": "خيمة جلامبينج"
+        },
+        "bedrooms": 1,
+        "guests_per_booking": 2,
+        "blurb": {
+          "en": "Arched pods on the lawn, a few steps from the water. Fall asleep to the sea and wake up in it.",
+          "ar": "أكواخ مقوّسة وسط المساحات الخضراء، تفصلها عن البحر خطوات. نَم على صوت الموج وابدأ صباحك بالسباحة."
+        },
+        "hero": "glamping-int",
+        "images": [
+          "DSC06525",
+          "glamping-int",
+          "glamping-ext-morning",
+          "hero-glamping"
+        ],
+        "accent": "t3",
+        "search": {
+          "en": "Glamping Pods at Shades Beach, Durrat Al Arous: rates, open dates and booking.",
+          "ar": "تعرّف على أسعار أكواخ التخييم الفاخر في شيدز بيتش بدرة العروس، واختر من التواريخ المتاحة واحجز إقامتك."
+        }
+      }
+    ],
+    "open_dates": [
+      "2026-09-29",
+      "2026-09-30",
+      "2026-10-01",
+      "2026-10-02",
+      "2026-10-05",
+      "2026-10-06",
+      "2026-10-07",
+      "2026-10-08",
+      "2026-10-09",
+      "2026-10-12",
+      "2026-10-13",
+      "2026-10-14",
+      "2026-10-15",
+      "2026-10-16",
+      "2026-10-19",
+      "2026-10-20",
+      "2026-10-21",
+      "2026-10-22",
+      "2026-10-23",
+      "2026-10-26",
+      "2026-10-27",
+      "2026-10-28",
+      "2026-10-29",
+      "2026-10-30",
+      "2026-11-02",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-09",
+      "2026-11-10",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-28",
+      "2026-12-29"
+    ],
+    "deposit_sar": 500
+  },
+  "booking": {
+    "service": "",
+    "system_site": "",
+    "live_hosts": [],
+    "test_suffix": ".invalid",
+    "local_service": "http://localhost:4623/"
+  },
+  "memberships": {
+    "hours": {
+      "en": "Monday to Saturday, 9:00 AM to 12:00 AM",
+      "ar": "من الاثنين إلى السبت، من 9 صباحًا حتى منتصف الليل"
+    },
+    "offer": {
+      "enabled": false,
+      "id": "national-day",
+      "label": {
+        "en": "National Day Offer",
+        "ar": "عرض اليوم الوطني"
+      },
+      "ends": null
+    },
+    "tiers": [
+      {
+        "id": "solo",
+        "label": {
+          "en": "Solo",
+          "ar": "فردية"
+        },
+        "members": 1,
+        "tagline": {
+          "en": "One member. Your beach, your schedule.",
+          "ar": "عضوية لشخص واحد. استمتعي بالشاطئ في الوقت الذي يناسبك."
+        },
+        "variants": [
+          {
+            "id": "ladies",
+            "label": {
+              "en": "Ladies",
+              "ar": "السيدات"
+            },
+            "card": {
+              "en": "Solo (Ladies)",
+              "ar": "العضوية الفردية للسيدات"
+            }
+          },
+          {
+            "id": "gentlemen",
+            "label": {
+              "en": "Gentlemen",
+              "ar": "الرجال"
+            },
+            "card": {
+              "en": "Solo (Gentlemen)",
+              "ar": "العضوية الفردية للرجال"
+            },
+            "tagline": {
+              "en": "One member. Your beach, your schedule.",
+              "ar": "عضوية لشخص واحد. استمتع بالشاطئ في الوقت الذي يناسبك."
+            }
+          }
+        ],
+        "benefits": {
+          "paid_guests": 4,
+          "paid_guests_period": {
+            "en": "per month",
+            "ar": "شهريًا"
+          },
+          "comp_guests": 2,
+          "comp_period": {
+            "en": "per month",
+            "ar": "شهريًا"
+          },
+          "accommodation_discount": 20,
+          "event_rates": true
+        }
+      },
+      {
+        "id": "duo",
+        "label": {
+          "en": "Duo",
+          "ar": "ثنائية"
+        },
+        "members": 2,
+        "tagline": {
+          "en": "For couples. Two members on one membership.",
+          "ar": "للأزواج، عضوية واحدة تجمعكما."
+        },
+        "benefits": {
+          "paid_guests": 6,
+          "paid_guests_period": {
+            "en": "per month",
+            "ar": "شهريًا"
+          },
+          "comp_guests": 3,
+          "comp_period": {
+            "en": "per month",
+            "ar": "شهريًا"
+          },
+          "accommodation_discount": 20,
+          "event_rates": true
+        }
+      },
+      {
+        "id": "group",
+        "label": {
+          "en": "Group",
+          "ar": "جماعية"
+        },
+        "members": 4,
+        "tagline": {
+          "en": "Up to four members. The whole crew, all season.",
+          "ar": "عضوية تجمع حتى أربعة أشخاص لتقضوا الموسم معًا."
+        },
+        "benefits": {
+          "paid_guests": 10,
+          "paid_guests_period": {
+            "en": "per month",
+            "ar": "شهريًا"
+          },
+          "comp_guests": 4,
+          "comp_period": {
+            "en": "per month",
+            "ar": "شهريًا"
+          },
+          "accommodation_discount": 20,
+          "event_rates": true
+        }
+      }
+    ],
+    "durations": [
+      {
+        "months": 12,
+        "label": {
+          "en": "1 year",
+          "ar": "سنة كاملة"
+        }
+      },
+      {
+        "months": 6,
+        "label": {
+          "en": "6 months",
+          "ar": "6 أشهر"
+        }
+      }
+    ],
+    "packages": [
+      {
+        "package": 1,
+        "tier": "solo",
+        "variant": "ladies",
+        "months": 12,
+        "price": 12000,
+        "offer_price": null
+      },
+      {
+        "package": 4,
+        "tier": "solo",
+        "variant": "ladies",
+        "months": 6,
+        "price": 8000,
+        "offer_price": null
+      },
+      {
+        "package": 11,
+        "tier": "solo",
+        "variant": "gentlemen",
+        "months": 12,
+        "price": 16500,
+        "offer_price": null
+      },
+      {
+        "package": 2,
+        "tier": "duo",
+        "variant": null,
+        "months": 12,
+        "price": 24000,
+        "offer_price": null
+      },
+      {
+        "package": 5,
+        "tier": "duo",
+        "variant": null,
+        "months": 6,
+        "price": 16000,
+        "offer_price": null
+      },
+      {
+        "package": 3,
+        "tier": "group",
+        "variant": null,
+        "months": 12,
+        "price": 42000,
+        "offer_price": null
+      },
+      {
+        "package": 6,
+        "tier": "group",
+        "variant": null,
+        "months": 6,
+        "price": 26000,
+        "offer_price": null
+      }
+    ],
+    "gender_note": {
+      "en": "Solo membership is priced separately for ladies and gentlemen. Gentlemen's Solo is currently offered as a 1-year membership.",
+      "ar": "يختلف سعر العضوية الفردية للسيدات عنه للرجال. وتتوفّر حاليًا للرجال لمدة سنة فقط."
+    },
+    "application": {
+      "requires_account": true,
+      "id_types": [
+        "National ID",
+        "Iqama",
+        "Passport"
+      ],
+      "titles": [
+        "Mr.",
+        "Mrs.",
+        "Miss"
+      ],
+      "fields_primary": [
+        "title",
+        "firstName",
+        "lastName",
+        "dob",
+        "gender",
+        "phone",
+        "email",
+        "idNumber",
+        "idType",
+        "nationality",
+        "residency",
+        "homeAddress",
+        "jobTitle",
+        "companyName",
+        "memberOther",
+        "memberOtherBeach",
+        "photo"
+      ],
+      "fields_additional_extra": [
+        "relationship",
+        "photo"
+      ],
+      "extra": [
+        "referrer",
+        "hearAbout"
+      ],
+      "outcome": {
+        "en": "Applications are reviewed by Shades. You receive the decision and payment details by email.",
+        "ar": "نراجع طلبك ثم نبلغك بالقرار عبر البريد الإلكتروني، ونرسل إليك تفاصيل السداد عند القبول."
+      }
+    }
+  },
+  "events": [
+    {
+      "id": "jazz-night",
+      "category": "music",
+      "date": "2026-12-18",
+      "time": null,
+      "title": {
+        "en": "Jazz Night",
+        "ar": "ليلة الجاز"
+      },
+      "blurb": {
+        "en": "An evening of live jazz by the sea.",
+        "ar": "أمسية على البحر مع عزف حيّ لموسيقى الجاز."
+      },
+      "location": {
+        "en": "Shades Beach, Durrat Al Arous",
+        "ar": "شيدز بيتش، درة العروس"
+      },
+      "image": "ev-music",
+      "slot": "JazzNight",
+      "checked": "2026-12-16",
+      "units": {
+        "couples": 217.39,
+        "ladies": 130.43,
+        "gentlemen": 173.91,
+        "youngAdults": 0,
+        "kids": 52.17,
+        "householdAssistants": 52.17
+      },
+      "book": {
+        "en": "Book Jazz Night",
+        "ar": "احجز تذكرتك لليلة الجاز"
+      },
+      "dow": 4
+    }
+  ],
+  "eventCategories": [
+    {
+      "id": "music",
+      "label": {
+        "en": "Music",
+        "ar": "موسيقى"
+      },
+      "accent": "t3"
+    },
+    {
+      "id": "family",
+      "label": {
+        "en": "Family",
+        "ar": "أحد أفراد العائلة"
+      },
+      "accent": "t5"
+    },
+    {
+      "id": "sport",
+      "label": {
+        "en": "Sport",
+        "ar": "رياضة"
+      },
+      "accent": "t1"
+    },
+    {
+      "id": "food",
+      "label": {
+        "en": "Food",
+        "ar": "طعام"
+      },
+      "accent": "t4"
+    },
+    {
+      "id": "special",
+      "label": {
+        "en": "Special Event",
+        "ar": "فعالية خاصة"
+      },
+      "accent": "deep"
+    }
+  ],
+  "routes": {
+    "home": "{{route:ar:}}",
+    "visit": "{{route:ar:visit}}",
+    "stay": "{{route:ar:stay}}",
+    "hotel": "{{route:ar:stay/hotel}}",
+    "hotel-1": "{{route:ar:stay/hotel/single-room}}",
+    "hotel-2": "{{route:ar:stay/hotel/double-room}}",
+    "hotel-3": "{{route:ar:stay/hotel/triple-room}}",
+    "chalets": "{{route:ar:stay/chalets}}",
+    "chalet-1": "{{route:ar:stay/chalets/single-bedroom}}",
+    "villa-1": "{{route:ar:stay/chalets/double-bedroom}}",
+    "glamp-1": "{{route:ar:stay/glamping}}",
+    "book-stay": "{{route:ar:book/stay}}",
+    "memberships": "{{route:ar:memberships}}",
+    "join": "{{route:ar:memberships/apply}}",
+    "experience": "{{route:ar:experience}}",
+    "whats-on": "{{route:ar:whats-on}}",
+    "gallery": "{{route:ar:gallery}}",
+    "about": "{{route:ar:about}}",
+    "contact": "{{route:ar:contact}}",
+    "terms": "{{route:ar:terms}}",
+    "refunds": "{{route:ar:refund-policy}}",
+    "privacy": "{{route:ar:privacy}}",
+    "login": "{{route:ar:account}}",
+    "my": "{{route:ar:my-shades}}",
+    "design": "{{route:ar:design-system}}",
+    "audit": "{{route:ar:audit}}",
+    "404": "{{route:ar:404}}"
+  },
+  "i18n": {
+    "months": [
+      "يناير",
+      "فبراير",
+      "مارس",
+      "أبريل",
+      "مايو",
+      "يونيو",
+      "يوليو",
+      "أغسطس",
+      "سبتمبر",
+      "أكتوبر",
+      "نوفمبر",
+      "ديسمبر"
+    ],
+    "days": [
+      "الأحد",
+      "الاثنين",
+      "الثلاثاء",
+      "الأربعاء",
+      "الخميس",
+      "الجمعة",
+      "السبت"
+    ],
+    "daysShort": [
+      "الأحد",
+      "الاثنين",
+      "الثلاثاء",
+      "الأربعاء",
+      "الخميس",
+      "الجمعة",
+      "السبت"
+    ],
+    "available": "متاح",
+    "closed": "مغلق",
+    "soldOut": "نفدت التذاكر",
+    "limited": "محدود",
+    "checking": "جارٍ التحقّق من التوافر…",
+    "sunday": "نغلق أبوابنا أيام الأحد",
+    "past": "تاريخ مضى",
+    "outOfRange": "يمكنك الحجز قبل الموعد بثلاثة أشهر كحد أقصى",
+    "selectDate": "اختر التاريخ",
+    "selectSlot": "اختر فترة الزيارة",
+    "guests": "الضيوف",
+    "guest": "ضيف",
+    "night": "ليلة",
+    "nights": "عدد الليالي",
+    "adultsRequired": "أضف شخصًا بالغًا واحدًا على الأقل باختيار فئة السيدات أو الرجال أو الأزواج.",
+    "maxGuests": "الحد الأقصى 20 ضيفًا لكل حجز. للمجموعات الأكبر، راسلنا عبر واتساب.",
+    "required": "هذا الحقل مطلوب",
+    "invalidEmail": "أدخل عنوان بريد إلكتروني صحيحًا",
+    "invalidPhone": "أدخل رقم جوّال سعوديًا، مثل ‎05XXXXXXXX‎ أو ‎+9665XXXXXXXX‎",
+    "invalidId": "أدخل رقم الهوية أو جواز السفر كما يظهر في الوثيقة",
+    "agree": "أكّد أنك قرأت الشروط ووافقت عليها",
+    "dayAccess": "تذكرة يومية",
+    "total": "الإجمالي",
+    "vat": "ضريبة القيمة المضافة 15%",
+    "muni": "الرسوم البلدية 2.5%",
+    "subtotal": "المجموع الفرعي",
+    "continue": "متابعة",
+    "back": "رجوع",
+    "submit": "إرسال الطلب",
+    "submitting": "جارٍ إرسال طلبك…",
+    "priceUnavailable": "يتعذّر عرض السعر حاليًا. حاول مجددًا أو راسلنا.",
+    "calculating": "جارٍ احتساب المبلغ…",
+    "copied": "تم النسخ",
+    "promoApplied": "طُبّق الرمز",
+    "promoInvalid": "لا يسري هذا الرمز على حجزك",
+    "promoEmpty": "أدخل الرمز أولًا",
+    "checkIn": "تسجيل الوصول",
+    "checkOut": "تسجيل المغادرة",
+    "deposit": "تأمين نقدي بقيمة 500 ريال سعودي عند الوصول",
+    "weekday": "سعر أيام الأسبوع",
+    "weekend": "سعر عطلة نهاية الأسبوع",
+    "noEvents": "لا توجد فعاليات قادمة حاليًا.",
+    "today": "اليوم",
+    "ref": "طلب",
+    "addToCalendar": "أضف إلى التقويم",
+    "share": "مشاركة",
+    "whatsapp": "واتساب",
+    "eventsThisWeek": "هذا الأسبوع",
+    "allCategories": "الكل",
+    "noResults": "لا توجد نتائج لهذا الفلتر بعد.",
+    "sar": "ر.س",
+    "perNight": "لليلة الواحدة",
+    "from": "ابتداءً من",
+    "netError": "تعذّر الاتصال بخدمة الحجز. تحقّق من اتصالك بالإنترنت ثم حاول مجددًا.",
+    "sessionSaved": "بياناتك محفوظة على هذا الجهاز حتى تنتهي.",
+    "stepOf": "الخطوة {a} من {b}",
+    "primaryGuest": "الضيف الرئيسي",
+    "guestN": "الضيف رقم {n}",
+    "ladies": "السيدات",
+    "gentlemen": "الرجال",
+    "couples": "الأزواج",
+    "youngAdults": "اليافعون (11–18 سنة)",
+    "kids": "الأطفال (3–10 سنوات)",
+    "householdAssistants": "العمالة المنزلية",
+    "couplesNote": "يُحتسب سعر تذكرة الأزواج لسيدة ورجل معًا.",
+    "underAge": "يحتاج الحجز إلى بالغ واحد على الأقل.",
+    "reviewTitle": "راجع تفاصيل زيارتك",
+    "guestDetails": "بيانات الضيوف",
+    "rules": "القواعد والموافقة",
+    "confirm": "تأكيد",
+    "done": "تم",
+    "visit": "الزيارة",
+    "review": "مراجعة",
+    "guestsStep": "الضيوف",
+    "terms": "الشروط",
+    "reqSent": "تلقّينا طلبك",
+    "reqSentSub": "نراجع كل طلب ونرسل التأكيد عبر البريد الإلكتروني. احتفظ برقم طلبك للرجوع إليه عند الحاجة.",
+    "hotel": "الفندق",
+    "chalet": "شاليه",
+    "glamping": "التخييم الفاخر",
+    "onRequest": "السعر عند الطلب",
+    "solo": "فردية",
+    "duo": "ثنائية",
+    "group": "جماعية",
+    "membersIncluded": "عدد الأعضاء",
+    "paidGuests": "ضيوف مدفوعون",
+    "compGuests": "عدد الضيوف المسموح بدخولهم مجانًا",
+    "accDiscount": "خصم الإقامة",
+    "eventBenefits": "مزايا الفعاليات",
+    "duration": "المدة",
+    "price": "السعر",
+    "perMonth": "شهريًا",
+    "yes": "نعم",
+    "no": "لا",
+    "offer": "عرض اليوم الوطني",
+    "was": "بدلًا من",
+    "loginNeeded": "يتطلّب تقديم طلب العضوية حاليًا حسابًا في شيدز. أنشئ حسابًا أو سجّل الدخول.",
+    "menuOpen": "فتح القائمة",
+    "menuClose": "إغلاق القائمة",
+    "close": "إغلاق",
+    "prevMonth": "الشهر السابق",
+    "nextMonth": "الشهر التالي",
+    "invalidPassword": "استخدم 8 خانات على الأقل",
+    "passwordMismatch": "كلمتا المرور غير متطابقتين",
+    "invalidDob": "أدخل تاريخ الميلاد",
+    "fullDay": "اكتملت حجوزات هذا اليوم. اختر تاريخًا آخر أو قلّل عدد الضيوف.",
+    "fullStay": "هذه الليالي محجوزة. اختر تاريخًا آخر.",
+    "dateClosed": "النادي مغلق في هذا التاريخ. اختر تاريخًا آخر.",
+    "priceChanged": "تغيّر السعر منذ آخر مرة عرضناه فيها. ارجع للاطّلاع على الإجمالي الجديد ثم أعد إرسال الطلب.",
+    "refusedDay": "عذرًا، التاريخ الذي اخترته غير متاح.",
+    "notThatDay": "هذه الفترة غير متاحة في التاريخ المحدّد. اختر فترة أخرى أو غيّر التاريخ.",
+    "notOnDate": "غير متاح في هذا التاريخ",
+    "notAvailable": "غير متاح",
+    "newTotal": "بعد تحديث بيانات الضيوف، أصبح الإجمالي {a} بدلًا من {b}.",
+    "passHint": "8 خانات على الأقل، تشمل حرفًا إنجليزيًا كبيرًا وآخر صغيرًا ورقمًا ورمزًا مثل ! أو @",
+    "invalidNewpass": "استخدم 8 خانات على الأقل، تشمل حرفًا إنجليزيًا كبيرًا وآخر صغيرًا ورقمًا ورمزًا مثل ! أو @",
+    "photoKept": "أُضيف الملف {f}",
+    "photoType": "اختر صورة بصيغة JPG أو PNG",
+    "photoHint": "صورة واحدة واضحة بصيغة JPG أو PNG",
+    "ical": "shades-booking.ics"
+  }
+}

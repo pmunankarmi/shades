@@ -1,0 +1,242 @@
+{
+  "route": "stay/hotel",
+  "lang": "en",
+  "template": "stay-hotel",
+  "page_type": "stay",
+  "title": "Hotel rooms in Durrat Al Arous | Shades Beach",
+  "description": "Single, double and triple hotel rooms at Shades Beach, Durrat Al Arous. Choose your dates and send a request.",
+  "body_class": [],
+  "html_class": [
+    "gf"
+  ],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "Stay · Hotel",
+      "label": "hero hero-sub acc-stay · p · Stay · Hotel"
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "Wake up",
+      "label": "hero hero-sub acc-stay · span · Wake up"
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "at Shades.",
+      "label": "hero hero-sub acc-stay · span · at Shades."
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "Hotel",
+      "label": "sec-tight · p · Hotel"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "Single Room",
+      "label": "sec-tight · a · Single Room"
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "1 guest",
+      "label": "sec-tight · span · 1 guest"
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "Price on request",
+      "label": "sec-tight · b · Price on request"
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": "Book this room",
+      "label": "sec-tight · span · Book this room"
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "Details",
+      "label": "sec-tight · a · Details"
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "Hotel",
+      "label": "sec-tight · p · Hotel"
+    },
+    {
+      "name": "shades_text_11",
+      "kind": "t",
+      "default": "Double Room",
+      "label": "sec-tight · a · Double Room"
+    },
+    {
+      "name": "shades_text_12",
+      "kind": "t",
+      "default": "Up to 2 guests",
+      "label": "sec-tight · span · Up to 2 guests"
+    },
+    {
+      "name": "shades_text_13",
+      "kind": "t",
+      "default": "Price on request",
+      "label": "sec-tight · b · Price on request"
+    },
+    {
+      "name": "shades_text_14",
+      "kind": "t",
+      "default": "Book this room",
+      "label": "sec-tight · span · Book this room"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "Details",
+      "label": "sec-tight · a · Details"
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "Hotel",
+      "label": "sec-tight · p · Hotel"
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "Triple Room",
+      "label": "sec-tight · a · Triple Room"
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "Up to 3 guests",
+      "label": "sec-tight · span · Up to 3 guests"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "Price on request",
+      "label": "sec-tight · b · Price on request"
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "Book this room",
+      "label": "sec-tight · span · Book this room"
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "Details",
+      "label": "sec-tight · a · Details"
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "Tell us your dates. Shades confirms the room and the price by email.",
+      "label": "sec-tight · p · Tell us your dates. Shades confirms the room "
+    },
+    {
+      "name": "shades_image_1",
+      "kind": "i",
+      "default": "{{asset}}/img/hero-hotel-1200.webp",
+      "label": "Image · Checking in at the Shades Beach reception"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "{{route:en:stay/hotel/single-room}}",
+      "label": "Link · Single Room"
+    },
+    {
+      "name": "shades_image_2",
+      "kind": "i",
+      "default": "{{asset}}/img/hotel-single-1200.webp",
+      "label": "Image · Single Room"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "{{route:en:stay/hotel/single-room}}",
+      "label": "Link · {{t:shades_text_5}}"
+    },
+    {
+      "name": "shades_link_3",
+      "kind": "u",
+      "default": "{{route:en:book/stay}}?type=hotel-1",
+      "label": "Link · {{t:shades_text_8}}"
+    },
+    {
+      "name": "shades_link_4",
+      "kind": "u",
+      "default": "{{route:en:stay/hotel/single-room}}",
+      "label": "Link · {{t:shades_text_9}}"
+    },
+    {
+      "name": "shades_link_5",
+      "kind": "u",
+      "default": "{{route:en:stay/hotel/double-room}}",
+      "label": "Link · Double Room"
+    },
+    {
+      "name": "shades_image_3",
+      "kind": "i",
+      "default": "{{asset}}/img/hotel-double-1200.webp",
+      "label": "Image · Double Room"
+    },
+    {
+      "name": "shades_link_6",
+      "kind": "u",
+      "default": "{{route:en:stay/hotel/double-room}}",
+      "label": "Link · {{t:shades_text_11}}"
+    },
+    {
+      "name": "shades_link_7",
+      "kind": "u",
+      "default": "{{route:en:book/stay}}?type=hotel-2",
+      "label": "Link · {{t:shades_text_14}}"
+    },
+    {
+      "name": "shades_link_8",
+      "kind": "u",
+      "default": "{{route:en:stay/hotel/double-room}}",
+      "label": "Link · {{t:shades_text_15}}"
+    },
+    {
+      "name": "shades_link_9",
+      "kind": "u",
+      "default": "{{route:en:stay/hotel/triple-room}}",
+      "label": "Link · Triple Room"
+    },
+    {
+      "name": "shades_image_4",
+      "kind": "i",
+      "default": "{{asset}}/img/hotel-triple-1200.webp",
+      "label": "Image · Triple Room"
+    },
+    {
+      "name": "shades_link_10",
+      "kind": "u",
+      "default": "{{route:en:stay/hotel/triple-room}}",
+      "label": "Link · {{t:shades_text_17}}"
+    },
+    {
+      "name": "shades_link_11",
+      "kind": "u",
+      "default": "{{route:en:book/stay}}?type=hotel-3",
+      "label": "Link · {{t:shades_text_20}}"
+    },
+    {
+      "name": "shades_link_12",
+      "kind": "u",
+      "default": "{{route:en:stay/hotel/triple-room}}",
+      "label": "Link · {{t:shades_text_21}}"
+    }
+  ]
+}

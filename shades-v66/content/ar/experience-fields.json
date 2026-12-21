@@ -1,0 +1,522 @@
+{
+  "route": "experience",
+  "lang": "ar",
+  "template": "experience",
+  "page_type": "experience",
+  "title": "تجربة شيدز | شيدز بيتش",
+  "description": "استمتع مع العائلة بالشاطئ والمسبح والبادل في شيدز بيتش بدرة العروس، واكتشف المطعم والجلسات المظلّلة والشيشة والعروض الترفيهية وأجواء الغروب.",
+  "body_class": [],
+  "html_class": [],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "تجربة شيدز",
+      "label": "hero hero-sub acc-day · p · تجربة شيدز"
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "شاطئ",
+      "label": "hero hero-sub acc-day · span · شاطئ"
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "ورياضة",
+      "label": "hero hero-sub acc-day · span · ورياضة"
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "ومائدة",
+      "label": "hero hero-sub acc-day · span · ومائدة"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "وإقامة.",
+      "label": "hero hero-sub acc-day · span · وإقامة."
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "الشاطئ",
+      "label": "sec-tight · a · الشاطئ"
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "المسبح",
+      "label": "sec-tight · a · المسبح"
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": "البادل",
+      "label": "sec-tight · a · البادل"
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "المأكولات والمشروبات",
+      "label": "sec-tight · a · المأكولات والمشروبات"
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "الجلسات المظللة",
+      "label": "sec-tight · a · الجلسات المظللة"
+    },
+    {
+      "name": "shades_text_11",
+      "kind": "t",
+      "default": "الشيشة",
+      "label": "sec-tight · a · الشيشة"
+    },
+    {
+      "name": "shades_text_12",
+      "kind": "t",
+      "default": "الترفيه",
+      "label": "sec-tight · a · الترفيه"
+    },
+    {
+      "name": "shades_text_13",
+      "kind": "t",
+      "default": "العائلة",
+      "label": "sec-tight · a · العائلة"
+    },
+    {
+      "name": "shades_text_14",
+      "kind": "t",
+      "default": "من الغروب إلى المساء",
+      "label": "sec-tight · a · من الغروب إلى المساء"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "الشاطئ",
+      "label": " · p · الشاطئ"
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "أشرقت الشمس. حان وقت شيدز.",
+      "label": " · h2 · أشرقت الشمس. حان وقت شيدز."
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "من التاسعة صباحًا حتى منتصف الليل، تنتظرك مياه البحر الأحمر والرمال الناعمة والمظلات البيضاء. احضر مبكرًا، فالأولوية في استخدام كراسي التشمّس لمن يصل أولًا.",
+      "label": " · p · من التاسعة صباحًا حتى منتصف الليل، تنتظرك ميا"
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "احجز يومك",
+      "label": " · span · احجز يومك"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "المسبح",
+      "label": " · p · المسبح"
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "خذ وقتك في السباحة.",
+      "label": " · h2 · خذ وقتك في السباحة."
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "مسبح خارجي تحيط به أشجار النخيل ويشرف عليه فريق من المنقذين. حفاظًا على هدوء المسبح، يُمنع اللعب بالكرة والغطس، ويبقى أفراد العمالة المنزلية خارج الماء بجانب المسبح.",
+      "label": " · p · مسبح خارجي تحيط به أشجار النخيل ويشرف عليه فر"
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "احجز يومك",
+      "label": " · span · احجز يومك"
+    },
+    {
+      "name": "shades_text_23",
+      "kind": "t",
+      "default": "البادل",
+      "label": " · p · البادل"
+    },
+    {
+      "name": "shades_text_24",
+      "kind": "t",
+      "default": "ملعبان في ضوء الغروب.",
+      "label": " · h2 · ملعبان في ضوء الغروب."
+    },
+    {
+      "name": "shades_text_25",
+      "kind": "t",
+      "default": "ملعبان للبادل بجوار البحر. يُحجز موعد اللعب بشكل منفصل عن تذكرة الدخول اليومية.",
+      "label": " · p · ملعبان للبادل بجوار البحر. يُحجز موعد اللعب ب"
+    },
+    {
+      "name": "shades_text_26",
+      "kind": "t",
+      "default": "احجز يومك وجرّب البادل",
+      "label": " · span · احجز يومك وجرّب البادل"
+    },
+    {
+      "name": "shades_text_27",
+      "kind": "t",
+      "default": "المأكولات والمشروبات",
+      "label": " · p · المأكولات والمشروبات"
+    },
+    {
+      "name": "shades_text_28",
+      "kind": "t",
+      "default": "من الإفطار حتى آخر طلب.",
+      "label": " · h2 · من الإفطار حتى آخر طلب."
+    },
+    {
+      "name": "shades_text_29",
+      "kind": "t",
+      "default": "يستقبلك مطعم النادي طوال اليوم. ولأمسية على البحر، اختر باقة الدخول المسائي مع العشاء.",
+      "label": " · p · يستقبلك مطعم النادي طوال اليوم. ولأمسية على ا"
+    },
+    {
+      "name": "shades_text_30",
+      "kind": "t",
+      "default": "الدخول المسائي مع العشاء",
+      "label": " · span · الدخول المسائي مع العشاء"
+    },
+    {
+      "name": "shades_text_31",
+      "kind": "t",
+      "default": "الجلسات المظللة",
+      "label": " · p · الجلسات المظللة"
+    },
+    {
+      "name": "shades_text_32",
+      "kind": "t",
+      "default": "ركنك في الظل.",
+      "label": " · h2 · ركنك في الظل."
+    },
+    {
+      "name": "shades_text_33",
+      "kind": "t",
+      "default": "جلسة مظللة يحلو فيها الحديث ويطول، مع ثلاجة صغيرة تُبقي مشروباتك باردة.",
+      "label": " · p · جلسة مظللة يحلو فيها الحديث ويطول، مع ثلاجة ص"
+    },
+    {
+      "name": "shades_text_34",
+      "kind": "t",
+      "default": "احجز يومك",
+      "label": " · span · احجز يومك"
+    },
+    {
+      "name": "shades_text_35",
+      "kind": "t",
+      "default": "الشيشة",
+      "label": " · p · الشيشة"
+    },
+    {
+      "name": "shades_text_36",
+      "kind": "t",
+      "default": "على مهل يمضي المساء.",
+      "label": " · h2 · على مهل يمضي المساء."
+    },
+    {
+      "name": "shades_text_37",
+      "kind": "t",
+      "default": "مساحة مخصّصة للشيشة بعد الغروب.",
+      "label": " · p · مساحة مخصّصة للشيشة بعد الغروب."
+    },
+    {
+      "name": "shades_text_38",
+      "kind": "t",
+      "default": "الدخول المسائي",
+      "label": " · span · الدخول المسائي"
+    },
+    {
+      "name": "shades_text_39",
+      "kind": "t",
+      "default": "الترفيه",
+      "label": " · p · الترفيه"
+    },
+    {
+      "name": "shades_text_40",
+      "kind": "t",
+      "default": "كل أسبوع موعد جديد.",
+      "label": " · h2 · كل أسبوع موعد جديد."
+    },
+    {
+      "name": "shades_text_41",
+      "kind": "t",
+      "default": "أنشطة وعروض أسبوعية على مدار العام. وللمهرجانات الموسيقية تذاكر مستقلة.",
+      "label": " · p · أنشطة وعروض أسبوعية على مدار العام. وللمهرجان"
+    },
+    {
+      "name": "shades_text_42",
+      "kind": "t",
+      "default": "استعرض الفعاليات",
+      "label": " · span · استعرض الفعاليات"
+    },
+    {
+      "name": "shades_text_43",
+      "kind": "t",
+      "default": "العائلة",
+      "label": " · p · العائلة"
+    },
+    {
+      "name": "shades_text_44",
+      "kind": "t",
+      "default": "للعائلة بأكملها.",
+      "label": " · h2 · للعائلة بأكملها."
+    },
+    {
+      "name": "shades_text_45",
+      "kind": "t",
+      "default": "للأطفال واليافعين والعمالة المنزلية أسعار خاصة بكل فئة. ويجب أن يرافق أحد الوالدين الأطفال دون الثامنة.",
+      "label": " · p · للأطفال واليافعين والعمالة المنزلية أسعار خاص"
+    },
+    {
+      "name": "shades_text_46",
+      "kind": "t",
+      "default": "احجز يومًا عائليًا",
+      "label": " · span · احجز يومًا عائليًا"
+    },
+    {
+      "name": "shades_text_47",
+      "kind": "t",
+      "default": "من الغروب إلى المساء",
+      "label": " · p · من الغروب إلى المساء"
+    },
+    {
+      "name": "shades_text_48",
+      "kind": "t",
+      "default": "ابقَ معنا حتى الغروب.",
+      "label": " · h2 · ابقَ معنا حتى الغروب."
+    },
+    {
+      "name": "shades_text_49",
+      "kind": "t",
+      "default": "تبدأ الزيارة المسائية عند السابعة وتستمر حتى منتصف الليل. وإن أحببت أن تشهد الشروق أيضًا، فأقم ليلتك في الفندق أو في شاليه أو كوخ من أكواخ التخييم الفاخر.",
+      "label": " · p · تبدأ الزيارة المسائية عند السابعة وتستمر حتى "
+    },
+    {
+      "name": "shades_text_50",
+      "kind": "t",
+      "default": "احجز ليلتك",
+      "label": " · span · احجز ليلتك"
+    },
+    {
+      "name": "shades_text_51",
+      "kind": "t",
+      "default": "أشرقت الشمس.",
+      "label": "cta · h2 · أشرقت الشمس."
+    },
+    {
+      "name": "shades_text_52",
+      "kind": "t",
+      "default": "حان وقت شيدز.",
+      "label": "cta · h2 · حان وقت شيدز."
+    },
+    {
+      "name": "shades_text_53",
+      "kind": "t",
+      "default": "احجز يومك",
+      "label": "cta · span · احجز يومك"
+    },
+    {
+      "name": "shades_text_54",
+      "kind": "t",
+      "default": "احجز ليلتك",
+      "label": "cta · span · احجز ليلتك"
+    },
+    {
+      "name": "shades_image_1",
+      "kind": "i",
+      "default": "{{asset}}/img/about-wide-1200.webp",
+      "label": "Image · الممشى المؤدي إلى المطعم في شيدز بيتش"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "#beach",
+      "label": "Link · {{t:shades_text_6}}"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "#pool",
+      "label": "Link · {{t:shades_text_7}}"
+    },
+    {
+      "name": "shades_link_3",
+      "kind": "u",
+      "default": "#padel",
+      "label": "Link · {{t:shades_text_8}}"
+    },
+    {
+      "name": "shades_link_4",
+      "kind": "u",
+      "default": "#fnb",
+      "label": "Link · {{t:shades_text_9}}"
+    },
+    {
+      "name": "shades_link_5",
+      "kind": "u",
+      "default": "#gazebo",
+      "label": "Link · {{t:shades_text_10}}"
+    },
+    {
+      "name": "shades_link_6",
+      "kind": "u",
+      "default": "#hookah",
+      "label": "Link · {{t:shades_text_11}}"
+    },
+    {
+      "name": "shades_link_7",
+      "kind": "u",
+      "default": "#entertainment",
+      "label": "Link · {{t:shades_text_12}}"
+    },
+    {
+      "name": "shades_link_8",
+      "kind": "u",
+      "default": "#family",
+      "label": "Link · {{t:shades_text_13}}"
+    },
+    {
+      "name": "shades_link_9",
+      "kind": "u",
+      "default": "#sunset",
+      "label": "Link · {{t:shades_text_14}}"
+    },
+    {
+      "name": "shades_image_2",
+      "kind": "i",
+      "default": "{{asset}}/img/f-beach-1200.webp",
+      "label": "Image · أشرقت الشمس. حان وقت شيدز."
+    },
+    {
+      "name": "shades_link_10",
+      "kind": "u",
+      "default": "{{route:ar:visit}}",
+      "label": "Link · {{t:shades_text_18}}"
+    },
+    {
+      "name": "shades_image_3",
+      "kind": "i",
+      "default": "{{asset}}/img/f-pool-1200.webp",
+      "label": "Image · خذ وقتك في السباحة."
+    },
+    {
+      "name": "shades_link_11",
+      "kind": "u",
+      "default": "{{route:ar:visit}}",
+      "label": "Link · {{t:shades_text_22}}"
+    },
+    {
+      "name": "shades_image_4",
+      "kind": "i",
+      "default": "{{asset}}/img/f-padel-1200.webp",
+      "label": "Image · ملعبان في ضوء الغروب."
+    },
+    {
+      "name": "shades_link_12",
+      "kind": "u",
+      "default": "{{route:ar:visit}}",
+      "label": "Link · {{t:shades_text_26}}"
+    },
+    {
+      "name": "shades_image_5",
+      "kind": "i",
+      "default": "{{asset}}/img/f-fnb-1200.webp",
+      "label": "Image · من الإفطار حتى آخر طلب."
+    },
+    {
+      "name": "shades_link_13",
+      "kind": "u",
+      "default": "{{route:ar:visit}}?slot=After6PM_Dinner",
+      "label": "Link · {{t:shades_text_30}}"
+    },
+    {
+      "name": "shades_image_6",
+      "kind": "i",
+      "default": "{{asset}}/img/f-gazebo-1200.webp",
+      "label": "Image · ركنك في الظل."
+    },
+    {
+      "name": "shades_link_14",
+      "kind": "u",
+      "default": "{{route:ar:visit}}",
+      "label": "Link · {{t:shades_text_34}}"
+    },
+    {
+      "name": "shades_image_7",
+      "kind": "i",
+      "default": "{{asset}}/img/f-hookah-1200.webp",
+      "label": "Image · على مهل يمضي المساء."
+    },
+    {
+      "name": "shades_link_15",
+      "kind": "u",
+      "default": "{{route:ar:visit}}?slot=After6PM_NoDinner",
+      "label": "Link · {{t:shades_text_38}}"
+    },
+    {
+      "name": "shades_image_8",
+      "kind": "i",
+      "default": "{{asset}}/img/f-entertainment-1200.webp",
+      "label": "Image · كل أسبوع موعد جديد."
+    },
+    {
+      "name": "shades_link_16",
+      "kind": "u",
+      "default": "{{route:ar:whats-on}}",
+      "label": "Link · {{t:shades_text_42}}"
+    },
+    {
+      "name": "shades_image_9",
+      "kind": "i",
+      "default": "{{asset}}/img/f-family-1200.webp",
+      "label": "Image · للعائلة بأكملها."
+    },
+    {
+      "name": "shades_link_17",
+      "kind": "u",
+      "default": "{{route:ar:visit}}",
+      "label": "Link · {{t:shades_text_46}}"
+    },
+    {
+      "name": "shades_image_10",
+      "kind": "i",
+      "default": "{{asset}}/img/f-sunset-1200.webp",
+      "label": "Image · ابقَ معنا حتى الغروب."
+    },
+    {
+      "name": "shades_link_18",
+      "kind": "u",
+      "default": "{{route:ar:stay}}",
+      "label": "Link · {{t:shades_text_50}}"
+    },
+    {
+      "name": "shades_image_11",
+      "kind": "i",
+      "default": "{{asset}}/img/cta-1200.webp",
+      "label": "Image · Page image"
+    },
+    {
+      "name": "shades_link_19",
+      "kind": "u",
+      "default": "{{route:ar:visit}}",
+      "label": "Link · {{t:shades_text_53}}"
+    },
+    {
+      "name": "shades_link_20",
+      "kind": "u",
+      "default": "{{route:ar:stay}}",
+      "label": "Link · {{t:shades_text_54}}"
+    }
+  ]
+}

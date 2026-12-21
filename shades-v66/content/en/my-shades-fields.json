@@ -1,0 +1,58 @@
+{
+  "route": "my-shades",
+  "lang": "en",
+  "template": "my-shades",
+  "page_type": "",
+  "title": "My Shades | Shades Beach",
+  "description": "Shades Beach is a premium beach club in Durrat Al Arous near Jeddah: day access, a hotel, chalets, glamping and memberships.",
+  "body_class": [
+    "no-mobcta"
+  ],
+  "html_class": [
+    "gf"
+  ],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "Design preview with a sample guest",
+      "label": "my-shades · p · Design preview with a sample guest"
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "Sign out",
+      "label": "my-shades · button · Sign out"
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "Coming up",
+      "label": "my-shades · h2 · Coming up"
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "Past visits",
+      "label": "my-shades · h2 · Past visits"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "Your details",
+      "label": "my-shades · h2 · Your details"
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "Who you bring",
+      "label": "my-shades · h2 · Who you bring"
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "Saved from your bookings, so you don't type them again.",
+      "label": "my-shades · p · Saved from your bookings, so you don't type t"
+    }
+  ]
+}

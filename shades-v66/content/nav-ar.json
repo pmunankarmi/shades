@@ -1,0 +1,97 @@
+[
+  {
+    "label": "الرئيسية",
+    "route": "",
+    "children": [],
+    "fragment": ""
+  },
+  {
+    "label": "الزيارة",
+    "route": "visit",
+    "children": [],
+    "fragment": ""
+  },
+  {
+    "label": "الإقامة",
+    "route": "stay",
+    "children": [
+      {
+        "label": "الفندق",
+        "route": "stay/hotel",
+        "fragment": ""
+      },
+      {
+        "label": "الشاليهات",
+        "route": "stay/chalets",
+        "fragment": ""
+      },
+      {
+        "label": "التخييم الفاخر",
+        "route": "stay/glamping",
+        "fragment": ""
+      }
+    ],
+    "fragment": ""
+  },
+  {
+    "label": "العضويات",
+    "route": "memberships",
+    "children": [],
+    "fragment": ""
+  },
+  {
+    "label": "تجربة شيدز",
+    "route": "experience",
+    "children": [
+      {
+        "label": "الشاطئ",
+        "route": "experience",
+        "fragment": "beach"
+      },
+      {
+        "label": "المسبح",
+        "route": "experience",
+        "fragment": "pool"
+      },
+      {
+        "label": "البادل",
+        "route": "experience",
+        "fragment": "padel"
+      },
+      {
+        "label": "المأكولات والمشروبات",
+        "route": "experience",
+        "fragment": "fnb"
+      },
+      {
+        "label": "الجلسات المظللة",
+        "route": "experience",
+        "fragment": "gazebo"
+      },
+      {
+        "label": "الشيشة",
+        "route": "experience",
+        "fragment": "hookah"
+      }
+    ],
+    "fragment": ""
+  },
+  {
+    "label": "الفعاليات",
+    "route": "whats-on",
+    "children": [],
+    "fragment": ""
+  },
+  {
+    "label": "معرض الصور",
+    "route": "gallery",
+    "children": [],
+    "fragment": ""
+  },
+  {
+    "label": "عن شيدز",
+    "route": "about",
+    "children": [],
+    "fragment": ""
+  }
+]

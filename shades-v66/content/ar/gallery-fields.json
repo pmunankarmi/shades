@@ -1,0 +1,312 @@
+{
+  "route": "gallery",
+  "lang": "ar",
+  "template": "gallery",
+  "page_type": "gallery",
+  "title": "معرض الصور | شيدز بيتش",
+  "description": "شيدز بيتش نادٍ شاطئي راقٍ في درة العروس بالقرب من جدة. اكتشف التذاكر اليومية والفندق والشاليهات والتخييم الفاخر وباقات العضوية.",
+  "body_class": [],
+  "html_class": [],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "معرض الصور",
+      "label": "sec-tight wheel-sec · p · معرض الصور"
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "شيدز بالصور.",
+      "label": "sec-tight wheel-sec · h2 · شيدز بالصور."
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "الكل",
+      "label": "sec-tight wheel-sec · button · الكل"
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "الشاطئ",
+      "label": "sec-tight wheel-sec · button · الشاطئ"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "الإقامة",
+      "label": "sec-tight wheel-sec · button · الإقامة"
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "الرياضة والألعاب",
+      "label": "sec-tight wheel-sec · button · الرياضة والألعاب"
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "المأكولات",
+      "label": "sec-tight wheel-sec · button · المأكولات"
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": "الغروب",
+      "label": "sec-tight wheel-sec · button · الغروب"
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "الفعاليات",
+      "label": "sec-tight wheel-sec · button · الفعاليات"
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "لا توجد صور في هذه الفئة بعد",
+      "label": "sec-tight wheel-sec · h3 · لا توجد صور في هذه الفئة بعد"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06503-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_1",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06503-1200.webp",
+      "label": "Image · كراسي استرخاء ومظلات على امتداد الشاطئ"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "{{asset}}/img/g-sunglasses-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_2",
+      "kind": "i",
+      "default": "{{asset}}/img/g-sunglasses-1200.webp",
+      "label": "Image · مشروبات طازجة تُحضَّر في البار"
+    },
+    {
+      "name": "shades_link_3",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06429-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_3",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06429-1200.webp",
+      "label": "Image · المسبح وحديقة النخيل"
+    },
+    {
+      "name": "shades_link_4",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06456-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_4",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06456-1200.webp",
+      "label": "Image · شاليهات في ظلال النخيل"
+    },
+    {
+      "name": "shades_link_5",
+      "kind": "u",
+      "default": "{{asset}}/img/g-mocktail-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_5",
+      "kind": "i",
+      "default": "{{asset}}/img/g-mocktail-1200.webp",
+      "label": "Image · مشروب بارد في الظل"
+    },
+    {
+      "name": "shades_link_6",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06496-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_6",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06496-1200.webp",
+      "label": "Image · مظلات مزيّنة بأهداب تحت أشجار النخيل"
+    },
+    {
+      "name": "shades_link_7",
+      "kind": "u",
+      "default": "{{asset}}/img/g-friends-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_7",
+      "kind": "i",
+      "default": "{{asset}}/img/g-friends-1200.webp",
+      "label": "Image · أصدقاء في جلسة مظللة على الشاطئ"
+    },
+    {
+      "name": "shades_link_8",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06465-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_8",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06465-1200.webp",
+      "label": "Image · ملعب بادل"
+    },
+    {
+      "name": "shades_link_9",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06525-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_9",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06525-1200.webp",
+      "label": "Image · أكواخ التخييم الفاخر على العشب"
+    },
+    {
+      "name": "shades_link_10",
+      "kind": "u",
+      "default": "{{asset}}/img/g-feet-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_10",
+      "kind": "i",
+      "default": "{{asset}}/img/g-feet-1200.webp",
+      "label": "Image · منشفة شيدز بيتش على الشاطئ"
+    },
+    {
+      "name": "shades_link_11",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06471-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_11",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06471-1200.webp",
+      "label": "Image · عريشة المطعم"
+    },
+    {
+      "name": "shades_link_12",
+      "kind": "u",
+      "default": "{{asset}}/img/g-padel-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_12",
+      "kind": "i",
+      "default": "{{asset}}/img/g-padel-1200.webp",
+      "label": "Image · مضرب بادل وكرة"
+    },
+    {
+      "name": "shades_link_13",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06440-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_13",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06440-1200.webp",
+      "label": "Image · سرير استرخاء في جلسة مظللة بجانب المسبح"
+    },
+    {
+      "name": "shades_link_14",
+      "kind": "u",
+      "default": "{{asset}}/img/t-2000-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_14",
+      "kind": "i",
+      "default": "{{asset}}/img/t-2000-1200.webp",
+      "label": "Image · عشاء على ضفاف البحر"
+    },
+    {
+      "name": "shades_link_15",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06478-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_15",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06478-1200.webp",
+      "label": "Image · شعار شيدز في حديقة المدخل"
+    },
+    {
+      "name": "shades_link_16",
+      "kind": "u",
+      "default": "{{asset}}/img/g-silhouettes-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_16",
+      "kind": "i",
+      "default": "{{asset}}/img/g-silhouettes-1200.webp",
+      "label": "Image · الغروب على الشاطئ"
+    },
+    {
+      "name": "shades_link_17",
+      "kind": "u",
+      "default": "{{asset}}/img/t-2300-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_17",
+      "kind": "i",
+      "default": "{{asset}}/img/t-2300-1200.webp",
+      "label": "Image · نزهة مسائية بين الحدائق"
+    },
+    {
+      "name": "shades_link_18",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06543-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_18",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06543-1200.webp",
+      "label": "Image · المدخل عند الغسق"
+    },
+    {
+      "name": "shades_link_19",
+      "kind": "u",
+      "default": "{{asset}}/img/glamping-int-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_19",
+      "kind": "i",
+      "default": "{{asset}}/img/glamping-int-1200.webp",
+      "label": "Image · كوخ تخييم فاخر من الداخل"
+    },
+    {
+      "name": "shades_link_20",
+      "kind": "u",
+      "default": "{{asset}}/img/f-family-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_20",
+      "kind": "i",
+      "default": "{{asset}}/img/f-family-1200.webp",
+      "label": "Image · وقت عائلي عند مسبح الأطفال"
+    }
+  ]
+}

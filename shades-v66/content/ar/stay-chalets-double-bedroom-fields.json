@@ -1,0 +1,282 @@
+{
+  "route": "stay/chalets/double-bedroom",
+  "lang": "ar",
+  "template": "stay-chalets-double-bedroom",
+  "page_type": "stay",
+  "title": "شاليه بغرفتي نوم | شيدز بيتش",
+  "description": "اطّلع على الأسعار والتواريخ المتاحة واحجز شاليهًا بغرفتي نوم في شيدز بيتش بدرة العروس.",
+  "body_class": [],
+  "html_class": [],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "شاليه بغرفتي نوم.",
+      "label": "sec-tight wheel-sec · h2 · شاليه بغرفتي نوم."
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "غرفتا نوم وصالة تجمعكم، لتستمتعوا بإقامة أطول وأكثر راحة على شاطئ البحر.",
+      "label": "sec-tight wheel-sec · p · غرفتا نوم وصالة تجمعكم، لتستمتعوا بإقامة أطول"
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "غرفتا نوم",
+      "label": "sec-tight wheel-sec · span · غرفتا نوم"
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "لضيفين كحد أقصى",
+      "label": "sec-tight wheel-sec · span · لضيفين كحد أقصى"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "يُزوّدنا فريق شيدز لاحقًا بقائمة المرافق والتجهيزات.",
+      "label": "sec-tight wheel-sec · span · يُزوّدنا فريق شيدز لاحقًا بقائمة المرافق والت"
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "خطوات الحجز",
+      "label": "sec-tight wheel-sec · h3 · خطوات الحجز"
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "تسجيل الوصول من الاثنين إلى الجمعة، والإقامة حتى 14 ليلة.",
+      "label": "sec-tight wheel-sec · span · تسجيل الوصول من الاثنين إلى الجمعة، والإقامة "
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": "ضيفان كحد أقصى لكل حجز.",
+      "label": "sec-tight wheel-sec · span · ضيفان كحد أقصى لكل حجز."
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "نرسل إليك التأكيد وعرض السعر عبر البريد الإلكتروني، ويُشترط السداد خلال 24 ساعة.",
+      "label": "sec-tight wheel-sec · span · نرسل إليك التأكيد وعرض السعر عبر البريد الإلك"
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "يُدفع عند الوصول مبلغ تأمين نقدي قدره 500 ريال سعودي.",
+      "label": "sec-tight wheel-sec · span · يُدفع عند الوصول مبلغ تأمين نقدي قدره 500 ريا"
+    },
+    {
+      "name": "shades_text_11",
+      "kind": "t",
+      "default": "أسعار الإقامة لليلة الواحدة",
+      "label": "sec-tight wheel-sec · h3 · أسعار الإقامة لليلة الواحدة"
+    },
+    {
+      "name": "shades_text_12",
+      "kind": "t",
+      "default": "ليلة الوصول",
+      "label": "sec-tight wheel-sec · th · ليلة الوصول"
+    },
+    {
+      "name": "shades_text_13",
+      "kind": "t",
+      "default": "سعر الليلة",
+      "label": "sec-tight wheel-sec · th · سعر الليلة"
+    },
+    {
+      "name": "shades_text_14",
+      "kind": "t",
+      "default": "من الاثنين إلى الأربعاء",
+      "label": "sec-tight wheel-sec · td · من الاثنين إلى الأربعاء"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "3,850 ر.س",
+      "label": "sec-tight wheel-sec · td · 3,850 ر.س"
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "الخميس",
+      "label": "sec-tight wheel-sec · td · الخميس"
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "5,150 ر.س",
+      "label": "sec-tight wheel-sec · td · 5,150 ر.س"
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "الجمعة",
+      "label": "sec-tight wheel-sec · td · الجمعة"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "5,150 ر.س",
+      "label": "sec-tight wheel-sec · td · 5,150 ر.س"
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "تشمل الأسعار ضريبة القيمة المضافة بنسبة 15% والرسوم البلدية بنسبة 2.5%. لا يتاح تسجيل الوصول يومي السبت والأحد.",
+      "label": "sec-tight wheel-sec · p · تشمل الأسعار ضريبة القيمة المضافة بنسبة 15% و"
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "التواريخ المتاحة",
+      "label": "sec-tight wheel-sec · h3 · التواريخ المتاحة"
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "شاليه بغرفتي نوم",
+      "label": "sec-tight wheel-sec · h3 · شاليه بغرفتي نوم"
+    },
+    {
+      "name": "shades_text_23",
+      "kind": "t",
+      "default": "ابتداءً من 3,850 ر.س",
+      "label": "sec-tight wheel-sec · b · ابتداءً من 3,850 ر.س"
+    },
+    {
+      "name": "shades_text_24",
+      "kind": "t",
+      "default": "لليلة الواحدة",
+      "label": "sec-tight wheel-sec · span · لليلة الواحدة"
+    },
+    {
+      "name": "shades_text_25",
+      "kind": "t",
+      "default": "احجز هذه الإقامة",
+      "label": "sec-tight wheel-sec · span · احجز هذه الإقامة"
+    },
+    {
+      "name": "shades_text_26",
+      "kind": "t",
+      "default": "يشمل السعر ضريبة القيمة المضافة والرسوم. لن يُخصم أي مبلغ عبر الموقع.",
+      "label": "sec-tight wheel-sec · p · يشمل السعر ضريبة القيمة المضافة والرسوم. لن ي"
+    },
+    {
+      "name": "shades_text_27",
+      "kind": "t",
+      "default": "السياسات",
+      "label": "sec-tight wheel-sec · a · السياسات"
+    },
+    {
+      "name": "shades_text_28",
+      "kind": "t",
+      "default": "خيارات إقامة أخرى",
+      "label": "sec-tight sec-sand · p · خيارات إقامة أخرى"
+    },
+    {
+      "name": "shades_text_29",
+      "kind": "t",
+      "default": "قد يعجبك أيضًا.",
+      "label": "sec-tight sec-sand · h2 · قد يعجبك أيضًا."
+    },
+    {
+      "name": "shades_text_30",
+      "kind": "t",
+      "default": "شاليه بغرفة نوم واحدة",
+      "label": "sec-tight sec-sand · h3 · شاليه بغرفة نوم واحدة"
+    },
+    {
+      "name": "shades_text_31",
+      "kind": "t",
+      "default": "ابتداءً من 1,700 ر.س لليلة الواحدة",
+      "label": "sec-tight sec-sand · span · ابتداءً من 1,700 ر.س لليلة الواحدة"
+    },
+    {
+      "name": "shades_text_32",
+      "kind": "t",
+      "default": "أكواخ التخييم الفاخر",
+      "label": "sec-tight sec-sand · h3 · أكواخ التخييم الفاخر"
+    },
+    {
+      "name": "shades_text_33",
+      "kind": "t",
+      "default": "ابتداءً من 1,150 ر.س لليلة الواحدة",
+      "label": "sec-tight sec-sand · span · ابتداءً من 1,150 ر.س لليلة الواحدة"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "{{asset}}/img/chalet-double-int-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_1",
+      "kind": "i",
+      "default": "{{asset}}/img/chalet-double-int-1200.webp",
+      "label": "Image · شاليه بغرفتي نوم"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06456-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_2",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06456-1200.webp",
+      "label": "Image · شاليه بغرفتي نوم"
+    },
+    {
+      "name": "shades_link_3",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06440-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_3",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06440-1200.webp",
+      "label": "Image · شاليه بغرفتي نوم"
+    },
+    {
+      "name": "shades_link_4",
+      "kind": "u",
+      "default": "{{route:ar:book/stay}}?type=villa-1",
+      "label": "Link · {{t:shades_text_25}}"
+    },
+    {
+      "name": "shades_link_5",
+      "kind": "u",
+      "default": "{{route:ar:refund-policy}}",
+      "label": "Link · {{t:shades_text_27}}"
+    },
+    {
+      "name": "shades_link_6",
+      "kind": "u",
+      "default": "{{route:ar:stay/chalets/single-bedroom}}",
+      "label": "Link · {{t:shades_text_30}} {{t:shades_text_31}"
+    },
+    {
+      "name": "shades_image_4",
+      "kind": "i",
+      "default": "{{asset}}/img/card-chalets-1200.webp",
+      "label": "Image · شاليه بغرفة نوم واحدة"
+    },
+    {
+      "name": "shades_link_7",
+      "kind": "u",
+      "default": "{{route:ar:stay/glamping}}",
+      "label": "Link · {{t:shades_text_32}} {{t:shades_text_33}"
+    },
+    {
+      "name": "shades_image_5",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06525-1200.webp",
+      "label": "Image · أكواخ التخييم الفاخر"
+    }
+  ]
+}

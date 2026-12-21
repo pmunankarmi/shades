@@ -1,0 +1,56 @@
+{
+  "route": "my-shades",
+  "lang": "ar",
+  "template": "my-shades",
+  "page_type": "",
+  "title": "حسابي في شيدز | شيدز بيتش",
+  "description": "شيدز بيتش نادٍ شاطئي راقٍ في درة العروس بالقرب من جدة. اكتشف التذاكر اليومية والفندق والشاليهات والتخييم الفاخر وباقات العضوية.",
+  "body_class": [
+    "no-mobcta"
+  ],
+  "html_class": [],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "معاينة للتصميم ببيانات تجريبية",
+      "label": "my-shades · p · معاينة للتصميم ببيانات تجريبية"
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "تسجيل الخروج",
+      "label": "my-shades · button · تسجيل الخروج"
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "الحجوزات المقبلة",
+      "label": "my-shades · h2 · الحجوزات المقبلة"
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "الزيارات السابقة",
+      "label": "my-shades · h2 · الزيارات السابقة"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "بياناتك",
+      "label": "my-shades · h2 · بياناتك"
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "مرافقوك",
+      "label": "my-shades · h2 · مرافقوك"
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "حفظنا بيانات مرافقيك من حجوزاتك السابقة حتى لا تضطر إلى إدخالها مجددًا.",
+      "label": "my-shades · p · حفظنا بيانات مرافقيك من حجوزاتك السابقة حتى ل"
+    }
+  ]
+}

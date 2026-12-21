@@ -1,0 +1,172 @@
+{
+  "route": "account",
+  "lang": "en",
+  "template": "account",
+  "page_type": "",
+  "title": "My Shades | Shades Beach",
+  "description": "Shades Beach is a premium beach club in Durrat Al Arous near Jeddah: day access, a hotel, chalets, glamping and memberships.",
+  "body_class": [
+    "no-mobcta"
+  ],
+  "html_class": [
+    "gf"
+  ],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "Welcome back.",
+      "label": "sec my-in · h1 · Welcome back."
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "Enter your email and we will send you a code. No password needed.",
+      "label": "sec my-in · p · Enter your email and we will send you a code."
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "Email address",
+      "label": "sec my-in · label · Email address"
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "Send my code",
+      "label": "sec my-in · span · Send my code"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "New here? This creates your account too.",
+      "label": "sec my-in · p · New here? This creates your account too."
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "Check your email.",
+      "label": "sec my-in · h1 · Check your email."
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "We sent a 6-digit code to",
+      "label": "sec my-in · p · We sent a 6-digit code to"
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": ". It works for 10 minutes.",
+      "label": "sec my-in · p · . It works for 10 minutes."
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "Use another email",
+      "label": "sec my-in · button · Use another email"
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "Design preview: no email is sent, any 6 digits work.",
+      "label": "sec my-in · p · Design preview: no email is sent, any 6 digit"
+    },
+    {
+      "name": "shades_text_11",
+      "kind": "t",
+      "default": "My Shades",
+      "label": "sec wheel-sec · p · My Shades"
+    },
+    {
+      "name": "shades_text_12",
+      "kind": "t",
+      "default": "Welcome back.",
+      "label": "sec wheel-sec · h2 · Welcome back."
+    },
+    {
+      "name": "shades_text_13",
+      "kind": "t",
+      "default": "Sign in",
+      "label": "sec wheel-sec · h3 · Sign in"
+    },
+    {
+      "name": "shades_text_14",
+      "kind": "t",
+      "default": "Email address",
+      "label": "sec wheel-sec · label · Email address"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "*",
+      "label": "sec wheel-sec · span · *"
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "Password",
+      "label": "sec wheel-sec · label · Password"
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "*",
+      "label": "sec wheel-sec · span · *"
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "Keep me logged in",
+      "label": "sec wheel-sec · span · Keep me logged in"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "Sign in",
+      "label": "sec wheel-sec · span · Sign in"
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "Forgot your password?",
+      "label": "sec wheel-sec · a · Forgot your password?"
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "New to Shades?",
+      "label": "sec wheel-sec · h3 · New to Shades?"
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "Create an account when you apply for a membership. Day access and stays do not need an account.",
+      "label": "sec wheel-sec · p · Create an account when you apply for a member"
+    },
+    {
+      "name": "shades_text_23",
+      "kind": "t",
+      "default": "Apply for membership",
+      "label": "sec wheel-sec · span · Apply for membership"
+    },
+    {
+      "name": "shades_image_1",
+      "kind": "i",
+      "default": "{{asset}}/img/b-1730-1200.webp",
+      "label": "Image · Page image"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "#",
+      "label": "Link · {{t:shades_text_20}}"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "{{route:en:memberships/apply}}",
+      "label": "Link · {{t:shades_text_23}}"
+    }
+  ]
+}

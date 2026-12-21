@@ -1,0 +1,182 @@
+{
+  "route": "whats-on/jazz-night",
+  "lang": "en",
+  "template": "whats-on-jazz-night",
+  "page_type": "whats-on",
+  "title": "Jazz Night | Shades Beach",
+  "description": "Shades Beach is a premium beach club in Durrat Al Arous near Jeddah: day access, a hotel, chalets, glamping and memberships.",
+  "body_class": [],
+  "html_class": [
+    "gf"
+  ],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "Jazz Night",
+      "label": "hero hero-sub acc-events · h1 · Jazz Night"
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "Friday 18 December",
+      "label": "hero hero-sub acc-events · span · Friday 18 December"
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "· Start time to be confirmed",
+      "label": "hero hero-sub acc-events · p · · Start time to be confirmed"
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "Book Jazz Night",
+      "label": "hero hero-sub acc-events · span · Book Jazz Night"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "Add to calendar",
+      "label": "hero hero-sub acc-events · span · Add to calendar"
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "Share",
+      "label": "hero hero-sub acc-events · span · Share"
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "The evening",
+      "label": "sec · h3 · The evening"
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": "An evening of live jazz by the sea.",
+      "label": "sec · p · An evening of live jazz by the sea."
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "Date",
+      "label": "sec · span · Date"
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "Friday 18 December",
+      "label": "sec · b · Friday 18 December"
+    },
+    {
+      "name": "shades_text_11",
+      "kind": "t",
+      "default": "Time",
+      "label": "sec · span · Time"
+    },
+    {
+      "name": "shades_text_12",
+      "kind": "t",
+      "default": "Start time to be confirmed",
+      "label": "sec · b · Start time to be confirmed"
+    },
+    {
+      "name": "shades_text_13",
+      "kind": "t",
+      "default": "Where",
+      "label": "sec · span · Where"
+    },
+    {
+      "name": "shades_text_14",
+      "kind": "t",
+      "default": "Shades Beach, Durrat Al Arous",
+      "label": "sec · b · Shades Beach, Durrat Al Arous"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "Tickets",
+      "label": "sec · h3 · Tickets"
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "Ladies",
+      "label": "sec · span · Ladies"
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "SAR 150",
+      "label": "sec · b · SAR 150"
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "Gentlemen",
+      "label": "sec · span · Gentlemen"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "SAR 200",
+      "label": "sec · b · SAR 200"
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "Couple",
+      "label": "sec · span · Couple"
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "SAR 250",
+      "label": "sec · b · SAR 250"
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "VAT included. Shades confirms every request by email.",
+      "label": "sec · p · VAT included. Shades confirms every request b"
+    },
+    {
+      "name": "shades_text_23",
+      "kind": "t",
+      "default": "Book Jazz Night",
+      "label": "sec · h3 · Book Jazz Night"
+    },
+    {
+      "name": "shades_text_24",
+      "kind": "t",
+      "default": "The date and the event are filled in for you. Add your guests and send the request.",
+      "label": "sec · p · The date and the event are filled in for you."
+    },
+    {
+      "name": "shades_text_25",
+      "kind": "t",
+      "default": "Continue",
+      "label": "sec · span · Continue"
+    },
+    {
+      "name": "shades_image_1",
+      "kind": "i",
+      "default": "{{asset}}/img/ev-music-1200.webp",
+      "label": "Image · Jazz Night"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "{{route:en:visit}}?date=2026-12-18&slot=JazzNight",
+      "label": "Link · {{t:shades_text_4}}"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "{{route:en:visit}}?date=2026-12-18&slot=JazzNight",
+      "label": "Link · {{t:shades_text_25}}"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+name: Validate and publish theme
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: shades-theme-${{ github.event_name == 'pull_request' && github.ref || 'release' }}
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: PHP and JavaScript syntax
+        run: |
+          find shades-v66 tests -name '*.php' -print0 | xargs -0 -n1 php -l
+          find shades-v66/assets/js -name '*.js' -print0 | xargs -0 -n1 node --check
+      - name: Behavior checks without service requests
+        run: |
+          php tests/theme-updater-test.php
+          node tests/bridge-test.cjs
+      - name: Validate installable package
+        run: python3 scripts/build-release.py
+  release:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assign release version
+        id: version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/prepare-release.py "$GITHUB_OUTPUT"
+      - name: Package theme
+        run: python3 scripts/build-release.py "${{ steps.version.outputs.version }}"
+      - name: Publish WordPress theme update
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          gh release create "v$VERSION" dist/shades-v66.zip dist/SHA256SUMS.txt --target "$GITHUB_SHA" --title "Shades theme $VERSION" --generate-notes

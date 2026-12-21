@@ -1,0 +1,132 @@
+{
+  "404": {
+    "template": "404",
+    "page_type": "",
+    "title": "Page not found"
+  },
+  "about": {
+    "template": "about",
+    "page_type": "about",
+    "title": "About Shades Beach"
+  },
+  "account": {
+    "template": "account",
+    "page_type": "",
+    "title": "My Shades"
+  },
+  "book/stay": {
+    "template": "book-stay",
+    "page_type": "stay",
+    "title": "Book a stay"
+  },
+  "contact": {
+    "template": "contact",
+    "page_type": "contact",
+    "title": "Contact"
+  },
+  "experience": {
+    "template": "experience",
+    "page_type": "experience",
+    "title": "The experience"
+  },
+  "gallery": {
+    "template": "gallery",
+    "page_type": "gallery",
+    "title": "Gallery"
+  },
+  "": {
+    "template": "home",
+    "page_type": "home",
+    "title": "Shades Beach"
+  },
+  "memberships/apply": {
+    "template": "memberships-apply",
+    "page_type": "memberships",
+    "title": "Apply for membership"
+  },
+  "memberships": {
+    "template": "memberships",
+    "page_type": "memberships",
+    "title": "Memberships"
+  },
+  "my-shades": {
+    "template": "my-shades",
+    "page_type": "",
+    "title": "My Shades"
+  },
+  "privacy": {
+    "template": "privacy",
+    "page_type": "",
+    "title": "Privacy Policy"
+  },
+  "refund-policy": {
+    "template": "refund-policy",
+    "page_type": "",
+    "title": "Cancellation & Refund Policy"
+  },
+  "stay/chalets/double-bedroom": {
+    "template": "stay-chalets-double-bedroom",
+    "page_type": "stay",
+    "title": "Double-Bedroom Chalet"
+  },
+  "stay/chalets": {
+    "template": "stay-chalets",
+    "page_type": "stay",
+    "title": "Chalets in Durrat Al Arous"
+  },
+  "stay/chalets/single-bedroom": {
+    "template": "stay-chalets-single-bedroom",
+    "page_type": "stay",
+    "title": "Single-Bedroom Chalet"
+  },
+  "stay/glamping": {
+    "template": "stay-glamping",
+    "page_type": "stay",
+    "title": "Glamping Pods"
+  },
+  "stay/hotel/double-room": {
+    "template": "stay-hotel-double-room",
+    "page_type": "stay",
+    "title": "Double Room"
+  },
+  "stay/hotel": {
+    "template": "stay-hotel",
+    "page_type": "stay",
+    "title": "Hotel rooms in Durrat Al Arous"
+  },
+  "stay/hotel/single-room": {
+    "template": "stay-hotel-single-room",
+    "page_type": "stay",
+    "title": "Single Room"
+  },
+  "stay/hotel/triple-room": {
+    "template": "stay-hotel-triple-room",
+    "page_type": "stay",
+    "title": "Triple Room"
+  },
+  "stay": {
+    "template": "stay",
+    "page_type": "stay",
+    "title": "Stay: hotel, chalets and glamping"
+  },
+  "terms": {
+    "template": "terms",
+    "page_type": "",
+    "title": "Terms & Conditions"
+  },
+  "visit": {
+    "template": "visit",
+    "page_type": "visit",
+    "title": "Day access in Durrat Al Arous"
+  },
+  "whats-on": {
+    "template": "whats-on",
+    "page_type": "whats-on",
+    "title": "What's on"
+  },
+  "whats-on/jazz-night": {
+    "template": "whats-on-jazz-night",
+    "page_type": "whats-on",
+    "title": "Jazz Night"
+  }
+}

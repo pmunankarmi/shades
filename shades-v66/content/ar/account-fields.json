@@ -1,0 +1,170 @@
+{
+  "route": "account",
+  "lang": "ar",
+  "template": "account",
+  "page_type": "",
+  "title": "حسابي في شيدز | شيدز بيتش",
+  "description": "شيدز بيتش نادٍ شاطئي راقٍ في درة العروس بالقرب من جدة. اكتشف التذاكر اليومية والفندق والشاليهات والتخييم الفاخر وباقات العضوية.",
+  "body_class": [
+    "no-mobcta"
+  ],
+  "html_class": [],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "أهلًا بعودتك.",
+      "label": "sec my-in · h1 · أهلًا بعودتك."
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "أدخل بريدك الإلكتروني لنرسل لك رمز الدخول. لن تحتاج إلى كلمة مرور.",
+      "label": "sec my-in · p · أدخل بريدك الإلكتروني لنرسل لك رمز الدخول. لن"
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "البريد الإلكتروني",
+      "label": "sec my-in · label · البريد الإلكتروني"
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "أرسل لي الرمز",
+      "label": "sec my-in · span · أرسل لي الرمز"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "تستخدم الخدمة لأول مرة؟ سننشئ لك حسابًا في هذه الخطوة.",
+      "label": "sec my-in · p · تستخدم الخدمة لأول مرة؟ سننشئ لك حسابًا في هذ"
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "تحقّق من بريدك الإلكتروني.",
+      "label": "sec my-in · h1 · تحقّق من بريدك الإلكتروني."
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "أرسلنا إلى",
+      "label": "sec my-in · p · أرسلنا إلى"
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": "رمزًا من 6 أرقام، صالحًا لمدة 10 دقائق.",
+      "label": "sec my-in · p · رمزًا من 6 أرقام، صالحًا لمدة 10 دقائق."
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "استخدام بريد إلكتروني آخر",
+      "label": "sec my-in · button · استخدام بريد إلكتروني آخر"
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "معاينة للتصميم: لا تُرسل أي رسالة، ويمكن إدخال أي 6 أرقام.",
+      "label": "sec my-in · p · معاينة للتصميم: لا تُرسل أي رسالة، ويمكن إدخا"
+    },
+    {
+      "name": "shades_text_11",
+      "kind": "t",
+      "default": "حسابي في شيدز",
+      "label": "sec wheel-sec · p · حسابي في شيدز"
+    },
+    {
+      "name": "shades_text_12",
+      "kind": "t",
+      "default": "أهلًا بعودتك.",
+      "label": "sec wheel-sec · h2 · أهلًا بعودتك."
+    },
+    {
+      "name": "shades_text_13",
+      "kind": "t",
+      "default": "تسجيل الدخول",
+      "label": "sec wheel-sec · h3 · تسجيل الدخول"
+    },
+    {
+      "name": "shades_text_14",
+      "kind": "t",
+      "default": "البريد الإلكتروني",
+      "label": "sec wheel-sec · label · البريد الإلكتروني"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "*",
+      "label": "sec wheel-sec · span · *"
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "كلمة المرور",
+      "label": "sec wheel-sec · label · كلمة المرور"
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "*",
+      "label": "sec wheel-sec · span · *"
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "إبقاء تسجيل الدخول نشطًا",
+      "label": "sec wheel-sec · span · إبقاء تسجيل الدخول نشطًا"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "تسجيل الدخول",
+      "label": "sec wheel-sec · span · تسجيل الدخول"
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "نسيت كلمة المرور؟",
+      "label": "sec wheel-sec · a · نسيت كلمة المرور؟"
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "هل هذه زيارتك الأولى لشيدز؟",
+      "label": "sec wheel-sec · h3 · هل هذه زيارتك الأولى لشيدز؟"
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "يمكنك إنشاء حساب عند تقديم طلب العضوية. أما حجز الزيارة اليومية أو الإقامة فلا يتطلّب حسابًا.",
+      "label": "sec wheel-sec · p · يمكنك إنشاء حساب عند تقديم طلب العضوية. أما ح"
+    },
+    {
+      "name": "shades_text_23",
+      "kind": "t",
+      "default": "قدّم طلب عضوية",
+      "label": "sec wheel-sec · span · قدّم طلب عضوية"
+    },
+    {
+      "name": "shades_image_1",
+      "kind": "i",
+      "default": "{{asset}}/img/b-1730-1200.webp",
+      "label": "Image · Page image"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "#",
+      "label": "Link · {{t:shades_text_20}}"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "{{route:ar:memberships/apply}}",
+      "label": "Link · {{t:shades_text_23}}"
+    }
+  ]
+}

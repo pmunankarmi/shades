@@ -1,0 +1,272 @@
+{
+  "route": "stay/chalets",
+  "lang": "en",
+  "template": "stay-chalets",
+  "page_type": "stay",
+  "title": "Chalets in Durrat Al Arous | Shades Beach",
+  "description": "Single and double-bedroom chalets at Shades Beach with nightly rates from the reservation system.",
+  "body_class": [],
+  "html_class": [
+    "gf"
+  ],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "Stay · Chalets",
+      "label": "hero hero-short acc-stay · p · Stay · Chalets"
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "Chalets.",
+      "label": "hero hero-short acc-stay · span · Chalets."
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "Chalet",
+      "label": "sec-tight · p · Chalet"
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "Single-Bedroom Chalet",
+      "label": "sec-tight · a · Single-Bedroom Chalet"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "1 bedroom",
+      "label": "sec-tight · span · 1 bedroom"
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "Up to 2 guests",
+      "label": "sec-tight · span · Up to 2 guests"
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "From SAR 1,700",
+      "label": "sec-tight · b · From SAR 1,700"
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": "/ night, incl. VAT and fees",
+      "label": "sec-tight · span · / night, incl. VAT and fees"
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "Check availability",
+      "label": "sec-tight · span · Check availability"
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "Details",
+      "label": "sec-tight · a · Details"
+    },
+    {
+      "name": "shades_text_11",
+      "kind": "t",
+      "default": "Chalet",
+      "label": "sec-tight · p · Chalet"
+    },
+    {
+      "name": "shades_text_12",
+      "kind": "t",
+      "default": "Double-Bedroom Chalet",
+      "label": "sec-tight · a · Double-Bedroom Chalet"
+    },
+    {
+      "name": "shades_text_13",
+      "kind": "t",
+      "default": "2 bedrooms",
+      "label": "sec-tight · span · 2 bedrooms"
+    },
+    {
+      "name": "shades_text_14",
+      "kind": "t",
+      "default": "Up to 2 guests",
+      "label": "sec-tight · span · Up to 2 guests"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "From SAR 3,850",
+      "label": "sec-tight · b · From SAR 3,850"
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "/ night, incl. VAT and fees",
+      "label": "sec-tight · span · / night, incl. VAT and fees"
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "Check availability",
+      "label": "sec-tight · span · Check availability"
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "Details",
+      "label": "sec-tight · a · Details"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "Annual or monthly chalet rental is arranged directly with the team.",
+      "label": "sec-tight · p · Annual or monthly chalet rental is arranged d"
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "+966 54 902 8080",
+      "label": "sec-tight · a · +966 54 902 8080"
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "Questions",
+      "label": "sec-tight · h3 · Questions"
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "Do I need an ID to enter?",
+      "label": "sec-tight · summary · Do I need an ID to enter?"
+    },
+    {
+      "name": "shades_text_23",
+      "kind": "t",
+      "default": "Yes. Every visitor presents a valid official ID (national ID, residency permit or passport) at reception. The details you enter when booking must match.",
+      "label": "sec-tight · div · Yes. Every visitor presents a valid official "
+    },
+    {
+      "name": "shades_text_24",
+      "kind": "t",
+      "default": "Can I cancel or get a refund?",
+      "label": "sec-tight · summary · Can I cancel or get a refund?"
+    },
+    {
+      "name": "shades_text_25",
+      "kind": "t",
+      "default": "Day access is non-refundable, but can be rescheduled subject to availability. For stays, refunds are considered only when Shades is notified at least 24 hours before the reservation date. Full details are in the Cancellation and Refund Policy.",
+      "label": "sec-tight · div · Day access is non-refundable, but can be resc"
+    },
+    {
+      "name": "shades_text_26",
+      "kind": "t",
+      "default": "Can I change my booking date?",
+      "label": "sec-tight · summary · Can I change my booking date?"
+    },
+    {
+      "name": "shades_text_27",
+      "kind": "t",
+      "default": "Yes, subject to availability. The General Terms allow one date change requested at least seven days in advance; the Refund Policy asks for modification requests at least 24 hours before the service. Contact the team to arrange it.",
+      "label": "sec-tight · div · Yes, subject to availability. The General Ter"
+    },
+    {
+      "name": "shades_text_28",
+      "kind": "t",
+      "default": "Is there a deposit for chalets and glamping?",
+      "label": "sec-tight · summary · Is there a deposit for chalets and glamping?"
+    },
+    {
+      "name": "shades_text_29",
+      "kind": "t",
+      "default": "Yes. A SAR 500 cash security deposit is collected on arrival for chalet and glamping reservations.",
+      "label": "sec-tight · div · Yes. A SAR 500 cash security deposit is colle"
+    },
+    {
+      "name": "shades_text_30",
+      "kind": "t",
+      "default": "How do I pay for a stay?",
+      "label": "sec-tight · summary · How do I pay for a stay?"
+    },
+    {
+      "name": "shades_text_31",
+      "kind": "t",
+      "default": "Submit a reservation request. Once availability is verified, Shades sends a confirmation with a detailed quote, and payment is completed within 24 hours during working hours. Unpaid reservations are released.",
+      "label": "sec-tight · div · Submit a reservation request. Once availabili"
+    },
+    {
+      "name": "shades_image_1",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06456-1200.webp",
+      "label": "Image · Chalets under the palms"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "{{route:en:stay/chalets/single-bedroom}}",
+      "label": "Link · Single-Bedroom Chalet"
+    },
+    {
+      "name": "shades_image_2",
+      "kind": "i",
+      "default": "{{asset}}/img/card-chalets-1200.webp",
+      "label": "Image · Single-Bedroom Chalet"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "{{route:en:stay/chalets/single-bedroom}}",
+      "label": "Link · {{t:shades_text_4}}"
+    },
+    {
+      "name": "shades_link_3",
+      "kind": "u",
+      "default": "{{route:en:book/stay}}?type=chalet-1",
+      "label": "Link · {{t:shades_text_9}}"
+    },
+    {
+      "name": "shades_link_4",
+      "kind": "u",
+      "default": "{{route:en:stay/chalets/single-bedroom}}",
+      "label": "Link · {{t:shades_text_10}}"
+    },
+    {
+      "name": "shades_link_5",
+      "kind": "u",
+      "default": "{{route:en:stay/chalets/double-bedroom}}",
+      "label": "Link · Double-Bedroom Chalet"
+    },
+    {
+      "name": "shades_image_3",
+      "kind": "i",
+      "default": "{{asset}}/img/chalet-double-int-1200.webp",
+      "label": "Image · Double-Bedroom Chalet"
+    },
+    {
+      "name": "shades_link_6",
+      "kind": "u",
+      "default": "{{route:en:stay/chalets/double-bedroom}}",
+      "label": "Link · {{t:shades_text_12}}"
+    },
+    {
+      "name": "shades_link_7",
+      "kind": "u",
+      "default": "{{route:en:book/stay}}?type=villa-1",
+      "label": "Link · {{t:shades_text_17}}"
+    },
+    {
+      "name": "shades_link_8",
+      "kind": "u",
+      "default": "{{route:en:stay/chalets/double-bedroom}}",
+      "label": "Link · {{t:shades_text_18}}"
+    },
+    {
+      "name": "shades_link_9",
+      "kind": "u",
+      "default": "tel:+966549028080",
+      "label": "Link · {{t:shades_text_20}}"
+    }
+  ]
+}

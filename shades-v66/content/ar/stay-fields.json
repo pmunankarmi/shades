@@ -1,0 +1,576 @@
+{
+  "route": "stay",
+  "lang": "ar",
+  "template": "stay",
+  "page_type": "stay",
+  "title": "الإقامة في الفندق والشاليهات وأكواخ التخييم الفاخر | شيدز بيتش",
+  "description": "اختر بين غرف الفندق والشاليهات وأكواخ التخييم الفاخر في شيدز بيتش بدرة العروس، وأرسل طلب الحجز بخطوات بسيطة.",
+  "body_class": [],
+  "html_class": [],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "الإقامة",
+      "label": "hero hero-sub acc-stay · p · الإقامة"
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "ابقَ معنا",
+      "label": "hero hero-sub acc-stay · span · ابقَ معنا"
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "حتى الغروب.",
+      "label": "hero hero-sub acc-stay · span · حتى الغروب."
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "الإقامة",
+      "label": "sec-tight · label · الإقامة"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "غرفة فردية",
+      "label": "sec-tight · option · غرفة فردية"
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "غرفة مزدوجة",
+      "label": "sec-tight · option · غرفة مزدوجة"
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "غرفة ثلاثية",
+      "label": "sec-tight · option · غرفة ثلاثية"
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": "شاليه بغرفة نوم واحدة",
+      "label": "sec-tight · option · شاليه بغرفة نوم واحدة"
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "شاليه بغرفتي نوم",
+      "label": "sec-tight · option · شاليه بغرفتي نوم"
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "أكواخ التخييم الفاخر",
+      "label": "sec-tight · option · أكواخ التخييم الفاخر"
+    },
+    {
+      "name": "shades_text_11",
+      "kind": "t",
+      "default": "تسجيل الوصول",
+      "label": "sec-tight · b · تسجيل الوصول"
+    },
+    {
+      "name": "shades_text_12",
+      "kind": "t",
+      "default": "اختر التاريخ",
+      "label": "sec-tight · span · اختر التاريخ"
+    },
+    {
+      "name": "shades_text_13",
+      "kind": "t",
+      "default": "عدد الليالي",
+      "label": "sec-tight · b · عدد الليالي"
+    },
+    {
+      "name": "shades_text_14",
+      "kind": "t",
+      "default": "ليلة واحدة",
+      "label": "sec-tight · span · ليلة واحدة"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "الضيوف",
+      "label": "sec-tight · b · الضيوف"
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "ضيفان",
+      "label": "sec-tight · span · ضيفان"
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "بحث",
+      "label": "sec-tight · span · بحث"
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "الفندق",
+      "label": "sec-tight · p · الفندق"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "غرفة فردية",
+      "label": "sec-tight · a · غرفة فردية"
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "ضيف واحد",
+      "label": "sec-tight · span · ضيف واحد"
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "السعر عند الطلب",
+      "label": "sec-tight · b · السعر عند الطلب"
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "احجز هذه الغرفة",
+      "label": "sec-tight · span · احجز هذه الغرفة"
+    },
+    {
+      "name": "shades_text_23",
+      "kind": "t",
+      "default": "التفاصيل",
+      "label": "sec-tight · a · التفاصيل"
+    },
+    {
+      "name": "shades_text_24",
+      "kind": "t",
+      "default": "الفندق",
+      "label": "sec-tight · p · الفندق"
+    },
+    {
+      "name": "shades_text_25",
+      "kind": "t",
+      "default": "غرفة مزدوجة",
+      "label": "sec-tight · a · غرفة مزدوجة"
+    },
+    {
+      "name": "shades_text_26",
+      "kind": "t",
+      "default": "لضيفين كحد أقصى",
+      "label": "sec-tight · span · لضيفين كحد أقصى"
+    },
+    {
+      "name": "shades_text_27",
+      "kind": "t",
+      "default": "السعر عند الطلب",
+      "label": "sec-tight · b · السعر عند الطلب"
+    },
+    {
+      "name": "shades_text_28",
+      "kind": "t",
+      "default": "احجز هذه الغرفة",
+      "label": "sec-tight · span · احجز هذه الغرفة"
+    },
+    {
+      "name": "shades_text_29",
+      "kind": "t",
+      "default": "التفاصيل",
+      "label": "sec-tight · a · التفاصيل"
+    },
+    {
+      "name": "shades_text_30",
+      "kind": "t",
+      "default": "الفندق",
+      "label": "sec-tight · p · الفندق"
+    },
+    {
+      "name": "shades_text_31",
+      "kind": "t",
+      "default": "غرفة ثلاثية",
+      "label": "sec-tight · a · غرفة ثلاثية"
+    },
+    {
+      "name": "shades_text_32",
+      "kind": "t",
+      "default": "حتى 3 ضيوف",
+      "label": "sec-tight · span · حتى 3 ضيوف"
+    },
+    {
+      "name": "shades_text_33",
+      "kind": "t",
+      "default": "السعر عند الطلب",
+      "label": "sec-tight · b · السعر عند الطلب"
+    },
+    {
+      "name": "shades_text_34",
+      "kind": "t",
+      "default": "احجز هذه الغرفة",
+      "label": "sec-tight · span · احجز هذه الغرفة"
+    },
+    {
+      "name": "shades_text_35",
+      "kind": "t",
+      "default": "التفاصيل",
+      "label": "sec-tight · a · التفاصيل"
+    },
+    {
+      "name": "shades_text_36",
+      "kind": "t",
+      "default": "شاليه",
+      "label": "sec-tight · p · شاليه"
+    },
+    {
+      "name": "shades_text_37",
+      "kind": "t",
+      "default": "شاليه بغرفة نوم واحدة",
+      "label": "sec-tight · a · شاليه بغرفة نوم واحدة"
+    },
+    {
+      "name": "shades_text_38",
+      "kind": "t",
+      "default": "غرفة نوم واحدة",
+      "label": "sec-tight · span · غرفة نوم واحدة"
+    },
+    {
+      "name": "shades_text_39",
+      "kind": "t",
+      "default": "لضيفين كحد أقصى",
+      "label": "sec-tight · span · لضيفين كحد أقصى"
+    },
+    {
+      "name": "shades_text_40",
+      "kind": "t",
+      "default": "ابتداءً من 1,700 ر.س",
+      "label": "sec-tight · b · ابتداءً من 1,700 ر.س"
+    },
+    {
+      "name": "shades_text_41",
+      "kind": "t",
+      "default": "لليلة الواحدة، شامل ضريبة القيمة المضافة والرسوم",
+      "label": "sec-tight · span · لليلة الواحدة، شامل ضريبة القيمة المضافة والر"
+    },
+    {
+      "name": "shades_text_42",
+      "kind": "t",
+      "default": "تحقّق من التوافر",
+      "label": "sec-tight · span · تحقّق من التوافر"
+    },
+    {
+      "name": "shades_text_43",
+      "kind": "t",
+      "default": "التفاصيل",
+      "label": "sec-tight · a · التفاصيل"
+    },
+    {
+      "name": "shades_text_44",
+      "kind": "t",
+      "default": "شاليه",
+      "label": "sec-tight · p · شاليه"
+    },
+    {
+      "name": "shades_text_45",
+      "kind": "t",
+      "default": "شاليه بغرفتي نوم",
+      "label": "sec-tight · a · شاليه بغرفتي نوم"
+    },
+    {
+      "name": "shades_text_46",
+      "kind": "t",
+      "default": "غرفتا نوم",
+      "label": "sec-tight · span · غرفتا نوم"
+    },
+    {
+      "name": "shades_text_47",
+      "kind": "t",
+      "default": "لضيفين كحد أقصى",
+      "label": "sec-tight · span · لضيفين كحد أقصى"
+    },
+    {
+      "name": "shades_text_48",
+      "kind": "t",
+      "default": "ابتداءً من 3,850 ر.س",
+      "label": "sec-tight · b · ابتداءً من 3,850 ر.س"
+    },
+    {
+      "name": "shades_text_49",
+      "kind": "t",
+      "default": "لليلة الواحدة، شامل ضريبة القيمة المضافة والرسوم",
+      "label": "sec-tight · span · لليلة الواحدة، شامل ضريبة القيمة المضافة والر"
+    },
+    {
+      "name": "shades_text_50",
+      "kind": "t",
+      "default": "تحقّق من التوافر",
+      "label": "sec-tight · span · تحقّق من التوافر"
+    },
+    {
+      "name": "shades_text_51",
+      "kind": "t",
+      "default": "التفاصيل",
+      "label": "sec-tight · a · التفاصيل"
+    },
+    {
+      "name": "shades_text_52",
+      "kind": "t",
+      "default": "التخييم الفاخر",
+      "label": "sec-tight · p · التخييم الفاخر"
+    },
+    {
+      "name": "shades_text_53",
+      "kind": "t",
+      "default": "أكواخ التخييم الفاخر",
+      "label": "sec-tight · a · أكواخ التخييم الفاخر"
+    },
+    {
+      "name": "shades_text_54",
+      "kind": "t",
+      "default": "غرفة نوم واحدة",
+      "label": "sec-tight · span · غرفة نوم واحدة"
+    },
+    {
+      "name": "shades_text_55",
+      "kind": "t",
+      "default": "لضيفين كحد أقصى",
+      "label": "sec-tight · span · لضيفين كحد أقصى"
+    },
+    {
+      "name": "shades_text_56",
+      "kind": "t",
+      "default": "ابتداءً من 1,150 ر.س",
+      "label": "sec-tight · b · ابتداءً من 1,150 ر.س"
+    },
+    {
+      "name": "shades_text_57",
+      "kind": "t",
+      "default": "لليلة الواحدة، شامل ضريبة القيمة المضافة والرسوم",
+      "label": "sec-tight · span · لليلة الواحدة، شامل ضريبة القيمة المضافة والر"
+    },
+    {
+      "name": "shades_text_58",
+      "kind": "t",
+      "default": "تحقّق من التوافر",
+      "label": "sec-tight · span · تحقّق من التوافر"
+    },
+    {
+      "name": "shades_text_59",
+      "kind": "t",
+      "default": "التفاصيل",
+      "label": "sec-tight · a · التفاصيل"
+    },
+    {
+      "name": "shades_text_60",
+      "kind": "t",
+      "default": "لتأجير الشاليهات شهريًا أو سنويًا، تواصل مباشرةً مع فريقنا.",
+      "label": "sec-tight · p · لتأجير الشاليهات شهريًا أو سنويًا، تواصل مباش"
+    },
+    {
+      "name": "shades_text_61",
+      "kind": "t",
+      "default": "+966 54 902 8080",
+      "label": "sec-tight · a · +966 54 902 8080"
+    },
+    {
+      "name": "shades_image_1",
+      "kind": "i",
+      "default": "{{asset}}/img/hero-stay-1200.webp",
+      "label": "Image · شاليهات في ظلال النخيل"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "{{route:ar:book/stay}}?type=hotel-2",
+      "label": "Link · {{t:shades_text_17}}"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "{{route:ar:stay/hotel/single-room}}",
+      "label": "Link · غرفة فردية"
+    },
+    {
+      "name": "shades_image_2",
+      "kind": "i",
+      "default": "{{asset}}/img/hotel-single-1200.webp",
+      "label": "Image · غرفة فردية"
+    },
+    {
+      "name": "shades_link_3",
+      "kind": "u",
+      "default": "{{route:ar:stay/hotel/single-room}}",
+      "label": "Link · {{t:shades_text_19}}"
+    },
+    {
+      "name": "shades_link_4",
+      "kind": "u",
+      "default": "{{route:ar:book/stay}}?type=hotel-1",
+      "label": "Link · {{t:shades_text_22}}"
+    },
+    {
+      "name": "shades_link_5",
+      "kind": "u",
+      "default": "{{route:ar:stay/hotel/single-room}}",
+      "label": "Link · {{t:shades_text_23}}"
+    },
+    {
+      "name": "shades_link_6",
+      "kind": "u",
+      "default": "{{route:ar:stay/hotel/double-room}}",
+      "label": "Link · غرفة مزدوجة"
+    },
+    {
+      "name": "shades_image_3",
+      "kind": "i",
+      "default": "{{asset}}/img/hotel-double-1200.webp",
+      "label": "Image · غرفة مزدوجة"
+    },
+    {
+      "name": "shades_link_7",
+      "kind": "u",
+      "default": "{{route:ar:stay/hotel/double-room}}",
+      "label": "Link · {{t:shades_text_25}}"
+    },
+    {
+      "name": "shades_link_8",
+      "kind": "u",
+      "default": "{{route:ar:book/stay}}?type=hotel-2",
+      "label": "Link · {{t:shades_text_28}}"
+    },
+    {
+      "name": "shades_link_9",
+      "kind": "u",
+      "default": "{{route:ar:stay/hotel/double-room}}",
+      "label": "Link · {{t:shades_text_29}}"
+    },
+    {
+      "name": "shades_link_10",
+      "kind": "u",
+      "default": "{{route:ar:stay/hotel/triple-room}}",
+      "label": "Link · غرفة ثلاثية"
+    },
+    {
+      "name": "shades_image_4",
+      "kind": "i",
+      "default": "{{asset}}/img/hotel-triple-1200.webp",
+      "label": "Image · غرفة ثلاثية"
+    },
+    {
+      "name": "shades_link_11",
+      "kind": "u",
+      "default": "{{route:ar:stay/hotel/triple-room}}",
+      "label": "Link · {{t:shades_text_31}}"
+    },
+    {
+      "name": "shades_link_12",
+      "kind": "u",
+      "default": "{{route:ar:book/stay}}?type=hotel-3",
+      "label": "Link · {{t:shades_text_34}}"
+    },
+    {
+      "name": "shades_link_13",
+      "kind": "u",
+      "default": "{{route:ar:stay/hotel/triple-room}}",
+      "label": "Link · {{t:shades_text_35}}"
+    },
+    {
+      "name": "shades_link_14",
+      "kind": "u",
+      "default": "{{route:ar:stay/chalets/single-bedroom}}",
+      "label": "Link · شاليه بغرفة نوم واحدة"
+    },
+    {
+      "name": "shades_image_5",
+      "kind": "i",
+      "default": "{{asset}}/img/card-chalets-1200.webp",
+      "label": "Image · شاليه بغرفة نوم واحدة"
+    },
+    {
+      "name": "shades_link_15",
+      "kind": "u",
+      "default": "{{route:ar:stay/chalets/single-bedroom}}",
+      "label": "Link · {{t:shades_text_37}}"
+    },
+    {
+      "name": "shades_link_16",
+      "kind": "u",
+      "default": "{{route:ar:book/stay}}?type=chalet-1",
+      "label": "Link · {{t:shades_text_42}}"
+    },
+    {
+      "name": "shades_link_17",
+      "kind": "u",
+      "default": "{{route:ar:stay/chalets/single-bedroom}}",
+      "label": "Link · {{t:shades_text_43}}"
+    },
+    {
+      "name": "shades_link_18",
+      "kind": "u",
+      "default": "{{route:ar:stay/chalets/double-bedroom}}",
+      "label": "Link · شاليه بغرفتي نوم"
+    },
+    {
+      "name": "shades_image_6",
+      "kind": "i",
+      "default": "{{asset}}/img/chalet-double-int-1200.webp",
+      "label": "Image · شاليه بغرفتي نوم"
+    },
+    {
+      "name": "shades_link_19",
+      "kind": "u",
+      "default": "{{route:ar:stay/chalets/double-bedroom}}",
+      "label": "Link · {{t:shades_text_45}}"
+    },
+    {
+      "name": "shades_link_20",
+      "kind": "u",
+      "default": "{{route:ar:book/stay}}?type=villa-1",
+      "label": "Link · {{t:shades_text_50}}"
+    },
+    {
+      "name": "shades_link_21",
+      "kind": "u",
+      "default": "{{route:ar:stay/chalets/double-bedroom}}",
+      "label": "Link · {{t:shades_text_51}}"
+    },
+    {
+      "name": "shades_link_22",
+      "kind": "u",
+      "default": "{{route:ar:stay/glamping}}",
+      "label": "Link · أكواخ التخييم الفاخر"
+    },
+    {
+      "name": "shades_image_7",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06525-1200.webp",
+      "label": "Image · أكواخ التخييم الفاخر"
+    },
+    {
+      "name": "shades_link_23",
+      "kind": "u",
+      "default": "{{route:ar:stay/glamping}}",
+      "label": "Link · {{t:shades_text_53}}"
+    },
+    {
+      "name": "shades_link_24",
+      "kind": "u",
+      "default": "{{route:ar:book/stay}}?type=glamp-1",
+      "label": "Link · {{t:shades_text_58}}"
+    },
+    {
+      "name": "shades_link_25",
+      "kind": "u",
+      "default": "{{route:ar:stay/glamping}}",
+      "label": "Link · {{t:shades_text_59}}"
+    },
+    {
+      "name": "shades_link_26",
+      "kind": "u",
+      "default": "tel:+966549028080",
+      "label": "Link · {{t:shades_text_61}}"
+    }
+  ]
+}

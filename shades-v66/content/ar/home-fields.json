@@ -1,0 +1,1110 @@
+{
+  "route": "",
+  "lang": "ar",
+  "template": "home",
+  "page_type": "home",
+  "title": "شيدز بيتش | نادٍ شاطئي في درة العروس بجدة",
+  "description": "شيدز بيتش نادٍ شاطئي راقٍ في درة العروس بالقرب من جدة. اكتشف التذاكر اليومية والفندق والشاليهات والتخييم الفاخر وباقات العضوية.",
+  "body_class": [],
+  "html_class": [],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "09:00",
+      "label": "dial · span · 09:00"
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "أشرقت الشمس.",
+      "label": "dial · span · أشرقت الشمس."
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "للصيف في شيدز ألوان. اختر ما تحبّ منها، من صباحات الشاطئ حتى آخر خيوط الشمس. أهلًا بك في شيدز.",
+      "label": "dial · h1 · للصيف في شيدز ألوان. اختر ما تحبّ منها، من صب"
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "احجز هذه التجربة",
+      "label": "dial · span · احجز هذه التجربة"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "اختر تجربتك واحجز",
+      "label": "Site · h2 · اختر تجربتك واحجز"
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "فترة الزيارة",
+      "label": "Site · h3 · فترة الزيارة"
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "الدخول النهاري",
+      "label": "Site · b · الدخول النهاري"
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": "من 9 صباحًا إلى 7 مساءً",
+      "label": "Site · small · من 9 صباحًا إلى 7 مساءً"
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "الدخول المميّز",
+      "label": "Site · b · الدخول المميّز"
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "من 9 صباحًا حتى منتصف الليل",
+      "label": "Site · small · من 9 صباحًا حتى منتصف الليل"
+    },
+    {
+      "name": "shades_text_11",
+      "kind": "t",
+      "default": "الدخول المسائي",
+      "label": "Site · b · الدخول المسائي"
+    },
+    {
+      "name": "shades_text_12",
+      "kind": "t",
+      "default": "من 7 مساءً حتى منتصف الليل",
+      "label": "Site · small · من 7 مساءً حتى منتصف الليل"
+    },
+    {
+      "name": "shades_text_13",
+      "kind": "t",
+      "default": "الدخول المسائي مع العشاء",
+      "label": "Site · b · الدخول المسائي مع العشاء"
+    },
+    {
+      "name": "shades_text_14",
+      "kind": "t",
+      "default": "من 7 مساءً حتى منتصف الليل",
+      "label": "Site · small · من 7 مساءً حتى منتصف الليل"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "التاريخ",
+      "label": "Site · h3 · التاريخ"
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "الضيوف",
+      "label": "Site · h3 · الضيوف"
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "الأزواج واليافعون والأطفال والعمالة المنزلية",
+      "label": "Site · button · الأزواج واليافعون والأطفال والعمالة المنزلية"
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "شامل ضريبة القيمة المضافة",
+      "label": "Site · small · شامل ضريبة القيمة المضافة"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "متابعة",
+      "label": "Site · span · متابعة"
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "خمس طرق للاستمتاع بشيدز",
+      "label": "choose · p · خمس طرق للاستمتاع بشيدز"
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "أيّها يناسبك؟",
+      "label": "choose · h2 · أيّها يناسبك؟"
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "تذكرة يومية",
+      "label": "choose · span · تذكرة يومية"
+    },
+    {
+      "name": "shades_text_23",
+      "kind": "t",
+      "default": "يومك في شيدز كما تحبّه.",
+      "label": "choose · h3 · يومك في شيدز كما تحبّه."
+    },
+    {
+      "name": "shades_text_24",
+      "kind": "t",
+      "default": "احجز زيارة ليوم واحد",
+      "label": "choose · span · احجز زيارة ليوم واحد"
+    },
+    {
+      "name": "shades_text_25",
+      "kind": "t",
+      "default": "الفندق",
+      "label": "choose · span · الفندق"
+    },
+    {
+      "name": "shades_text_26",
+      "kind": "t",
+      "default": "ابدأ صباحك في شيدز.",
+      "label": "choose · h3 · ابدأ صباحك في شيدز."
+    },
+    {
+      "name": "shades_text_27",
+      "kind": "t",
+      "default": "استكشف الغرف",
+      "label": "choose · span · استكشف الغرف"
+    },
+    {
+      "name": "shades_text_28",
+      "kind": "t",
+      "default": "الشاليهات",
+      "label": "choose · span · الشاليهات"
+    },
+    {
+      "name": "shades_text_29",
+      "kind": "t",
+      "default": "أقم على بُعد خطوات من الرمال.",
+      "label": "choose · h3 · أقم على بُعد خطوات من الرمال."
+    },
+    {
+      "name": "shades_text_30",
+      "kind": "t",
+      "default": "استكشف الشاليهات",
+      "label": "choose · span · استكشف الشاليهات"
+    },
+    {
+      "name": "shades_text_31",
+      "kind": "t",
+      "default": "التخييم الفاخر",
+      "label": "choose · span · التخييم الفاخر"
+    },
+    {
+      "name": "shades_text_32",
+      "kind": "t",
+      "default": "أقرب إلى البحر.",
+      "label": "choose · h3 · أقرب إلى البحر."
+    },
+    {
+      "name": "shades_text_33",
+      "kind": "t",
+      "default": "اكتشف التخييم الفاخر",
+      "label": "choose · span · اكتشف التخييم الفاخر"
+    },
+    {
+      "name": "shades_text_34",
+      "kind": "t",
+      "default": "العضويات",
+      "label": "choose · span · العضويات"
+    },
+    {
+      "name": "shades_text_35",
+      "kind": "t",
+      "default": "من ضيف إلى عضو في شيدز.",
+      "label": "choose · h3 · من ضيف إلى عضو في شيدز."
+    },
+    {
+      "name": "shades_text_36",
+      "kind": "t",
+      "default": "قارن بين العضويات",
+      "label": "choose · span · قارن بين العضويات"
+    },
+    {
+      "name": "shades_text_37",
+      "kind": "t",
+      "default": "يوم في شيدز",
+      "label": "journey · p · يوم في شيدز"
+    },
+    {
+      "name": "shades_text_38",
+      "kind": "t",
+      "default": "من أول سباحة",
+      "label": "journey · h2 · من أول سباحة"
+    },
+    {
+      "name": "shades_text_39",
+      "kind": "t",
+      "default": "إلى آخر أغنية.",
+      "label": "journey · h2 · إلى آخر أغنية."
+    },
+    {
+      "name": "shades_text_40",
+      "kind": "t",
+      "default": "09:00",
+      "label": "journey · span · 09:00"
+    },
+    {
+      "name": "shades_text_41",
+      "kind": "t",
+      "default": "09:00",
+      "label": "journey · span · 09:00"
+    },
+    {
+      "name": "shades_text_42",
+      "kind": "t",
+      "default": "صباح الخير",
+      "label": "journey · h3 · صباح الخير"
+    },
+    {
+      "name": "shades_text_43",
+      "kind": "t",
+      "default": "13:00",
+      "label": "journey · span · 13:00"
+    },
+    {
+      "name": "shades_text_44",
+      "kind": "t",
+      "default": "تحت أشعة الشمس",
+      "label": "journey · h3 · تحت أشعة الشمس"
+    },
+    {
+      "name": "shades_text_45",
+      "kind": "t",
+      "default": "17:30",
+      "label": "journey · span · 17:30"
+    },
+    {
+      "name": "shades_text_46",
+      "kind": "t",
+      "default": "الساعة الذهبية",
+      "label": "journey · h3 · الساعة الذهبية"
+    },
+    {
+      "name": "shades_text_47",
+      "kind": "t",
+      "default": "20:00",
+      "label": "journey · span · 20:00"
+    },
+    {
+      "name": "shades_text_48",
+      "kind": "t",
+      "default": "تمهّل قليلًا لتشهد الغروب",
+      "label": "journey · h3 · تمهّل قليلًا لتشهد الغروب"
+    },
+    {
+      "name": "shades_text_49",
+      "kind": "t",
+      "default": "23:00",
+      "label": "journey · span · 23:00"
+    },
+    {
+      "name": "shades_text_50",
+      "kind": "t",
+      "default": "ما زال في المساء متّسع لأغنية.",
+      "label": "journey · h3 · ما زال في المساء متّسع لأغنية."
+    },
+    {
+      "name": "shades_text_51",
+      "kind": "t",
+      "default": "المرافق",
+      "label": "facilities · p · المرافق"
+    },
+    {
+      "name": "shades_text_52",
+      "kind": "t",
+      "default": "والشاطئ بداية الحكاية.",
+      "label": "facilities · h2 · والشاطئ بداية الحكاية."
+    },
+    {
+      "name": "shades_text_53",
+      "kind": "t",
+      "default": "الشاطئ",
+      "label": "facilities · b · الشاطئ"
+    },
+    {
+      "name": "shades_text_54",
+      "kind": "t",
+      "default": "المسبح",
+      "label": "facilities · b · المسبح"
+    },
+    {
+      "name": "shades_text_55",
+      "kind": "t",
+      "default": "البادل",
+      "label": "facilities · b · البادل"
+    },
+    {
+      "name": "shades_text_56",
+      "kind": "t",
+      "default": "المأكولات والمشروبات",
+      "label": "facilities · b · المأكولات والمشروبات"
+    },
+    {
+      "name": "shades_text_57",
+      "kind": "t",
+      "default": "الجلسات المظللة",
+      "label": "facilities · b · الجلسات المظللة"
+    },
+    {
+      "name": "shades_text_58",
+      "kind": "t",
+      "default": "الشيشة",
+      "label": "facilities · b · الشيشة"
+    },
+    {
+      "name": "shades_text_59",
+      "kind": "t",
+      "default": "العائلة",
+      "label": "facilities · b · العائلة"
+    },
+    {
+      "name": "shades_text_60",
+      "kind": "t",
+      "default": "الترفيه",
+      "label": "facilities · b · الترفيه"
+    },
+    {
+      "name": "shades_text_61",
+      "kind": "t",
+      "default": "من الغروب إلى المساء",
+      "label": "facilities · b · من الغروب إلى المساء"
+    },
+    {
+      "name": "shades_text_62",
+      "kind": "t",
+      "default": "استكشف الشاطئ",
+      "label": "facilities · span · استكشف الشاطئ"
+    },
+    {
+      "name": "shades_text_63",
+      "kind": "t",
+      "default": "الإقامة",
+      "label": "stay · p · الإقامة"
+    },
+    {
+      "name": "shades_text_64",
+      "kind": "t",
+      "default": "أطل إقامتك قليلًا.",
+      "label": "stay · h2 · أطل إقامتك قليلًا."
+    },
+    {
+      "name": "shades_text_65",
+      "kind": "t",
+      "default": "الفندق",
+      "label": "stay · span · الفندق"
+    },
+    {
+      "name": "shades_text_66",
+      "kind": "t",
+      "default": "غرفة بجوار الشاطئ.",
+      "label": "stay · h3 · غرفة بجوار الشاطئ."
+    },
+    {
+      "name": "shades_text_67",
+      "kind": "t",
+      "default": "فردية",
+      "label": "stay · span · فردية"
+    },
+    {
+      "name": "shades_text_68",
+      "kind": "t",
+      "default": "مزدوجة",
+      "label": "stay · span · مزدوجة"
+    },
+    {
+      "name": "shades_text_69",
+      "kind": "t",
+      "default": "ثلاثية",
+      "label": "stay · span · ثلاثية"
+    },
+    {
+      "name": "shades_text_70",
+      "kind": "t",
+      "default": "استكشف الغرف",
+      "label": "stay · span · استكشف الغرف"
+    },
+    {
+      "name": "shades_text_71",
+      "kind": "t",
+      "default": "الشاليهات",
+      "label": "stay · span · الشاليهات"
+    },
+    {
+      "name": "shades_text_72",
+      "kind": "t",
+      "default": "من شاليهك إلى الشاطئ عبر مدخل خاص.",
+      "label": "stay · h3 · من شاليهك إلى الشاطئ عبر مدخل خاص."
+    },
+    {
+      "name": "shades_text_73",
+      "kind": "t",
+      "default": "غرفة نوم أو غرفتان",
+      "label": "stay · span · غرفة نوم أو غرفتان"
+    },
+    {
+      "name": "shades_text_74",
+      "kind": "t",
+      "default": "تحقّق من التوافر",
+      "label": "stay · span · تحقّق من التوافر"
+    },
+    {
+      "name": "shades_text_75",
+      "kind": "t",
+      "default": "التخييم الفاخر",
+      "label": "stay · span · التخييم الفاخر"
+    },
+    {
+      "name": "shades_text_76",
+      "kind": "t",
+      "default": "اقضِ ليلتك على مقربة من البحر.",
+      "label": "stay · h3 · اقضِ ليلتك على مقربة من البحر."
+    },
+    {
+      "name": "shades_text_77",
+      "kind": "t",
+      "default": "لضيفين كحد أقصى",
+      "label": "stay · span · لضيفين كحد أقصى"
+    },
+    {
+      "name": "shades_text_78",
+      "kind": "t",
+      "default": "تحقّق من التوافر",
+      "label": "stay · span · تحقّق من التوافر"
+    },
+    {
+      "name": "shades_text_79",
+      "kind": "t",
+      "default": "العضويات",
+      "label": "membership · p · العضويات"
+    },
+    {
+      "name": "shades_text_80",
+      "kind": "t",
+      "default": "من ضيف",
+      "label": "membership · h2 · من ضيف"
+    },
+    {
+      "name": "shades_text_81",
+      "kind": "t",
+      "default": "إلى عضو في شيدز.",
+      "label": "membership · h2 · إلى عضو في شيدز."
+    },
+    {
+      "name": "shades_text_82",
+      "kind": "t",
+      "default": "فردية",
+      "label": "membership · b · فردية"
+    },
+    {
+      "name": "shades_text_83",
+      "kind": "t",
+      "default": "ابتداءً من 8,000 ر.س",
+      "label": "membership · span · ابتداءً من 8,000 ر.س"
+    },
+    {
+      "name": "shades_text_84",
+      "kind": "t",
+      "default": "ثنائية",
+      "label": "membership · b · ثنائية"
+    },
+    {
+      "name": "shades_text_85",
+      "kind": "t",
+      "default": "ابتداءً من 16,000 ر.س",
+      "label": "membership · span · ابتداءً من 16,000 ر.س"
+    },
+    {
+      "name": "shades_text_86",
+      "kind": "t",
+      "default": "جماعية",
+      "label": "membership · b · جماعية"
+    },
+    {
+      "name": "shades_text_87",
+      "kind": "t",
+      "default": "ابتداءً من 26,000 ر.س",
+      "label": "membership · span · ابتداءً من 26,000 ر.س"
+    },
+    {
+      "name": "shades_text_88",
+      "kind": "t",
+      "default": "قارن بين العضويات",
+      "label": "membership · span · قارن بين العضويات"
+    },
+    {
+      "name": "shades_text_89",
+      "kind": "t",
+      "default": "دخول الأعضاء",
+      "label": "membership · b · دخول الأعضاء"
+    },
+    {
+      "name": "shades_text_90",
+      "kind": "t",
+      "default": "مزايا استضافة الزوّار",
+      "label": "membership · b · مزايا استضافة الزوّار"
+    },
+    {
+      "name": "shades_text_91",
+      "kind": "t",
+      "default": "خصم 20% على الإقامة",
+      "label": "membership · b · خصم 20% على الإقامة"
+    },
+    {
+      "name": "shades_text_92",
+      "kind": "t",
+      "default": "أسعار الفعاليات",
+      "label": "membership · b · أسعار الفعاليات"
+    },
+    {
+      "name": "shades_text_93",
+      "kind": "t",
+      "default": "‎#SHADESBEACH",
+      "label": "gallery · h2 · ‎#SHADESBEACH"
+    },
+    {
+      "name": "shades_text_94",
+      "kind": "t",
+      "default": "‎@shadesbeach",
+      "label": "gallery · a · ‎@shadesbeach"
+    },
+    {
+      "name": "shades_text_95",
+      "kind": "t",
+      "default": "يومك المقبل على الشاطئ",
+      "label": "book · h2 · يومك المقبل على الشاطئ"
+    },
+    {
+      "name": "shades_text_96",
+      "kind": "t",
+      "default": "يبدأ هنا.",
+      "label": "book · h2 · يبدأ هنا."
+    },
+    {
+      "name": "shades_text_97",
+      "kind": "t",
+      "default": "احجز زيارة ليوم واحد",
+      "label": "book · span · احجز زيارة ليوم واحد"
+    },
+    {
+      "name": "shades_text_98",
+      "kind": "t",
+      "default": "احجز إقامتك",
+      "label": "book · span · احجز إقامتك"
+    },
+    {
+      "name": "shades_image_1",
+      "kind": "i",
+      "default": "{{asset}}/img/b-0900-1200.webp",
+      "label": "Image · Page image"
+    },
+    {
+      "name": "shades_image_2",
+      "kind": "i",
+      "default": "{{asset}}/img/b-1300-1200.webp",
+      "label": "Image · Page image"
+    },
+    {
+      "name": "shades_image_3",
+      "kind": "i",
+      "default": "{{asset}}/img/b-1730-1200.webp",
+      "label": "Image · Page image"
+    },
+    {
+      "name": "shades_image_4",
+      "kind": "i",
+      "default": "{{asset}}/img/b-2000-1200.webp",
+      "label": "Image · Page image"
+    },
+    {
+      "name": "shades_image_5",
+      "kind": "i",
+      "default": "{{asset}}/img/b-2300-1200.webp",
+      "label": "Image · Page image"
+    },
+    {
+      "name": "shades_image_6",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-sun.webp",
+      "label": "Image · sky-day"
+    },
+    {
+      "name": "shades_image_7",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-low.webp",
+      "label": "Image · sky-low"
+    },
+    {
+      "name": "shades_image_8",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-moon.webp",
+      "label": "Image · Page image"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "{{route:ar:visit}}?slot=Before6PM",
+      "label": "Link · {{t:shades_text_4}}"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "{{route:ar:visit}}",
+      "label": "Link · {{t:shades_text_19}}"
+    },
+    {
+      "name": "shades_link_3",
+      "kind": "u",
+      "default": "{{route:ar:visit}}",
+      "label": "Link · {{t:shades_text_22}} {{t:shades_text_23}"
+    },
+    {
+      "name": "shades_image_9",
+      "kind": "i",
+      "default": "{{asset}}/img/card-day-1200.webp",
+      "label": "Image · يومك في شيدز كما تحبّه."
+    },
+    {
+      "name": "shades_link_4",
+      "kind": "u",
+      "default": "{{route:ar:stay/hotel}}",
+      "label": "Link · {{t:shades_text_25}} {{t:shades_text_26}"
+    },
+    {
+      "name": "shades_image_10",
+      "kind": "i",
+      "default": "{{asset}}/img/card-hotel-1200.webp",
+      "label": "Image · ابدأ صباحك في شيدز."
+    },
+    {
+      "name": "shades_link_5",
+      "kind": "u",
+      "default": "{{route:ar:stay/chalets}}",
+      "label": "Link · {{t:shades_text_28}} {{t:shades_text_29}"
+    },
+    {
+      "name": "shades_image_11",
+      "kind": "i",
+      "default": "{{asset}}/img/card-chalets-1200.webp",
+      "label": "Image · أقم على بُعد خطوات من الرمال."
+    },
+    {
+      "name": "shades_link_6",
+      "kind": "u",
+      "default": "{{route:ar:stay/glamping}}",
+      "label": "Link · {{t:shades_text_31}} {{t:shades_text_32}"
+    },
+    {
+      "name": "shades_image_12",
+      "kind": "i",
+      "default": "{{asset}}/img/card-glamping-1200.webp",
+      "label": "Image · أقرب إلى البحر."
+    },
+    {
+      "name": "shades_link_7",
+      "kind": "u",
+      "default": "{{route:ar:memberships}}",
+      "label": "Link · {{t:shades_text_34}} {{t:shades_text_35}"
+    },
+    {
+      "name": "shades_image_13",
+      "kind": "i",
+      "default": "{{asset}}/img/card-membership-1200.webp",
+      "label": "Image · من ضيف إلى عضو في شيدز."
+    },
+    {
+      "name": "shades_image_14",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-0-morning-1200.webp",
+      "label": "Image · jplate"
+    },
+    {
+      "name": "shades_image_15",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-1-noon-1200.webp",
+      "label": "Image · jplate"
+    },
+    {
+      "name": "shades_image_16",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-2-afternoon-1200.webp",
+      "label": "Image · jplate"
+    },
+    {
+      "name": "shades_image_17",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-3-golden-1200.webp",
+      "label": "Image · jplate"
+    },
+    {
+      "name": "shades_image_18",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-4-sunset-1200.webp",
+      "label": "Image · jplate"
+    },
+    {
+      "name": "shades_image_19",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-5-dusk-1200.webp",
+      "label": "Image · jplate"
+    },
+    {
+      "name": "shades_image_20",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-6-night-1200.webp",
+      "label": "Image · jplate"
+    },
+    {
+      "name": "shades_image_21",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-sun.webp",
+      "label": "Image · jsun-day"
+    },
+    {
+      "name": "shades_image_22",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-low.webp",
+      "label": "Image · jsun-low"
+    },
+    {
+      "name": "shades_image_23",
+      "kind": "i",
+      "default": "{{asset}}/img/sky-moon.webp",
+      "label": "Image · jsun-moon"
+    },
+    {
+      "name": "shades_link_8",
+      "kind": "u",
+      "default": "{{route:ar:visit}}",
+      "label": "Link · {{t:shades_text_41}} {{t:shades_text_42}"
+    },
+    {
+      "name": "shades_image_24",
+      "kind": "i",
+      "default": "{{asset}}/img/t-0900-1200.webp",
+      "label": "Image · صباح الخير"
+    },
+    {
+      "name": "shades_link_9",
+      "kind": "u",
+      "default": "{{route:ar:visit}}",
+      "label": "Link · {{t:shades_text_43}} {{t:shades_text_44}"
+    },
+    {
+      "name": "shades_image_25",
+      "kind": "i",
+      "default": "{{asset}}/img/t-1300-1200.webp",
+      "label": "Image · تحت أشعة الشمس"
+    },
+    {
+      "name": "shades_link_10",
+      "kind": "u",
+      "default": "{{route:ar:visit}}",
+      "label": "Link · {{t:shades_text_45}} {{t:shades_text_46}"
+    },
+    {
+      "name": "shades_image_26",
+      "kind": "i",
+      "default": "{{asset}}/img/t-1730-1200.webp",
+      "label": "Image · الساعة الذهبية"
+    },
+    {
+      "name": "shades_link_11",
+      "kind": "u",
+      "default": "{{route:ar:visit}}",
+      "label": "Link · {{t:shades_text_47}} {{t:shades_text_48}"
+    },
+    {
+      "name": "shades_image_27",
+      "kind": "i",
+      "default": "{{asset}}/img/t-2000-1200.webp",
+      "label": "Image · تمهّل قليلًا لتشهد الغروب"
+    },
+    {
+      "name": "shades_link_12",
+      "kind": "u",
+      "default": "{{route:ar:visit}}",
+      "label": "Link · {{t:shades_text_49}} {{t:shades_text_50}"
+    },
+    {
+      "name": "shades_image_28",
+      "kind": "i",
+      "default": "{{asset}}/img/t-2300-1200.webp",
+      "label": "Image · ما زال في المساء متّسع لأغنية."
+    },
+    {
+      "name": "shades_link_13",
+      "kind": "u",
+      "default": "{{route:ar:experience}}#beach",
+      "label": "Link · {{t:shades_text_53}}"
+    },
+    {
+      "name": "shades_image_29",
+      "kind": "i",
+      "default": "{{asset}}/img/f-beach-1200.webp",
+      "label": "Image · الشاطئ"
+    },
+    {
+      "name": "shades_link_14",
+      "kind": "u",
+      "default": "{{route:ar:experience}}#pool",
+      "label": "Link · {{t:shades_text_54}}"
+    },
+    {
+      "name": "shades_image_30",
+      "kind": "i",
+      "default": "{{asset}}/img/f-pool-1200.webp",
+      "label": "Image · المسبح"
+    },
+    {
+      "name": "shades_link_15",
+      "kind": "u",
+      "default": "{{route:ar:experience}}#padel",
+      "label": "Link · {{t:shades_text_55}}"
+    },
+    {
+      "name": "shades_image_31",
+      "kind": "i",
+      "default": "{{asset}}/img/f-padel-1200.webp",
+      "label": "Image · البادل"
+    },
+    {
+      "name": "shades_link_16",
+      "kind": "u",
+      "default": "{{route:ar:experience}}#fnb",
+      "label": "Link · {{t:shades_text_56}}"
+    },
+    {
+      "name": "shades_image_32",
+      "kind": "i",
+      "default": "{{asset}}/img/f-fnb-1200.webp",
+      "label": "Image · المأكولات والمشروبات"
+    },
+    {
+      "name": "shades_link_17",
+      "kind": "u",
+      "default": "{{route:ar:experience}}#gazebo",
+      "label": "Link · {{t:shades_text_57}}"
+    },
+    {
+      "name": "shades_image_33",
+      "kind": "i",
+      "default": "{{asset}}/img/f-gazebo-1200.webp",
+      "label": "Image · الجلسات المظللة"
+    },
+    {
+      "name": "shades_link_18",
+      "kind": "u",
+      "default": "{{route:ar:experience}}#hookah",
+      "label": "Link · {{t:shades_text_58}}"
+    },
+    {
+      "name": "shades_image_34",
+      "kind": "i",
+      "default": "{{asset}}/img/f-hookah-1200.webp",
+      "label": "Image · الشيشة"
+    },
+    {
+      "name": "shades_link_19",
+      "kind": "u",
+      "default": "{{route:ar:experience}}#family",
+      "label": "Link · {{t:shades_text_59}}"
+    },
+    {
+      "name": "shades_image_35",
+      "kind": "i",
+      "default": "{{asset}}/img/f-family-1200.webp",
+      "label": "Image · العائلة"
+    },
+    {
+      "name": "shades_link_20",
+      "kind": "u",
+      "default": "{{route:ar:experience}}#entertainment",
+      "label": "Link · {{t:shades_text_60}}"
+    },
+    {
+      "name": "shades_image_36",
+      "kind": "i",
+      "default": "{{asset}}/img/f-entertainment-1200.webp",
+      "label": "Image · الترفيه"
+    },
+    {
+      "name": "shades_link_21",
+      "kind": "u",
+      "default": "{{route:ar:experience}}#sunset",
+      "label": "Link · {{t:shades_text_61}}"
+    },
+    {
+      "name": "shades_image_37",
+      "kind": "i",
+      "default": "{{asset}}/img/f-sunset-1200.webp",
+      "label": "Image · من الغروب إلى المساء"
+    },
+    {
+      "name": "shades_link_22",
+      "kind": "u",
+      "default": "{{route:ar:experience}}",
+      "label": "Link · {{t:shades_text_62}}"
+    },
+    {
+      "name": "shades_link_23",
+      "kind": "u",
+      "default": "{{route:ar:stay/hotel}}",
+      "label": "Link · {{t:shades_text_65}} {{t:shades_text_66}"
+    },
+    {
+      "name": "shades_image_38",
+      "kind": "i",
+      "default": "{{asset}}/img/hero-hotel-1200.webp",
+      "label": "Image · الفندق"
+    },
+    {
+      "name": "shades_link_24",
+      "kind": "u",
+      "default": "{{route:ar:stay/chalets}}",
+      "label": "Link · {{t:shades_text_71}} {{t:shades_text_72}"
+    },
+    {
+      "name": "shades_image_39",
+      "kind": "i",
+      "default": "{{asset}}/img/card-chalets-1200.webp",
+      "label": "Image · الشاليهات"
+    },
+    {
+      "name": "shades_link_25",
+      "kind": "u",
+      "default": "{{route:ar:stay/glamping}}",
+      "label": "Link · {{t:shades_text_75}} {{t:shades_text_76}"
+    },
+    {
+      "name": "shades_image_40",
+      "kind": "i",
+      "default": "{{asset}}/img/hero-glamping-1200.webp",
+      "label": "Image · أكواخ التخييم الفاخر"
+    },
+    {
+      "name": "shades_link_26",
+      "kind": "u",
+      "default": "{{route:ar:memberships}}?tier=solo",
+      "label": "Link · {{t:shades_text_82}} {{t:shades_text_83}"
+    },
+    {
+      "name": "shades_link_27",
+      "kind": "u",
+      "default": "{{route:ar:memberships}}?tier=duo",
+      "label": "Link · {{t:shades_text_84}} {{t:shades_text_85}"
+    },
+    {
+      "name": "shades_link_28",
+      "kind": "u",
+      "default": "{{route:ar:memberships}}?tier=group",
+      "label": "Link · {{t:shades_text_86}} {{t:shades_text_87}"
+    },
+    {
+      "name": "shades_link_29",
+      "kind": "u",
+      "default": "{{route:ar:memberships}}#compare",
+      "label": "Link · {{t:shades_text_88}}"
+    },
+    {
+      "name": "shades_link_30",
+      "kind": "u",
+      "default": "https://www.instagram.com/shadesbeach/",
+      "label": "Link · {{t:shades_text_94}}"
+    },
+    {
+      "name": "shades_link_31",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06503-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_41",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06503-1200.webp",
+      "label": "Image · كراسي استرخاء ومظلات على امتداد الشاطئ"
+    },
+    {
+      "name": "shades_link_32",
+      "kind": "u",
+      "default": "{{asset}}/img/g-sunglasses-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_42",
+      "kind": "i",
+      "default": "{{asset}}/img/g-sunglasses-1200.webp",
+      "label": "Image · مشروبات طازجة تُحضَّر في البار"
+    },
+    {
+      "name": "shades_link_33",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06429-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_43",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06429-1200.webp",
+      "label": "Image · المسبح وحديقة النخيل"
+    },
+    {
+      "name": "shades_link_34",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06456-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_44",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06456-1200.webp",
+      "label": "Image · شاليهات في ظلال النخيل"
+    },
+    {
+      "name": "shades_link_35",
+      "kind": "u",
+      "default": "{{asset}}/img/g-mocktail-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_45",
+      "kind": "i",
+      "default": "{{asset}}/img/g-mocktail-1200.webp",
+      "label": "Image · مشروب بارد في الظل"
+    },
+    {
+      "name": "shades_link_36",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06496-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_46",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06496-1200.webp",
+      "label": "Image · مظلات مزيّنة بأهداب تحت أشجار النخيل"
+    },
+    {
+      "name": "shades_image_47",
+      "kind": "i",
+      "default": "{{asset}}/img/cta-1200.webp",
+      "label": "Image · Page image"
+    },
+    {
+      "name": "shades_link_37",
+      "kind": "u",
+      "default": "{{route:ar:visit}}",
+      "label": "Link · {{t:shades_text_97}}"
+    },
+    {
+      "name": "shades_link_38",
+      "kind": "u",
+      "default": "{{route:ar:stay}}",
+      "label": "Link · {{t:shades_text_98}}"
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "route": "gallery",
+  "lang": "en",
+  "template": "gallery",
+  "page_type": "gallery",
+  "title": "Gallery | Shades Beach",
+  "description": "Shades Beach is a premium beach club in Durrat Al Arous near Jeddah: day access, a hotel, chalets, glamping and memberships.",
+  "body_class": [],
+  "html_class": [
+    "gf"
+  ],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "Gallery",
+      "label": "sec-tight wheel-sec · p · Gallery"
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "Shades, in pictures.",
+      "label": "sec-tight wheel-sec · h2 · Shades, in pictures."
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "All",
+      "label": "sec-tight wheel-sec · button · All"
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "Beach",
+      "label": "sec-tight wheel-sec · button · Beach"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "Stay",
+      "label": "sec-tight wheel-sec · button · Stay"
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "Play",
+      "label": "sec-tight wheel-sec · button · Play"
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "Eat",
+      "label": "sec-tight wheel-sec · button · Eat"
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": "Sunset",
+      "label": "sec-tight wheel-sec · button · Sunset"
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "Events",
+      "label": "sec-tight wheel-sec · button · Events"
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "No photos in that category yet",
+      "label": "sec-tight wheel-sec · h3 · No photos in that category yet"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06503-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_1",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06503-1200.webp",
+      "label": "Image · Loungers and umbrellas along the shoreline"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "{{asset}}/img/g-sunglasses-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_2",
+      "kind": "i",
+      "default": "{{asset}}/img/g-sunglasses-1200.webp",
+      "label": "Image · Fresh drinks made at the bar"
+    },
+    {
+      "name": "shades_link_3",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06429-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_3",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06429-1200.webp",
+      "label": "Image · The pool and palm garden"
+    },
+    {
+      "name": "shades_link_4",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06456-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_4",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06456-1200.webp",
+      "label": "Image · Chalets under the palms"
+    },
+    {
+      "name": "shades_link_5",
+      "kind": "u",
+      "default": "{{asset}}/img/g-mocktail-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_5",
+      "kind": "i",
+      "default": "{{asset}}/img/g-mocktail-1200.webp",
+      "label": "Image · A cold drink in the shade"
+    },
+    {
+      "name": "shades_link_6",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06496-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_6",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06496-1200.webp",
+      "label": "Image · Fringed umbrellas under the palms"
+    },
+    {
+      "name": "shades_link_7",
+      "kind": "u",
+      "default": "{{asset}}/img/g-friends-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_7",
+      "kind": "i",
+      "default": "{{asset}}/img/g-friends-1200.webp",
+      "label": "Image · Friends at a beach cabana"
+    },
+    {
+      "name": "shades_link_8",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06465-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_8",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06465-1200.webp",
+      "label": "Image · Padel court"
+    },
+    {
+      "name": "shades_link_9",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06525-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_9",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06525-1200.webp",
+      "label": "Image · Glamping pods on the lawn"
+    },
+    {
+      "name": "shades_link_10",
+      "kind": "u",
+      "default": "{{asset}}/img/g-feet-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_10",
+      "kind": "i",
+      "default": "{{asset}}/img/g-feet-1200.webp",
+      "label": "Image · A Shades Beach towel by the water"
+    },
+    {
+      "name": "shades_link_11",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06471-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_11",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06471-1200.webp",
+      "label": "Image · The restaurant pergola"
+    },
+    {
+      "name": "shades_link_12",
+      "kind": "u",
+      "default": "{{asset}}/img/g-padel-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_12",
+      "kind": "i",
+      "default": "{{asset}}/img/g-padel-1200.webp",
+      "label": "Image · Padel racket and ball"
+    },
+    {
+      "name": "shades_link_13",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06440-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_13",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06440-1200.webp",
+      "label": "Image · A cabana daybed by the pool"
+    },
+    {
+      "name": "shades_link_14",
+      "kind": "u",
+      "default": "{{asset}}/img/t-2000-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_14",
+      "kind": "i",
+      "default": "{{asset}}/img/t-2000-1200.webp",
+      "label": "Image · Dinner by the water"
+    },
+    {
+      "name": "shades_link_15",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06478-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_15",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06478-1200.webp",
+      "label": "Image · The Shades mark at the entrance garden"
+    },
+    {
+      "name": "shades_link_16",
+      "kind": "u",
+      "default": "{{asset}}/img/g-silhouettes-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_16",
+      "kind": "i",
+      "default": "{{asset}}/img/g-silhouettes-1200.webp",
+      "label": "Image · Sunset over the beach"
+    },
+    {
+      "name": "shades_link_17",
+      "kind": "u",
+      "default": "{{asset}}/img/t-2300-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_17",
+      "kind": "i",
+      "default": "{{asset}}/img/t-2300-1200.webp",
+      "label": "Image · An evening walk through the gardens"
+    },
+    {
+      "name": "shades_link_18",
+      "kind": "u",
+      "default": "{{asset}}/img/DSC06543-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_18",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06543-1200.webp",
+      "label": "Image · The entrance at dusk"
+    },
+    {
+      "name": "shades_link_19",
+      "kind": "u",
+      "default": "{{asset}}/img/glamping-int-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_19",
+      "kind": "i",
+      "default": "{{asset}}/img/glamping-int-1200.webp",
+      "label": "Image · Inside a glamping pod"
+    },
+    {
+      "name": "shades_link_20",
+      "kind": "u",
+      "default": "{{asset}}/img/f-family-1800.webp",
+      "label": "Link · Destination"
+    },
+    {
+      "name": "shades_image_20",
+      "kind": "i",
+      "default": "{{asset}}/img/f-family-1200.webp",
+      "label": "Image · Family time at the children's pool"
+    }
+  ]
+}

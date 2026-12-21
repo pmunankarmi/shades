@@ -1,0 +1,20 @@
+{
+  "route": "memberships/apply",
+  "lang": "ar",
+  "template": "memberships-apply",
+  "page_type": "memberships",
+  "title": "تقديم طلب عضوية | شيدز بيتش",
+  "description": "شيدز بيتش نادٍ شاطئي راقٍ في درة العروس بالقرب من جدة. اكتشف التذاكر اليومية والفندق والشاليهات والتخييم الفاخر وباقات العضوية.",
+  "body_class": [
+    "no-mobcta"
+  ],
+  "html_class": [],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "طلب العضوية",
+      "label": "sec-tight wheel-sec · p · طلب العضوية"
+    }
+  ]
+}

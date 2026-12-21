@@ -1,0 +1,240 @@
+{
+  "route": "stay/hotel",
+  "lang": "ar",
+  "template": "stay-hotel",
+  "page_type": "stay",
+  "title": "غرف فندقية في درة العروس | شيدز بيتش",
+  "description": "غرف فردية ومزدوجة وثلاثية في فندق شيدز بيتش بدرة العروس. حدّد تواريخ إقامتك وأرسل طلب الحجز.",
+  "body_class": [],
+  "html_class": [],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "الإقامة · الفندق",
+      "label": "hero hero-sub acc-stay · p · الإقامة · الفندق"
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "ابدأ صباحك",
+      "label": "hero hero-sub acc-stay · span · ابدأ صباحك"
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "في شيدز.",
+      "label": "hero hero-sub acc-stay · span · في شيدز."
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "الفندق",
+      "label": "sec-tight · p · الفندق"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "غرفة فردية",
+      "label": "sec-tight · a · غرفة فردية"
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "ضيف واحد",
+      "label": "sec-tight · span · ضيف واحد"
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "السعر عند الطلب",
+      "label": "sec-tight · b · السعر عند الطلب"
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": "احجز هذه الغرفة",
+      "label": "sec-tight · span · احجز هذه الغرفة"
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "التفاصيل",
+      "label": "sec-tight · a · التفاصيل"
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "الفندق",
+      "label": "sec-tight · p · الفندق"
+    },
+    {
+      "name": "shades_text_11",
+      "kind": "t",
+      "default": "غرفة مزدوجة",
+      "label": "sec-tight · a · غرفة مزدوجة"
+    },
+    {
+      "name": "shades_text_12",
+      "kind": "t",
+      "default": "لضيفين كحد أقصى",
+      "label": "sec-tight · span · لضيفين كحد أقصى"
+    },
+    {
+      "name": "shades_text_13",
+      "kind": "t",
+      "default": "السعر عند الطلب",
+      "label": "sec-tight · b · السعر عند الطلب"
+    },
+    {
+      "name": "shades_text_14",
+      "kind": "t",
+      "default": "احجز هذه الغرفة",
+      "label": "sec-tight · span · احجز هذه الغرفة"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "التفاصيل",
+      "label": "sec-tight · a · التفاصيل"
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "الفندق",
+      "label": "sec-tight · p · الفندق"
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "غرفة ثلاثية",
+      "label": "sec-tight · a · غرفة ثلاثية"
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "حتى 3 ضيوف",
+      "label": "sec-tight · span · حتى 3 ضيوف"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "السعر عند الطلب",
+      "label": "sec-tight · b · السعر عند الطلب"
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "احجز هذه الغرفة",
+      "label": "sec-tight · span · احجز هذه الغرفة"
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "التفاصيل",
+      "label": "sec-tight · a · التفاصيل"
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "حدّد تواريخ إقامتك، وسنؤكّد لك حجز الغرفة وسعرها عبر البريد الإلكتروني.",
+      "label": "sec-tight · p · حدّد تواريخ إقامتك، وسنؤكّد لك حجز الغرفة وسع"
+    },
+    {
+      "name": "shades_image_1",
+      "kind": "i",
+      "default": "{{asset}}/img/hero-hotel-1200.webp",
+      "label": "Image · تسجيل الوصول في استقبال شيدز بيتش"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "{{route:ar:stay/hotel/single-room}}",
+      "label": "Link · غرفة فردية"
+    },
+    {
+      "name": "shades_image_2",
+      "kind": "i",
+      "default": "{{asset}}/img/hotel-single-1200.webp",
+      "label": "Image · غرفة فردية"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "{{route:ar:stay/hotel/single-room}}",
+      "label": "Link · {{t:shades_text_5}}"
+    },
+    {
+      "name": "shades_link_3",
+      "kind": "u",
+      "default": "{{route:ar:book/stay}}?type=hotel-1",
+      "label": "Link · {{t:shades_text_8}}"
+    },
+    {
+      "name": "shades_link_4",
+      "kind": "u",
+      "default": "{{route:ar:stay/hotel/single-room}}",
+      "label": "Link · {{t:shades_text_9}}"
+    },
+    {
+      "name": "shades_link_5",
+      "kind": "u",
+      "default": "{{route:ar:stay/hotel/double-room}}",
+      "label": "Link · غرفة مزدوجة"
+    },
+    {
+      "name": "shades_image_3",
+      "kind": "i",
+      "default": "{{asset}}/img/hotel-double-1200.webp",
+      "label": "Image · غرفة مزدوجة"
+    },
+    {
+      "name": "shades_link_6",
+      "kind": "u",
+      "default": "{{route:ar:stay/hotel/double-room}}",
+      "label": "Link · {{t:shades_text_11}}"
+    },
+    {
+      "name": "shades_link_7",
+      "kind": "u",
+      "default": "{{route:ar:book/stay}}?type=hotel-2",
+      "label": "Link · {{t:shades_text_14}}"
+    },
+    {
+      "name": "shades_link_8",
+      "kind": "u",
+      "default": "{{route:ar:stay/hotel/double-room}}",
+      "label": "Link · {{t:shades_text_15}}"
+    },
+    {
+      "name": "shades_link_9",
+      "kind": "u",
+      "default": "{{route:ar:stay/hotel/triple-room}}",
+      "label": "Link · غرفة ثلاثية"
+    },
+    {
+      "name": "shades_image_4",
+      "kind": "i",
+      "default": "{{asset}}/img/hotel-triple-1200.webp",
+      "label": "Image · غرفة ثلاثية"
+    },
+    {
+      "name": "shades_link_10",
+      "kind": "u",
+      "default": "{{route:ar:stay/hotel/triple-room}}",
+      "label": "Link · {{t:shades_text_17}}"
+    },
+    {
+      "name": "shades_link_11",
+      "kind": "u",
+      "default": "{{route:ar:book/stay}}?type=hotel-3",
+      "label": "Link · {{t:shades_text_20}}"
+    },
+    {
+      "name": "shades_link_12",
+      "kind": "u",
+      "default": "{{route:ar:stay/hotel/triple-room}}",
+      "label": "Link · {{t:shades_text_21}}"
+    }
+  ]
+}

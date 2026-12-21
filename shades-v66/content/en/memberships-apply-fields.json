@@ -1,0 +1,22 @@
+{
+  "route": "memberships/apply",
+  "lang": "en",
+  "template": "memberships-apply",
+  "page_type": "memberships",
+  "title": "Apply for membership | Shades Beach",
+  "description": "Shades Beach is a premium beach club in Durrat Al Arous near Jeddah: day access, a hotel, chalets, glamping and memberships.",
+  "body_class": [
+    "no-mobcta"
+  ],
+  "html_class": [
+    "gf"
+  ],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "Membership application",
+      "label": "sec-tight wheel-sec · p · Membership application"
+    }
+  ]
+}

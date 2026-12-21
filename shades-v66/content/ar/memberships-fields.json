@@ -1,0 +1,1050 @@
+{
+  "route": "memberships",
+  "lang": "ar",
+  "template": "memberships",
+  "page_type": "memberships",
+  "title": "العضويات | شيدز بيتش",
+  "description": "قارن بين عضويات شيدز بيتش الفردية والثنائية والجماعية لمدة سنة أو 6 أشهر، واكتشف مزايا استضافة الضيوف وخصومات الإقامة.",
+  "body_class": [],
+  "html_class": [],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "العضويات · من الاثنين إلى السبت، من 9 صباحًا حتى منتصف الليل",
+      "label": "hero hero-sub acc-membership · p · العضويات · من الاثنين إلى السبت، من 9 صباحًا "
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "من ضيف",
+      "label": "hero hero-sub acc-membership · span · من ضيف"
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "إلى عضو في شيدز.",
+      "label": "hero hero-sub acc-membership · span · إلى عضو في شيدز."
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "استعرض الباقات",
+      "label": "hero hero-sub acc-membership · span · استعرض الباقات"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "باقات العضوية",
+      "label": "plans · p · باقات العضوية"
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "اختر مدة عضويتك.",
+      "label": "plans · h2 · اختر مدة عضويتك."
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "سنة كاملة",
+      "label": "plans · button · سنة كاملة"
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": "6 أشهر",
+      "label": "plans · button · 6 أشهر"
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "فردية: السيدات",
+      "label": "plans · button · فردية: السيدات"
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "فردية: الرجال",
+      "label": "plans · button · فردية: الرجال"
+    },
+    {
+      "name": "shades_text_11",
+      "kind": "t",
+      "default": "تتوفّر العضوية الفردية للرجال لمدة سنة فقط.",
+      "label": "plans · p · تتوفّر العضوية الفردية للرجال لمدة سنة فقط."
+    },
+    {
+      "name": "shades_text_12",
+      "kind": "t",
+      "default": "العضوية الفردية للسيدات",
+      "label": "plans · h3 · العضوية الفردية للسيدات"
+    },
+    {
+      "name": "shades_text_13",
+      "kind": "t",
+      "default": "سنة كاملة · عضوية لشخص واحد. استمتعي بالشاطئ في الوقت الذي يناسبك.",
+      "label": "plans · small · سنة كاملة · عضوية لشخص واحد. استمتعي بالشاطئ "
+    },
+    {
+      "name": "shades_text_14",
+      "kind": "t",
+      "default": "12,000 ر.س",
+      "label": "plans · span · 12,000 ر.س"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "لمدة سنة كاملة",
+      "label": "plans · span · لمدة سنة كاملة"
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "عضو واحد",
+      "label": "plans · span · عضو واحد"
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "شهريًا، 4 ضيوف برسوم وضيفان مجانًا",
+      "label": "plans · span · شهريًا، 4 ضيوف برسوم وضيفان مجانًا"
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "خصم 20% على الإقامة وأسعار خاصة للفعاليات",
+      "label": "plans · span · خصم 20% على الإقامة وأسعار خاصة للفعاليات"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "قدّم طلبك الآن",
+      "label": "plans · span · قدّم طلبك الآن"
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "العضوية الفردية للرجال",
+      "label": "plans · h3 · العضوية الفردية للرجال"
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "سنة كاملة · عضوية لشخص واحد. استمتع بالشاطئ في الوقت الذي يناسبك.",
+      "label": "plans · small · سنة كاملة · عضوية لشخص واحد. استمتع بالشاطئ ف"
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "16,500 ر.س",
+      "label": "plans · span · 16,500 ر.س"
+    },
+    {
+      "name": "shades_text_23",
+      "kind": "t",
+      "default": "لمدة سنة كاملة",
+      "label": "plans · span · لمدة سنة كاملة"
+    },
+    {
+      "name": "shades_text_24",
+      "kind": "t",
+      "default": "عضو واحد",
+      "label": "plans · span · عضو واحد"
+    },
+    {
+      "name": "shades_text_25",
+      "kind": "t",
+      "default": "شهريًا، 4 ضيوف برسوم وضيفان مجانًا",
+      "label": "plans · span · شهريًا، 4 ضيوف برسوم وضيفان مجانًا"
+    },
+    {
+      "name": "shades_text_26",
+      "kind": "t",
+      "default": "خصم 20% على الإقامة وأسعار خاصة للفعاليات",
+      "label": "plans · span · خصم 20% على الإقامة وأسعار خاصة للفعاليات"
+    },
+    {
+      "name": "shades_text_27",
+      "kind": "t",
+      "default": "قدّم طلبك الآن",
+      "label": "plans · span · قدّم طلبك الآن"
+    },
+    {
+      "name": "shades_text_28",
+      "kind": "t",
+      "default": "العضوية الفردية للسيدات",
+      "label": "plans · h3 · العضوية الفردية للسيدات"
+    },
+    {
+      "name": "shades_text_29",
+      "kind": "t",
+      "default": "6 أشهر · عضوية لشخص واحد. استمتعي بالشاطئ في الوقت الذي يناسبك.",
+      "label": "plans · small · 6 أشهر · عضوية لشخص واحد. استمتعي بالشاطئ في "
+    },
+    {
+      "name": "shades_text_30",
+      "kind": "t",
+      "default": "8,000 ر.س",
+      "label": "plans · span · 8,000 ر.س"
+    },
+    {
+      "name": "shades_text_31",
+      "kind": "t",
+      "default": "لمدة 6 أشهر",
+      "label": "plans · span · لمدة 6 أشهر"
+    },
+    {
+      "name": "shades_text_32",
+      "kind": "t",
+      "default": "عضو واحد",
+      "label": "plans · span · عضو واحد"
+    },
+    {
+      "name": "shades_text_33",
+      "kind": "t",
+      "default": "شهريًا، 4 ضيوف برسوم وضيفان مجانًا",
+      "label": "plans · span · شهريًا، 4 ضيوف برسوم وضيفان مجانًا"
+    },
+    {
+      "name": "shades_text_34",
+      "kind": "t",
+      "default": "خصم 20% على الإقامة وأسعار خاصة للفعاليات",
+      "label": "plans · span · خصم 20% على الإقامة وأسعار خاصة للفعاليات"
+    },
+    {
+      "name": "shades_text_35",
+      "kind": "t",
+      "default": "قدّم طلبك الآن",
+      "label": "plans · span · قدّم طلبك الآن"
+    },
+    {
+      "name": "shades_text_36",
+      "kind": "t",
+      "default": "ثنائية",
+      "label": "plans · h3 · ثنائية"
+    },
+    {
+      "name": "shades_text_37",
+      "kind": "t",
+      "default": "سنة كاملة · للأزواج، عضوية واحدة تجمعكما.",
+      "label": "plans · small · سنة كاملة · للأزواج، عضوية واحدة تجمعكما."
+    },
+    {
+      "name": "shades_text_38",
+      "kind": "t",
+      "default": "24,000 ر.س",
+      "label": "plans · span · 24,000 ر.س"
+    },
+    {
+      "name": "shades_text_39",
+      "kind": "t",
+      "default": "لمدة سنة كاملة",
+      "label": "plans · span · لمدة سنة كاملة"
+    },
+    {
+      "name": "shades_text_40",
+      "kind": "t",
+      "default": "عضوان",
+      "label": "plans · span · عضوان"
+    },
+    {
+      "name": "shades_text_41",
+      "kind": "t",
+      "default": "شهريًا، 6 ضيوف برسوم و3 ضيوف مجانًا",
+      "label": "plans · span · شهريًا، 6 ضيوف برسوم و3 ضيوف مجانًا"
+    },
+    {
+      "name": "shades_text_42",
+      "kind": "t",
+      "default": "خصم 20% على الإقامة وأسعار خاصة للفعاليات",
+      "label": "plans · span · خصم 20% على الإقامة وأسعار خاصة للفعاليات"
+    },
+    {
+      "name": "shades_text_43",
+      "kind": "t",
+      "default": "قدّم طلبك الآن",
+      "label": "plans · span · قدّم طلبك الآن"
+    },
+    {
+      "name": "shades_text_44",
+      "kind": "t",
+      "default": "ثنائية",
+      "label": "plans · h3 · ثنائية"
+    },
+    {
+      "name": "shades_text_45",
+      "kind": "t",
+      "default": "6 أشهر · للأزواج، عضوية واحدة تجمعكما.",
+      "label": "plans · small · 6 أشهر · للأزواج، عضوية واحدة تجمعكما."
+    },
+    {
+      "name": "shades_text_46",
+      "kind": "t",
+      "default": "16,000 ر.س",
+      "label": "plans · span · 16,000 ر.س"
+    },
+    {
+      "name": "shades_text_47",
+      "kind": "t",
+      "default": "لمدة 6 أشهر",
+      "label": "plans · span · لمدة 6 أشهر"
+    },
+    {
+      "name": "shades_text_48",
+      "kind": "t",
+      "default": "عضوان",
+      "label": "plans · span · عضوان"
+    },
+    {
+      "name": "shades_text_49",
+      "kind": "t",
+      "default": "شهريًا، 6 ضيوف برسوم و3 ضيوف مجانًا",
+      "label": "plans · span · شهريًا، 6 ضيوف برسوم و3 ضيوف مجانًا"
+    },
+    {
+      "name": "shades_text_50",
+      "kind": "t",
+      "default": "خصم 20% على الإقامة وأسعار خاصة للفعاليات",
+      "label": "plans · span · خصم 20% على الإقامة وأسعار خاصة للفعاليات"
+    },
+    {
+      "name": "shades_text_51",
+      "kind": "t",
+      "default": "قدّم طلبك الآن",
+      "label": "plans · span · قدّم طلبك الآن"
+    },
+    {
+      "name": "shades_text_52",
+      "kind": "t",
+      "default": "جماعية",
+      "label": "plans · h3 · جماعية"
+    },
+    {
+      "name": "shades_text_53",
+      "kind": "t",
+      "default": "سنة كاملة · عضوية تجمع حتى أربعة أشخاص لتقضوا الموسم معًا.",
+      "label": "plans · small · سنة كاملة · عضوية تجمع حتى أربعة أشخاص لتقضوا"
+    },
+    {
+      "name": "shades_text_54",
+      "kind": "t",
+      "default": "42,000 ر.س",
+      "label": "plans · span · 42,000 ر.س"
+    },
+    {
+      "name": "shades_text_55",
+      "kind": "t",
+      "default": "لمدة سنة كاملة",
+      "label": "plans · span · لمدة سنة كاملة"
+    },
+    {
+      "name": "shades_text_56",
+      "kind": "t",
+      "default": "4 أعضاء",
+      "label": "plans · span · 4 أعضاء"
+    },
+    {
+      "name": "shades_text_57",
+      "kind": "t",
+      "default": "شهريًا، 10 ضيوف برسوم و4 ضيوف مجانًا",
+      "label": "plans · span · شهريًا، 10 ضيوف برسوم و4 ضيوف مجانًا"
+    },
+    {
+      "name": "shades_text_58",
+      "kind": "t",
+      "default": "خصم 20% على الإقامة وأسعار خاصة للفعاليات",
+      "label": "plans · span · خصم 20% على الإقامة وأسعار خاصة للفعاليات"
+    },
+    {
+      "name": "shades_text_59",
+      "kind": "t",
+      "default": "قدّم طلبك الآن",
+      "label": "plans · span · قدّم طلبك الآن"
+    },
+    {
+      "name": "shades_text_60",
+      "kind": "t",
+      "default": "جماعية",
+      "label": "plans · h3 · جماعية"
+    },
+    {
+      "name": "shades_text_61",
+      "kind": "t",
+      "default": "6 أشهر · عضوية تجمع حتى أربعة أشخاص لتقضوا الموسم معًا.",
+      "label": "plans · small · 6 أشهر · عضوية تجمع حتى أربعة أشخاص لتقضوا ال"
+    },
+    {
+      "name": "shades_text_62",
+      "kind": "t",
+      "default": "26,000 ر.س",
+      "label": "plans · span · 26,000 ر.س"
+    },
+    {
+      "name": "shades_text_63",
+      "kind": "t",
+      "default": "لمدة 6 أشهر",
+      "label": "plans · span · لمدة 6 أشهر"
+    },
+    {
+      "name": "shades_text_64",
+      "kind": "t",
+      "default": "4 أعضاء",
+      "label": "plans · span · 4 أعضاء"
+    },
+    {
+      "name": "shades_text_65",
+      "kind": "t",
+      "default": "شهريًا، 10 ضيوف برسوم و4 ضيوف مجانًا",
+      "label": "plans · span · شهريًا، 10 ضيوف برسوم و4 ضيوف مجانًا"
+    },
+    {
+      "name": "shades_text_66",
+      "kind": "t",
+      "default": "خصم 20% على الإقامة وأسعار خاصة للفعاليات",
+      "label": "plans · span · خصم 20% على الإقامة وأسعار خاصة للفعاليات"
+    },
+    {
+      "name": "shades_text_67",
+      "kind": "t",
+      "default": "قدّم طلبك الآن",
+      "label": "plans · span · قدّم طلبك الآن"
+    },
+    {
+      "name": "shades_text_68",
+      "kind": "t",
+      "default": "لا تتوفّر باقة بهذه الخيارات",
+      "label": "plans · h3 · لا تتوفّر باقة بهذه الخيارات"
+    },
+    {
+      "name": "shades_text_69",
+      "kind": "t",
+      "default": "جرّب مدة أخرى.",
+      "label": "plans · p · جرّب مدة أخرى."
+    },
+    {
+      "name": "shades_text_70",
+      "kind": "t",
+      "default": "يختلف سعر العضوية الفردية للسيدات عنه للرجال. وتتوفّر حاليًا للرجال لمدة سنة فقط.",
+      "label": "plans · p · يختلف سعر العضوية الفردية للسيدات عنه للرجال."
+    },
+    {
+      "name": "shades_text_71",
+      "kind": "t",
+      "default": "مقارنة العضويات",
+      "label": "compare · p · مقارنة العضويات"
+    },
+    {
+      "name": "shades_text_72",
+      "kind": "t",
+      "default": "المزايا في كل باقة.",
+      "label": "compare · h2 · المزايا في كل باقة."
+    },
+    {
+      "name": "shades_text_73",
+      "kind": "t",
+      "default": "سنة كاملة",
+      "label": "compare · th · سنة كاملة"
+    },
+    {
+      "name": "shades_text_74",
+      "kind": "t",
+      "default": "فردية",
+      "label": "compare · th · فردية"
+    },
+    {
+      "name": "shades_text_75",
+      "kind": "t",
+      "default": "السيدات",
+      "label": "compare · small · السيدات"
+    },
+    {
+      "name": "shades_text_76",
+      "kind": "t",
+      "default": "فردية",
+      "label": "compare · th · فردية"
+    },
+    {
+      "name": "shades_text_77",
+      "kind": "t",
+      "default": "الرجال",
+      "label": "compare · small · الرجال"
+    },
+    {
+      "name": "shades_text_78",
+      "kind": "t",
+      "default": "ثنائية",
+      "label": "compare · th · ثنائية"
+    },
+    {
+      "name": "shades_text_79",
+      "kind": "t",
+      "default": "جماعية",
+      "label": "compare · th · جماعية"
+    },
+    {
+      "name": "shades_text_80",
+      "kind": "t",
+      "default": "عدد الأعضاء",
+      "label": "compare · th · عدد الأعضاء"
+    },
+    {
+      "name": "shades_text_81",
+      "kind": "t",
+      "default": "1",
+      "label": "compare · td · 1"
+    },
+    {
+      "name": "shades_text_82",
+      "kind": "t",
+      "default": "1",
+      "label": "compare · td · 1"
+    },
+    {
+      "name": "shades_text_83",
+      "kind": "t",
+      "default": "2",
+      "label": "compare · td · 2"
+    },
+    {
+      "name": "shades_text_84",
+      "kind": "t",
+      "default": "4",
+      "label": "compare · td · 4"
+    },
+    {
+      "name": "shades_text_85",
+      "kind": "t",
+      "default": "عدد الضيوف المسموح بدخولهم مقابل رسوم",
+      "label": "compare · th · عدد الضيوف المسموح بدخولهم مقابل رسوم"
+    },
+    {
+      "name": "shades_text_86",
+      "kind": "t",
+      "default": "4 شهريًا",
+      "label": "compare · td · 4 شهريًا"
+    },
+    {
+      "name": "shades_text_87",
+      "kind": "t",
+      "default": "4 شهريًا",
+      "label": "compare · td · 4 شهريًا"
+    },
+    {
+      "name": "shades_text_88",
+      "kind": "t",
+      "default": "6 شهريًا",
+      "label": "compare · td · 6 شهريًا"
+    },
+    {
+      "name": "shades_text_89",
+      "kind": "t",
+      "default": "10 شهريًا",
+      "label": "compare · td · 10 شهريًا"
+    },
+    {
+      "name": "shades_text_90",
+      "kind": "t",
+      "default": "عدد الضيوف المسموح بدخولهم مجانًا",
+      "label": "compare · th · عدد الضيوف المسموح بدخولهم مجانًا"
+    },
+    {
+      "name": "shades_text_91",
+      "kind": "t",
+      "default": "2 شهريًا",
+      "label": "compare · td · 2 شهريًا"
+    },
+    {
+      "name": "shades_text_92",
+      "kind": "t",
+      "default": "2 شهريًا",
+      "label": "compare · td · 2 شهريًا"
+    },
+    {
+      "name": "shades_text_93",
+      "kind": "t",
+      "default": "3 شهريًا",
+      "label": "compare · td · 3 شهريًا"
+    },
+    {
+      "name": "shades_text_94",
+      "kind": "t",
+      "default": "4 شهريًا",
+      "label": "compare · td · 4 شهريًا"
+    },
+    {
+      "name": "shades_text_95",
+      "kind": "t",
+      "default": "خصم الإقامة",
+      "label": "compare · th · خصم الإقامة"
+    },
+    {
+      "name": "shades_text_96",
+      "kind": "t",
+      "default": "20%",
+      "label": "compare · td · 20%"
+    },
+    {
+      "name": "shades_text_97",
+      "kind": "t",
+      "default": "20%",
+      "label": "compare · td · 20%"
+    },
+    {
+      "name": "shades_text_98",
+      "kind": "t",
+      "default": "20%",
+      "label": "compare · td · 20%"
+    },
+    {
+      "name": "shades_text_99",
+      "kind": "t",
+      "default": "20%",
+      "label": "compare · td · 20%"
+    },
+    {
+      "name": "shades_text_100",
+      "kind": "t",
+      "default": "مزايا الفعاليات",
+      "label": "compare · th · مزايا الفعاليات"
+    },
+    {
+      "name": "shades_text_101",
+      "kind": "t",
+      "default": "أسعار خاصة",
+      "label": "compare · td · أسعار خاصة"
+    },
+    {
+      "name": "shades_text_102",
+      "kind": "t",
+      "default": "أسعار خاصة",
+      "label": "compare · td · أسعار خاصة"
+    },
+    {
+      "name": "shades_text_103",
+      "kind": "t",
+      "default": "أسعار خاصة",
+      "label": "compare · td · أسعار خاصة"
+    },
+    {
+      "name": "shades_text_104",
+      "kind": "t",
+      "default": "أسعار خاصة",
+      "label": "compare · td · أسعار خاصة"
+    },
+    {
+      "name": "shades_text_105",
+      "kind": "t",
+      "default": "المدة",
+      "label": "compare · th · المدة"
+    },
+    {
+      "name": "shades_text_106",
+      "kind": "t",
+      "default": "سنة كاملة",
+      "label": "compare · td · سنة كاملة"
+    },
+    {
+      "name": "shades_text_107",
+      "kind": "t",
+      "default": "سنة كاملة",
+      "label": "compare · td · سنة كاملة"
+    },
+    {
+      "name": "shades_text_108",
+      "kind": "t",
+      "default": "سنة كاملة",
+      "label": "compare · td · سنة كاملة"
+    },
+    {
+      "name": "shades_text_109",
+      "kind": "t",
+      "default": "سنة كاملة",
+      "label": "compare · td · سنة كاملة"
+    },
+    {
+      "name": "shades_text_110",
+      "kind": "t",
+      "default": "السعر",
+      "label": "compare · th · السعر"
+    },
+    {
+      "name": "shades_text_111",
+      "kind": "t",
+      "default": "12,000 ر.س",
+      "label": "compare · span · 12,000 ر.س"
+    },
+    {
+      "name": "shades_text_112",
+      "kind": "t",
+      "default": "16,500 ر.س",
+      "label": "compare · span · 16,500 ر.س"
+    },
+    {
+      "name": "shades_text_113",
+      "kind": "t",
+      "default": "24,000 ر.س",
+      "label": "compare · span · 24,000 ر.س"
+    },
+    {
+      "name": "shades_text_114",
+      "kind": "t",
+      "default": "42,000 ر.س",
+      "label": "compare · span · 42,000 ر.س"
+    },
+    {
+      "name": "shades_text_115",
+      "kind": "t",
+      "default": "قدّم طلبك",
+      "label": "compare · span · قدّم طلبك"
+    },
+    {
+      "name": "shades_text_116",
+      "kind": "t",
+      "default": "قدّم طلبك",
+      "label": "compare · span · قدّم طلبك"
+    },
+    {
+      "name": "shades_text_117",
+      "kind": "t",
+      "default": "قدّم طلبك",
+      "label": "compare · span · قدّم طلبك"
+    },
+    {
+      "name": "shades_text_118",
+      "kind": "t",
+      "default": "قدّم طلبك",
+      "label": "compare · span · قدّم طلبك"
+    },
+    {
+      "name": "shades_text_119",
+      "kind": "t",
+      "default": "6 أشهر",
+      "label": "compare · th · 6 أشهر"
+    },
+    {
+      "name": "shades_text_120",
+      "kind": "t",
+      "default": "فردية",
+      "label": "compare · th · فردية"
+    },
+    {
+      "name": "shades_text_121",
+      "kind": "t",
+      "default": "السيدات",
+      "label": "compare · small · السيدات"
+    },
+    {
+      "name": "shades_text_122",
+      "kind": "t",
+      "default": "ثنائية",
+      "label": "compare · th · ثنائية"
+    },
+    {
+      "name": "shades_text_123",
+      "kind": "t",
+      "default": "جماعية",
+      "label": "compare · th · جماعية"
+    },
+    {
+      "name": "shades_text_124",
+      "kind": "t",
+      "default": "عدد الأعضاء",
+      "label": "compare · th · عدد الأعضاء"
+    },
+    {
+      "name": "shades_text_125",
+      "kind": "t",
+      "default": "1",
+      "label": "compare · td · 1"
+    },
+    {
+      "name": "shades_text_126",
+      "kind": "t",
+      "default": "2",
+      "label": "compare · td · 2"
+    },
+    {
+      "name": "shades_text_127",
+      "kind": "t",
+      "default": "4",
+      "label": "compare · td · 4"
+    },
+    {
+      "name": "shades_text_128",
+      "kind": "t",
+      "default": "عدد الضيوف المسموح بدخولهم مقابل رسوم",
+      "label": "compare · th · عدد الضيوف المسموح بدخولهم مقابل رسوم"
+    },
+    {
+      "name": "shades_text_129",
+      "kind": "t",
+      "default": "4 شهريًا",
+      "label": "compare · td · 4 شهريًا"
+    },
+    {
+      "name": "shades_text_130",
+      "kind": "t",
+      "default": "6 شهريًا",
+      "label": "compare · td · 6 شهريًا"
+    },
+    {
+      "name": "shades_text_131",
+      "kind": "t",
+      "default": "10 شهريًا",
+      "label": "compare · td · 10 شهريًا"
+    },
+    {
+      "name": "shades_text_132",
+      "kind": "t",
+      "default": "عدد الضيوف المسموح بدخولهم مجانًا",
+      "label": "compare · th · عدد الضيوف المسموح بدخولهم مجانًا"
+    },
+    {
+      "name": "shades_text_133",
+      "kind": "t",
+      "default": "2 شهريًا",
+      "label": "compare · td · 2 شهريًا"
+    },
+    {
+      "name": "shades_text_134",
+      "kind": "t",
+      "default": "3 شهريًا",
+      "label": "compare · td · 3 شهريًا"
+    },
+    {
+      "name": "shades_text_135",
+      "kind": "t",
+      "default": "4 شهريًا",
+      "label": "compare · td · 4 شهريًا"
+    },
+    {
+      "name": "shades_text_136",
+      "kind": "t",
+      "default": "خصم الإقامة",
+      "label": "compare · th · خصم الإقامة"
+    },
+    {
+      "name": "shades_text_137",
+      "kind": "t",
+      "default": "20%",
+      "label": "compare · td · 20%"
+    },
+    {
+      "name": "shades_text_138",
+      "kind": "t",
+      "default": "20%",
+      "label": "compare · td · 20%"
+    },
+    {
+      "name": "shades_text_139",
+      "kind": "t",
+      "default": "20%",
+      "label": "compare · td · 20%"
+    },
+    {
+      "name": "shades_text_140",
+      "kind": "t",
+      "default": "مزايا الفعاليات",
+      "label": "compare · th · مزايا الفعاليات"
+    },
+    {
+      "name": "shades_text_141",
+      "kind": "t",
+      "default": "أسعار خاصة",
+      "label": "compare · td · أسعار خاصة"
+    },
+    {
+      "name": "shades_text_142",
+      "kind": "t",
+      "default": "أسعار خاصة",
+      "label": "compare · td · أسعار خاصة"
+    },
+    {
+      "name": "shades_text_143",
+      "kind": "t",
+      "default": "أسعار خاصة",
+      "label": "compare · td · أسعار خاصة"
+    },
+    {
+      "name": "shades_text_144",
+      "kind": "t",
+      "default": "المدة",
+      "label": "compare · th · المدة"
+    },
+    {
+      "name": "shades_text_145",
+      "kind": "t",
+      "default": "6 أشهر",
+      "label": "compare · td · 6 أشهر"
+    },
+    {
+      "name": "shades_text_146",
+      "kind": "t",
+      "default": "6 أشهر",
+      "label": "compare · td · 6 أشهر"
+    },
+    {
+      "name": "shades_text_147",
+      "kind": "t",
+      "default": "6 أشهر",
+      "label": "compare · td · 6 أشهر"
+    },
+    {
+      "name": "shades_text_148",
+      "kind": "t",
+      "default": "السعر",
+      "label": "compare · th · السعر"
+    },
+    {
+      "name": "shades_text_149",
+      "kind": "t",
+      "default": "8,000 ر.س",
+      "label": "compare · span · 8,000 ر.س"
+    },
+    {
+      "name": "shades_text_150",
+      "kind": "t",
+      "default": "16,000 ر.س",
+      "label": "compare · span · 16,000 ر.س"
+    },
+    {
+      "name": "shades_text_151",
+      "kind": "t",
+      "default": "26,000 ر.س",
+      "label": "compare · span · 26,000 ر.س"
+    },
+    {
+      "name": "shades_text_152",
+      "kind": "t",
+      "default": "قدّم طلبك",
+      "label": "compare · span · قدّم طلبك"
+    },
+    {
+      "name": "shades_text_153",
+      "kind": "t",
+      "default": "قدّم طلبك",
+      "label": "compare · span · قدّم طلبك"
+    },
+    {
+      "name": "shades_text_154",
+      "kind": "t",
+      "default": "قدّم طلبك",
+      "label": "compare · span · قدّم طلبك"
+    },
+    {
+      "name": "shades_text_155",
+      "kind": "t",
+      "default": "الأسئلة الشائعة",
+      "label": "compare · h3 · الأسئلة الشائعة"
+    },
+    {
+      "name": "shades_text_156",
+      "kind": "t",
+      "default": "ما نظام العضويات في شيدز؟",
+      "label": "compare · summary · ما نظام العضويات في شيدز؟"
+    },
+    {
+      "name": "shades_text_157",
+      "kind": "t",
+      "default": "اختر العضوية التي تناسبك، سواء كانت فردية أو ثنائية أو جماعية، وحدّد مدتها لسنة أو ستة أشهر، ثم قدّم طلبك عبر الموقع الإلكتروني. يراجع فريق شيدز كل طلب ويبلغك بالقرار عبر البريد الإلكتروني. ويحصل كل عضو على سوار عضوية يجب ارتداؤه طوال فترة وجوده في النادي.",
+      "label": "compare · div · اختر العضوية التي تناسبك، سواء كانت فردية أو "
+    },
+    {
+      "name": "shades_image_1",
+      "kind": "i",
+      "default": "{{asset}}/img/hero-member-1200.webp",
+      "label": "Image · أصدقاء عند المسبح في شيدز بيتش"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "#plans",
+      "label": "Link · {{t:shades_text_4}}"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "{{route:ar:memberships/apply}}?package=1",
+      "label": "Link · {{t:shades_text_19}}"
+    },
+    {
+      "name": "shades_link_3",
+      "kind": "u",
+      "default": "{{route:ar:memberships/apply}}?package=11",
+      "label": "Link · {{t:shades_text_27}}"
+    },
+    {
+      "name": "shades_link_4",
+      "kind": "u",
+      "default": "{{route:ar:memberships/apply}}?package=4",
+      "label": "Link · {{t:shades_text_35}}"
+    },
+    {
+      "name": "shades_link_5",
+      "kind": "u",
+      "default": "{{route:ar:memberships/apply}}?package=2",
+      "label": "Link · {{t:shades_text_43}}"
+    },
+    {
+      "name": "shades_link_6",
+      "kind": "u",
+      "default": "{{route:ar:memberships/apply}}?package=5",
+      "label": "Link · {{t:shades_text_51}}"
+    },
+    {
+      "name": "shades_link_7",
+      "kind": "u",
+      "default": "{{route:ar:memberships/apply}}?package=3",
+      "label": "Link · {{t:shades_text_59}}"
+    },
+    {
+      "name": "shades_link_8",
+      "kind": "u",
+      "default": "{{route:ar:memberships/apply}}?package=6",
+      "label": "Link · {{t:shades_text_67}}"
+    },
+    {
+      "name": "shades_link_9",
+      "kind": "u",
+      "default": "{{route:ar:memberships/apply}}?package=1",
+      "label": "Link · {{t:shades_text_115}}"
+    },
+    {
+      "name": "shades_link_10",
+      "kind": "u",
+      "default": "{{route:ar:memberships/apply}}?package=11",
+      "label": "Link · {{t:shades_text_116}}"
+    },
+    {
+      "name": "shades_link_11",
+      "kind": "u",
+      "default": "{{route:ar:memberships/apply}}?package=2",
+      "label": "Link · {{t:shades_text_117}}"
+    },
+    {
+      "name": "shades_link_12",
+      "kind": "u",
+      "default": "{{route:ar:memberships/apply}}?package=3",
+      "label": "Link · {{t:shades_text_118}}"
+    },
+    {
+      "name": "shades_link_13",
+      "kind": "u",
+      "default": "{{route:ar:memberships/apply}}?package=4",
+      "label": "Link · {{t:shades_text_152}}"
+    },
+    {
+      "name": "shades_link_14",
+      "kind": "u",
+      "default": "{{route:ar:memberships/apply}}?package=5",
+      "label": "Link · {{t:shades_text_153}}"
+    },
+    {
+      "name": "shades_link_15",
+      "kind": "u",
+      "default": "{{route:ar:memberships/apply}}?package=6",
+      "label": "Link · {{t:shades_text_154}}"
+    }
+  ]
+}

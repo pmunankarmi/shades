@@ -1,0 +1,464 @@
+{
+  "route": "terms",
+  "lang": "en",
+  "template": "terms",
+  "page_type": "",
+  "title": "Terms & Conditions | Shades Beach",
+  "description": "Shades Beach is a premium beach club in Durrat Al Arous near Jeddah: day access, a hotel, chalets, glamping and memberships.",
+  "body_class": [],
+  "html_class": [
+    "gf"
+  ],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "Policies",
+      "label": "sec wheel-sec · p · Policies"
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "Terms & Conditions",
+      "label": "sec wheel-sec · h1 · Terms & Conditions"
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "The agreement every guest accepts when booking, as published by Shades Beach. Presentation only has changed; the substance is unchanged.",
+      "label": "sec wheel-sec · p · The agreement every guest accepts when bookin"
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "Terms & Conditions",
+      "label": "sec wheel-sec · a · Terms & Conditions"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "Cancellation & Refund Policy",
+      "label": "sec wheel-sec · a · Cancellation & Refund Policy"
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "Privacy Policy",
+      "label": "sec wheel-sec · a · Privacy Policy"
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "Welcome to Our Website",
+      "label": "sec wheel-sec · p · Welcome to Our Website"
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": "By accessing and continuing to browse and use this website for booking and registration purposes, you agree to the following terms and conditions. Please note that if you do not agree to these terms and conditions, Shades Beach management will not be able to proceed with your reservation and registration.",
+      "label": "sec wheel-sec · p · By accessing and continuing to browse and use"
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "I Agree to",
+      "label": "sec wheel-sec · h2 · I Agree to"
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "General Rules and Regulations",
+      "label": "sec wheel-sec · p · General Rules and Regulations"
+    },
+    {
+      "name": "shades_text_11",
+      "kind": "t",
+      "default": "By booking and purchasing a ticket or entry permit, or by claiming one, ticket holders or entrants agree to adhere to all rules and regulations set by Shades Beach.",
+      "label": "sec wheel-sec · p · By booking and purchasing a ticket or entry p"
+    },
+    {
+      "name": "shades_text_12",
+      "kind": "t",
+      "default": "Payments for tickets and entry permits are non-refundable under any conditions. This policy is in place to ensure fairness and consistency in managing bookings.",
+      "label": "sec wheel-sec · p · Payments for tickets and entry permits are no"
+    },
+    {
+      "name": "shades_text_13",
+      "kind": "t",
+      "default": "Tickets and entry permits are valid only for the date(s) specified at the time of purchase. They cannot be used for any other date or time outside the specified period.",
+      "label": "sec wheel-sec · p · Tickets and entry permits are valid only for "
+    },
+    {
+      "name": "shades_text_14",
+      "kind": "t",
+      "default": "The resale of tickets or entry permits is strictly prohibited. Any attempt to resell will result in the tickets or permits being declared invalid, and entry will be denied.",
+      "label": "sec wheel-sec · p · The resale of tickets or entry permits is str"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "Selling vouchers, promoting businesses, or engaging in any commercial activities on the premises is strictly prohibited.",
+      "label": "sec wheel-sec · p · Selling vouchers, promoting businesses, or en"
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "Admissions staff are authorized to request ticket holders or entrants to present a valid national ID for verification purposes.",
+      "label": "sec wheel-sec · p · Admissions staff are authorized to request ti"
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "It is essential that the personal information provided on the website, including any identification details, is accurate and up-to-date. Each guest or visitor is also required to register their personal information upon arrival at the reception.",
+      "label": "sec wheel-sec · p · It is essential that the personal information"
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "Membership Terms",
+      "label": "sec wheel-sec · p · Membership Terms"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "Members are required to settle any outstanding financial dues promptly after receiving notification. Failure to make timely payments may result in actions such as suspension of membership privileges or cancellation of membership.",
+      "label": "sec wheel-sec · p · Members are required to settle any outstandin"
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "Members will be issued a bracelet, which must be worn at all times while on the resort premises. This bracelet is a requirement for accessing various areas of the resort.",
+      "label": "sec wheel-sec · p · Members will be issued a bracelet, which must"
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "The responsibility for personal belongings and valuables rests solely with the individual. Shades Beach is not liable for any loss or theft of personal items.",
+      "label": "sec wheel-sec · p · The responsibility for personal belongings an"
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "Adherence to public decency and behavior regulations is mandatory throughout the premises.",
+      "label": "sec wheel-sec · p · Adherence to public decency and behavior regu"
+    },
+    {
+      "name": "shades_text_23",
+      "kind": "t",
+      "default": "Photography and Filming",
+      "label": "sec wheel-sec · p · Photography and Filming"
+    },
+    {
+      "name": "shades_text_24",
+      "kind": "t",
+      "default": "Photography is prohibited without prior approval from Shades Beach management. Unauthorized photography or video recording will be subject to review, and appropriate action will be taken.",
+      "label": "sec wheel-sec · p · Photography is prohibited without prior appro"
+    },
+    {
+      "name": "shades_text_25",
+      "kind": "t",
+      "default": "Guests are permitted to take photos and videos for personal use only. Any commercial use of such media requires explicit written consent from Shades Beach management.",
+      "label": "sec wheel-sec · p · Guests are permitted to take photos and video"
+    },
+    {
+      "name": "shades_text_26",
+      "kind": "t",
+      "default": "For security and operational purposes, guests consent to being filmed, recorded, or photographed by Shades Beach for promotional and security use without any form of compensation.",
+      "label": "sec wheel-sec · p · For security and operational purposes, guests"
+    },
+    {
+      "name": "shades_text_27",
+      "kind": "t",
+      "default": "The use of cameras is strictly prohibited in locker rooms to ensure privacy and security.",
+      "label": "sec wheel-sec · p · The use of cameras is strictly prohibited in "
+    },
+    {
+      "name": "shades_text_28",
+      "kind": "t",
+      "default": "Liability and Conduct",
+      "label": "sec wheel-sec · p · Liability and Conduct"
+    },
+    {
+      "name": "shades_text_29",
+      "kind": "t",
+      "default": "By accessing Shades Beach, you acknowledge that Shades Beach is not responsible for any loss, injury, or damage incurred during your visit. You waive any claims against Shades Beach related to such incidents.",
+      "label": "sec wheel-sec · p · By accessing Shades Beach, you acknowledge th"
+    },
+    {
+      "name": "shades_text_30",
+      "kind": "t",
+      "default": "Harassment of any kind, including sexual harassment, is strictly prohibited. Shades Beach will take immediate and appropriate actions in response to any complaints or reports of harassment.",
+      "label": "sec wheel-sec · p · Harassment of any kind, including sexual hara"
+    },
+    {
+      "name": "shades_text_31",
+      "kind": "t",
+      "default": "Beach service and facilities are available from 8:00 AM to 12:00 AM. Shades Beach management reserves the right to adjust these hours at their discretion without prior notice.",
+      "label": "sec wheel-sec · p · Beach service and facilities are available fr"
+    },
+    {
+      "name": "shades_text_32",
+      "kind": "t",
+      "default": "Sunbeds are available on a first-come, first-served basis. No reservations for sunbeds will be accepted.",
+      "label": "sec wheel-sec · p · Sunbeds are available on a first-come, first-"
+    },
+    {
+      "name": "shades_text_33",
+      "kind": "t",
+      "default": "The possession of firearms, ammunition, knives, and any other weapons is strictly prohibited on the property for safety reasons.",
+      "label": "sec wheel-sec · p · The possession of firearms, ammunition, knive"
+    },
+    {
+      "name": "shades_text_34",
+      "kind": "t",
+      "default": "Bringing outside food, beverages, coolers, or grills into the property is not permitted. This policy helps maintain cleanliness and safety standards.",
+      "label": "sec wheel-sec · p · Bringing outside food, beverages, coolers, or"
+    },
+    {
+      "name": "shades_text_35",
+      "kind": "t",
+      "default": "Helpers and nannies are not allowed to use the pool area to ensure safety and enjoyment for all guests.",
+      "label": "sec wheel-sec · p · Helpers and nannies are not allowed to use th"
+    },
+    {
+      "name": "shades_text_36",
+      "kind": "t",
+      "default": "Children under the age of 8 must be supervised by a parent or guardian at all times to ensure their safety.",
+      "label": "sec wheel-sec · p · Children under the age of 8 must be supervise"
+    },
+    {
+      "name": "shades_text_37",
+      "kind": "t",
+      "default": "Toys and balls are not permitted in the pool area to prevent accidents and ensure a pleasant environment for all guests.",
+      "label": "sec wheel-sec · p · Toys and balls are not permitted in the pool "
+    },
+    {
+      "name": "shades_text_38",
+      "kind": "t",
+      "default": "Lifeguards have the authority to enforce pool rules and deny access to individuals who do not comply with safety regulations.",
+      "label": "sec wheel-sec · p · Lifeguards have the authority to enforce pool"
+    },
+    {
+      "name": "shades_text_39",
+      "kind": "t",
+      "default": "Running, rough play, pushing, dunking, splashing, yelling, diving, or jumping in the pool area is prohibited to maintain a safe environment for all guests.",
+      "label": "sec wheel-sec · p · Running, rough play, pushing, dunking, splash"
+    },
+    {
+      "name": "shades_text_40",
+      "kind": "t",
+      "default": "A thorough soap shower must be taken before entering the pool to remove lotions, sunscreens, and tanning oils, ensuring pool cleanliness and hygiene.",
+      "label": "sec wheel-sec · p · A thorough soap shower must be taken before e"
+    },
+    {
+      "name": "shades_text_41",
+      "kind": "t",
+      "default": "Any additional pool rules must be adhered to as posted in the pool area.",
+      "label": "sec wheel-sec · p · Any additional pool rules must be adhered to "
+    },
+    {
+      "name": "shades_text_42",
+      "kind": "t",
+      "default": "All instructions given by Shades Beach staff must be followed to ensure the safety and enjoyment of all guests.",
+      "label": "sec wheel-sec · p · All instructions given by Shades Beach staff "
+    },
+    {
+      "name": "shades_text_43",
+      "kind": "t",
+      "default": "Any damage caused to property will result in ejection from the premises and financial responsibility for repair or replacement costs.",
+      "label": "sec wheel-sec · p · Any damage caused to property will result in "
+    },
+    {
+      "name": "shades_text_44",
+      "kind": "t",
+      "default": "Tickets and entries do not cover the use of sunbeds or additional services such as Padel courts or food courts.",
+      "label": "sec wheel-sec · p · Tickets and entries do not cover the use of s"
+    },
+    {
+      "name": "shades_text_45",
+      "kind": "t",
+      "default": "Access to the gaming room is limited to those with glamping pods and chalet reservations or memberships.",
+      "label": "sec wheel-sec · p · Access to the gaming room is limited to those"
+    },
+    {
+      "name": "shades_text_46",
+      "kind": "t",
+      "default": "Shades Beach reserves the right to adjust prices, rules, and regulations at any time without prior notice to ensure proper management and operation.",
+      "label": "sec wheel-sec · p · Shades Beach reserves the right to adjust pri"
+    },
+    {
+      "name": "shades_text_47",
+      "kind": "t",
+      "default": "For Members (Annual Memberships)",
+      "label": "sec wheel-sec · p · For Members (Annual Memberships)"
+    },
+    {
+      "name": "shades_text_48",
+      "kind": "t",
+      "default": "Members must adhere to the visitor limits set by Shades Beach and ensure that all visitors register at reception and present their ID cards. Registration may be restricted during certain events as announced by the administration.",
+      "label": "sec wheel-sec · p · Members must adhere to the visitor limits set"
+    },
+    {
+      "name": "shades_text_49",
+      "kind": "t",
+      "default": "Shades Beach reserves the right to deny entry to any visitor based on security, safety, or capacity considerations.",
+      "label": "sec wheel-sec · p · Shades Beach reserves the right to deny entry"
+    },
+    {
+      "name": "shades_text_50",
+      "kind": "t",
+      "default": "Members are fully responsible for any damages or inconveniences caused by their visitors. Visitors must manage locker usage and key. A fee of 100 SAR will be charged for any lost keys.",
+      "label": "sec wheel-sec · p · Members are fully responsible for any damages"
+    },
+    {
+      "name": "shades_text_51",
+      "kind": "t",
+      "default": "Memberships cannot be sold, rented, or transferred to others. Members must not allow others to benefit from their membership.",
+      "label": "sec wheel-sec · p · Memberships cannot be sold, rented, or transf"
+    },
+    {
+      "name": "shades_text_52",
+      "kind": "t",
+      "default": "Members are responsible for ensuring their visitors comply with all terms and conditions and bear responsibility for their actions.",
+      "label": "sec wheel-sec · p · Members are responsible for ensuring their vi"
+    },
+    {
+      "name": "shades_text_53",
+      "kind": "t",
+      "default": "For Chalet and Glamping Pod Users",
+      "label": "sec wheel-sec · p · For Chalet and Glamping Pod Users"
+    },
+    {
+      "name": "shades_text_54",
+      "kind": "t",
+      "default": "To book a chalet or glamping pod, a reservation request with complete data must be submitted. After verifying availability, a confirmation and detailed price quote will be provided. Payment must be completed within 24 hours during official working hours. Failure to do so will result in the reservation being considered void, and any received amount will be refunded if it reaches Shades Beach after the deadline.",
+      "label": "sec wheel-sec · p · To book a chalet or glamping pod, a reservati"
+    },
+    {
+      "name": "shades_text_55",
+      "kind": "t",
+      "default": "Subletting of the rental unit is not permitted under any circumstances.",
+      "label": "sec wheel-sec · p · Subletting of the rental unit is not permitte"
+    },
+    {
+      "name": "shades_text_56",
+      "kind": "t",
+      "default": "Lessees are responsible for any damage to the property and for all payments due to Shades Beach. The lessee must ensure the rental unit's safety and maintenance. Any damage caused by the lessee, their members, or visitors must be repaired or compensated.",
+      "label": "sec wheel-sec · p · Lessees are responsible for any damage to the"
+    },
+    {
+      "name": "shades_text_57",
+      "kind": "t",
+      "default": "The lessee must not obstruct Shades Beach from performing urgent repairs necessary to maintain the safety and integrity of the property.",
+      "label": "sec wheel-sec · p · The lessee must not obstruct Shades Beach fro"
+    },
+    {
+      "name": "shades_text_58",
+      "kind": "t",
+      "default": "The lessee must not remove any decorative items or make modifications to the rented property.",
+      "label": "sec wheel-sec · p · The lessee must not remove any decorative ite"
+    },
+    {
+      "name": "shades_text_59",
+      "kind": "t",
+      "default": "Additional Terms and Conditions",
+      "label": "sec wheel-sec · p · Additional Terms and Conditions"
+    },
+    {
+      "name": "shades_text_60",
+      "kind": "t",
+      "default": "Individuals authorized to enter Shades Beach are subject to criminal liability and any judicial or arbitration actions for violating the laws, regulations, and legal standards of the Kingdom of Saudi Arabia. They are responsible for all compensation and legal costs incurred and cannot hold Shades Beach liable.",
+      "label": "sec wheel-sec · p · Individuals authorized to enter Shades Beach "
+    },
+    {
+      "name": "shades_text_61",
+      "kind": "t",
+      "default": "Shades Beach may use personal information provided for legal and security procedures as needed.",
+      "label": "sec wheel-sec · p · Shades Beach may use personal information pro"
+    },
+    {
+      "name": "shades_text_62",
+      "kind": "t",
+      "default": "Shades Beach reserves the right to cancel memberships or expel individuals for any violations of the terms and conditions without prior notice or compensation.",
+      "label": "sec wheel-sec · p · Shades Beach reserves the right to cancel mem"
+    },
+    {
+      "name": "shades_text_63",
+      "kind": "t",
+      "default": "Disclaimer",
+      "label": "sec wheel-sec · h2 · Disclaimer"
+    },
+    {
+      "name": "shades_text_64",
+      "kind": "t",
+      "default": "I acknowledge that 360Live Company is responsible for operating Shades Beach, and any legal matters will be handled by them.",
+      "label": "sec wheel-sec · p · I acknowledge that 360Live Company is respons"
+    },
+    {
+      "name": "shades_text_65",
+      "kind": "t",
+      "default": "By utilizing our services and facilities, I confirm my agreement to all the terms and conditions outlined above.",
+      "label": "sec wheel-sec · p · By utilizing our services and facilities, I c"
+    },
+    {
+      "name": "shades_text_66",
+      "kind": "t",
+      "default": "General Terms (PDF)",
+      "label": "sec wheel-sec · span · General Terms (PDF)"
+    },
+    {
+      "name": "shades_text_67",
+      "kind": "t",
+      "default": "Questions? Contact",
+      "label": "sec wheel-sec · p · Questions? Contact"
+    },
+    {
+      "name": "shades_text_68",
+      "kind": "t",
+      "default": "info@shadesbeach.com",
+      "label": "sec wheel-sec · span · info@shadesbeach.com"
+    },
+    {
+      "name": "shades_text_69",
+      "kind": "t",
+      "default": "·",
+      "label": "sec wheel-sec · p · ·"
+    },
+    {
+      "name": "shades_text_70",
+      "kind": "t",
+      "default": "+966 54 902 8080",
+      "label": "sec wheel-sec · a · +966 54 902 8080"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "{{route:en:terms}}",
+      "label": "Link · {{t:shades_text_4}}"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "{{route:en:refund-policy}}",
+      "label": "Link · {{t:shades_text_5}}"
+    },
+    {
+      "name": "shades_link_3",
+      "kind": "u",
+      "default": "{{route:en:privacy}}",
+      "label": "Link · {{t:shades_text_6}}"
+    },
+    {
+      "name": "shades_link_4",
+      "kind": "u",
+      "default": "{{asset}}/policies/SB_GENERALTC.pdf",
+      "label": "Link · {{t:shades_text_66}}"
+    },
+    {
+      "name": "shades_link_5",
+      "kind": "u",
+      "default": "tel:+966549028080",
+      "label": "Link · {{t:shades_text_70}}"
+    }
+  ]
+}

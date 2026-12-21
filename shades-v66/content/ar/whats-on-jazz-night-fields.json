@@ -1,0 +1,180 @@
+{
+  "route": "whats-on/jazz-night",
+  "lang": "ar",
+  "template": "whats-on-jazz-night",
+  "page_type": "whats-on",
+  "title": "ليلة الجاز | شيدز بيتش",
+  "description": "شيدز بيتش نادٍ شاطئي راقٍ في درة العروس بالقرب من جدة. اكتشف التذاكر اليومية والفندق والشاليهات والتخييم الفاخر وباقات العضوية.",
+  "body_class": [],
+  "html_class": [],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "ليلة الجاز",
+      "label": "hero hero-sub acc-events · h1 · ليلة الجاز"
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "الجمعة 18 ديسمبر",
+      "label": "hero hero-sub acc-events · span · الجمعة 18 ديسمبر"
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "· لم يتحدّد وقت البدء بعد",
+      "label": "hero hero-sub acc-events · p · · لم يتحدّد وقت البدء بعد"
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "احجز تذكرتك لليلة الجاز",
+      "label": "hero hero-sub acc-events · span · احجز تذكرتك لليلة الجاز"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "أضف إلى التقويم",
+      "label": "hero hero-sub acc-events · span · أضف إلى التقويم"
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "مشاركة",
+      "label": "hero hero-sub acc-events · span · مشاركة"
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "عن الأمسية",
+      "label": "sec · h3 · عن الأمسية"
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": "أمسية على البحر مع عزف حيّ لموسيقى الجاز.",
+      "label": "sec · p · أمسية على البحر مع عزف حيّ لموسيقى الجاز."
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "التاريخ",
+      "label": "sec · span · التاريخ"
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "الجمعة 18 ديسمبر",
+      "label": "sec · b · الجمعة 18 ديسمبر"
+    },
+    {
+      "name": "shades_text_11",
+      "kind": "t",
+      "default": "الوقت",
+      "label": "sec · span · الوقت"
+    },
+    {
+      "name": "shades_text_12",
+      "kind": "t",
+      "default": "لم يتحدّد وقت البدء بعد",
+      "label": "sec · b · لم يتحدّد وقت البدء بعد"
+    },
+    {
+      "name": "shades_text_13",
+      "kind": "t",
+      "default": "المكان",
+      "label": "sec · span · المكان"
+    },
+    {
+      "name": "shades_text_14",
+      "kind": "t",
+      "default": "شيدز بيتش، درة العروس",
+      "label": "sec · b · شيدز بيتش، درة العروس"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "التذاكر",
+      "label": "sec · h3 · التذاكر"
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "السيدات",
+      "label": "sec · span · السيدات"
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "150 ر.س",
+      "label": "sec · b · 150 ر.س"
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "الرجال",
+      "label": "sec · span · الرجال"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "200 ر.س",
+      "label": "sec · b · 200 ر.س"
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "لشخصين",
+      "label": "sec · span · لشخصين"
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "250 ر.س",
+      "label": "sec · b · 250 ر.س"
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "تشمل الأسعار ضريبة القيمة المضافة. نؤكّد كل طلب عبر البريد الإلكتروني.",
+      "label": "sec · p · تشمل الأسعار ضريبة القيمة المضافة. نؤكّد كل ط"
+    },
+    {
+      "name": "shades_text_23",
+      "kind": "t",
+      "default": "احجز تذكرتك لليلة الجاز",
+      "label": "sec · h3 · احجز تذكرتك لليلة الجاز"
+    },
+    {
+      "name": "shades_text_24",
+      "kind": "t",
+      "default": "حدّدنا لك الفعالية وتاريخها مسبقًا. أضف ضيوفك وأرسل الطلب.",
+      "label": "sec · p · حدّدنا لك الفعالية وتاريخها مسبقًا. أضف ضيوفك"
+    },
+    {
+      "name": "shades_text_25",
+      "kind": "t",
+      "default": "متابعة",
+      "label": "sec · span · متابعة"
+    },
+    {
+      "name": "shades_image_1",
+      "kind": "i",
+      "default": "{{asset}}/img/ev-music-1200.webp",
+      "label": "Image · ليلة الجاز"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "{{route:ar:visit}}?date=2026-12-18&slot=JazzNight",
+      "label": "Link · {{t:shades_text_4}}"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "{{route:ar:visit}}?date=2026-12-18&slot=JazzNight",
+      "label": "Link · {{t:shades_text_25}}"
+    }
+  ]
+}

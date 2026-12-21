@@ -1,0 +1,524 @@
+{
+  "route": "experience",
+  "lang": "en",
+  "template": "experience",
+  "page_type": "experience",
+  "title": "The experience | Shades Beach",
+  "description": "Beach, pool, padel, food, gazebo, hookah, entertainment, family and sunset at Shades Beach, Durrat Al Arous.",
+  "body_class": [],
+  "html_class": [
+    "gf"
+  ],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "The experience",
+      "label": "hero hero-sub acc-day · p · The experience"
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "Beach.",
+      "label": "hero hero-sub acc-day · span · Beach."
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "Play.",
+      "label": "hero hero-sub acc-day · span · Play."
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "Eat.",
+      "label": "hero hero-sub acc-day · span · Eat."
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "Stay.",
+      "label": "hero hero-sub acc-day · span · Stay."
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "Beach",
+      "label": "sec-tight · a · Beach"
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "Pool",
+      "label": "sec-tight · a · Pool"
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": "Padel",
+      "label": "sec-tight · a · Padel"
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "Food & Beverage",
+      "label": "sec-tight · a · Food & Beverage"
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "Gazebo",
+      "label": "sec-tight · a · Gazebo"
+    },
+    {
+      "name": "shades_text_11",
+      "kind": "t",
+      "default": "Hookah",
+      "label": "sec-tight · a · Hookah"
+    },
+    {
+      "name": "shades_text_12",
+      "kind": "t",
+      "default": "Entertainment",
+      "label": "sec-tight · a · Entertainment"
+    },
+    {
+      "name": "shades_text_13",
+      "kind": "t",
+      "default": "Family",
+      "label": "sec-tight · a · Family"
+    },
+    {
+      "name": "shades_text_14",
+      "kind": "t",
+      "default": "Sunset & Night",
+      "label": "sec-tight · a · Sunset & Night"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "Beach",
+      "label": " · p · Beach"
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "Sun up. Shades on.",
+      "label": " · h2 · Sun up. Shades on."
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "Red Sea water, soft sand and white umbrellas from nine in the morning until midnight. Sunbeds go first come, first served, so early is a good idea.",
+      "label": " · p · Red Sea water, soft sand and white umbrellas "
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "Book your day",
+      "label": " · span · Book your day"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "Pool",
+      "label": " · p · Pool"
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "The long, slow swim.",
+      "label": " · h2 · The long, slow swim."
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "An outdoor pool with lifeguards on duty and palms overhead. Quiet water: no balls, no diving, and helpers stay poolside.",
+      "label": " · p · An outdoor pool with lifeguards on duty and p"
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "Book your day",
+      "label": " · span · Book your day"
+    },
+    {
+      "name": "shades_text_23",
+      "kind": "t",
+      "default": "Padel",
+      "label": " · p · Padel"
+    },
+    {
+      "name": "shades_text_24",
+      "kind": "t",
+      "default": "Two courts. Golden light.",
+      "label": " · h2 · Two courts. Golden light."
+    },
+    {
+      "name": "shades_text_25",
+      "kind": "t",
+      "default": "Two dedicated padel courts next to the sea. Court time is arranged separately from day access.",
+      "label": " · p · Two dedicated padel courts next to the sea. C"
+    },
+    {
+      "name": "shades_text_26",
+      "kind": "t",
+      "default": "Try padel: book your day",
+      "label": " · span · Try padel: book your day"
+    },
+    {
+      "name": "shades_text_27",
+      "kind": "t",
+      "default": "Food & Beverage",
+      "label": " · p · Food & Beverage"
+    },
+    {
+      "name": "shades_text_28",
+      "kind": "t",
+      "default": "Breakfast to last order.",
+      "label": " · h2 · Breakfast to last order."
+    },
+    {
+      "name": "shades_text_29",
+      "kind": "t",
+      "default": "The on-site restaurant runs all day, and Night Access with dinner makes an evening of it.",
+      "label": " · p · The on-site restaurant runs all day, and Nigh"
+    },
+    {
+      "name": "shades_text_30",
+      "kind": "t",
+      "default": "Night access with dinner",
+      "label": " · span · Night access with dinner"
+    },
+    {
+      "name": "shades_text_31",
+      "kind": "t",
+      "default": "Gazebo",
+      "label": " · p · Gazebo"
+    },
+    {
+      "name": "shades_text_32",
+      "kind": "t",
+      "default": "Your shaded corner.",
+      "label": " · h2 · Your shaded corner."
+    },
+    {
+      "name": "shades_text_33",
+      "kind": "t",
+      "default": "A shaded gazebo with a mini fridge for refreshments, made for long conversations.",
+      "label": " · p · A shaded gazebo with a mini fridge for refres"
+    },
+    {
+      "name": "shades_text_34",
+      "kind": "t",
+      "default": "Book your day",
+      "label": " · span · Book your day"
+    },
+    {
+      "name": "shades_text_35",
+      "kind": "t",
+      "default": "Hookah",
+      "label": " · p · Hookah"
+    },
+    {
+      "name": "shades_text_36",
+      "kind": "t",
+      "default": "Slow evenings.",
+      "label": " · h2 · Slow evenings."
+    },
+    {
+      "name": "shades_text_37",
+      "kind": "t",
+      "default": "A designated hookah area for the hours after sunset.",
+      "label": " · p · A designated hookah area for the hours after "
+    },
+    {
+      "name": "shades_text_38",
+      "kind": "t",
+      "default": "Night access",
+      "label": " · span · Night access"
+    },
+    {
+      "name": "shades_text_39",
+      "kind": "t",
+      "default": "Entertainment",
+      "label": " · p · Entertainment"
+    },
+    {
+      "name": "shades_text_40",
+      "kind": "t",
+      "default": "Something on, every week.",
+      "label": " · h2 · Something on, every week."
+    },
+    {
+      "name": "shades_text_41",
+      "kind": "t",
+      "default": "Weekly activations and performances all year round. Music festivals are ticketed separately.",
+      "label": " · p · Weekly activations and performances all year "
+    },
+    {
+      "name": "shades_text_42",
+      "kind": "t",
+      "default": "See what's on",
+      "label": " · span · See what's on"
+    },
+    {
+      "name": "shades_text_43",
+      "kind": "t",
+      "default": "Family",
+      "label": " · p · Family"
+    },
+    {
+      "name": "shades_text_44",
+      "kind": "t",
+      "default": "Everyone in.",
+      "label": " · h2 · Everyone in."
+    },
+    {
+      "name": "shades_text_45",
+      "kind": "t",
+      "default": "Kids, young adults and household assistants each have their own rate, and children under eight stay with a parent.",
+      "label": " · p · Kids, young adults and household assistants e"
+    },
+    {
+      "name": "shades_text_46",
+      "kind": "t",
+      "default": "Book a family day",
+      "label": " · span · Book a family day"
+    },
+    {
+      "name": "shades_text_47",
+      "kind": "t",
+      "default": "Sunset & Night",
+      "label": " · p · Sunset & Night"
+    },
+    {
+      "name": "shades_text_48",
+      "kind": "t",
+      "default": "Stay for the sunset.",
+      "label": " · h2 · Stay for the sunset."
+    },
+    {
+      "name": "shades_text_49",
+      "kind": "t",
+      "default": "Night Access runs from seven to midnight. Or stay the night in the hotel, a chalet or a glamping pod and watch it come back up.",
+      "label": " · p · Night Access runs from seven to midnight. Or "
+    },
+    {
+      "name": "shades_text_50",
+      "kind": "t",
+      "default": "Stay the night",
+      "label": " · span · Stay the night"
+    },
+    {
+      "name": "shades_text_51",
+      "kind": "t",
+      "default": "Sun up.",
+      "label": "cta · h2 · Sun up."
+    },
+    {
+      "name": "shades_text_52",
+      "kind": "t",
+      "default": "Shades on.",
+      "label": "cta · h2 · Shades on."
+    },
+    {
+      "name": "shades_text_53",
+      "kind": "t",
+      "default": "Book your day",
+      "label": "cta · span · Book your day"
+    },
+    {
+      "name": "shades_text_54",
+      "kind": "t",
+      "default": "Stay the night",
+      "label": "cta · span · Stay the night"
+    },
+    {
+      "name": "shades_image_1",
+      "kind": "i",
+      "default": "{{asset}}/img/about-wide-1200.webp",
+      "label": "Image · The walkway to the restaurant at Shades Beach"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "#beach",
+      "label": "Link · {{t:shades_text_6}}"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "#pool",
+      "label": "Link · {{t:shades_text_7}}"
+    },
+    {
+      "name": "shades_link_3",
+      "kind": "u",
+      "default": "#padel",
+      "label": "Link · {{t:shades_text_8}}"
+    },
+    {
+      "name": "shades_link_4",
+      "kind": "u",
+      "default": "#fnb",
+      "label": "Link · {{t:shades_text_9}}"
+    },
+    {
+      "name": "shades_link_5",
+      "kind": "u",
+      "default": "#gazebo",
+      "label": "Link · {{t:shades_text_10}}"
+    },
+    {
+      "name": "shades_link_6",
+      "kind": "u",
+      "default": "#hookah",
+      "label": "Link · {{t:shades_text_11}}"
+    },
+    {
+      "name": "shades_link_7",
+      "kind": "u",
+      "default": "#entertainment",
+      "label": "Link · {{t:shades_text_12}}"
+    },
+    {
+      "name": "shades_link_8",
+      "kind": "u",
+      "default": "#family",
+      "label": "Link · {{t:shades_text_13}}"
+    },
+    {
+      "name": "shades_link_9",
+      "kind": "u",
+      "default": "#sunset",
+      "label": "Link · {{t:shades_text_14}}"
+    },
+    {
+      "name": "shades_image_2",
+      "kind": "i",
+      "default": "{{asset}}/img/f-beach-1200.webp",
+      "label": "Image · Sun up. Shades on."
+    },
+    {
+      "name": "shades_link_10",
+      "kind": "u",
+      "default": "{{route:en:visit}}",
+      "label": "Link · {{t:shades_text_18}}"
+    },
+    {
+      "name": "shades_image_3",
+      "kind": "i",
+      "default": "{{asset}}/img/f-pool-1200.webp",
+      "label": "Image · The long, slow swim."
+    },
+    {
+      "name": "shades_link_11",
+      "kind": "u",
+      "default": "{{route:en:visit}}",
+      "label": "Link · {{t:shades_text_22}}"
+    },
+    {
+      "name": "shades_image_4",
+      "kind": "i",
+      "default": "{{asset}}/img/f-padel-1200.webp",
+      "label": "Image · Two courts. Golden light."
+    },
+    {
+      "name": "shades_link_12",
+      "kind": "u",
+      "default": "{{route:en:visit}}",
+      "label": "Link · {{t:shades_text_26}}"
+    },
+    {
+      "name": "shades_image_5",
+      "kind": "i",
+      "default": "{{asset}}/img/f-fnb-1200.webp",
+      "label": "Image · Breakfast to last order."
+    },
+    {
+      "name": "shades_link_13",
+      "kind": "u",
+      "default": "{{route:en:visit}}?slot=After6PM_Dinner",
+      "label": "Link · {{t:shades_text_30}}"
+    },
+    {
+      "name": "shades_image_6",
+      "kind": "i",
+      "default": "{{asset}}/img/f-gazebo-1200.webp",
+      "label": "Image · Your shaded corner."
+    },
+    {
+      "name": "shades_link_14",
+      "kind": "u",
+      "default": "{{route:en:visit}}",
+      "label": "Link · {{t:shades_text_34}}"
+    },
+    {
+      "name": "shades_image_7",
+      "kind": "i",
+      "default": "{{asset}}/img/f-hookah-1200.webp",
+      "label": "Image · Slow evenings."
+    },
+    {
+      "name": "shades_link_15",
+      "kind": "u",
+      "default": "{{route:en:visit}}?slot=After6PM_NoDinner",
+      "label": "Link · {{t:shades_text_38}}"
+    },
+    {
+      "name": "shades_image_8",
+      "kind": "i",
+      "default": "{{asset}}/img/f-entertainment-1200.webp",
+      "label": "Image · Something on, every week."
+    },
+    {
+      "name": "shades_link_16",
+      "kind": "u",
+      "default": "{{route:en:whats-on}}",
+      "label": "Link · {{t:shades_text_42}}"
+    },
+    {
+      "name": "shades_image_9",
+      "kind": "i",
+      "default": "{{asset}}/img/f-family-1200.webp",
+      "label": "Image · Everyone in."
+    },
+    {
+      "name": "shades_link_17",
+      "kind": "u",
+      "default": "{{route:en:visit}}",
+      "label": "Link · {{t:shades_text_46}}"
+    },
+    {
+      "name": "shades_image_10",
+      "kind": "i",
+      "default": "{{asset}}/img/f-sunset-1200.webp",
+      "label": "Image · Stay for the sunset."
+    },
+    {
+      "name": "shades_link_18",
+      "kind": "u",
+      "default": "{{route:en:stay}}",
+      "label": "Link · {{t:shades_text_50}}"
+    },
+    {
+      "name": "shades_image_11",
+      "kind": "i",
+      "default": "{{asset}}/img/cta-1200.webp",
+      "label": "Image · Page image"
+    },
+    {
+      "name": "shades_link_19",
+      "kind": "u",
+      "default": "{{route:en:visit}}",
+      "label": "Link · {{t:shades_text_53}}"
+    },
+    {
+      "name": "shades_link_20",
+      "kind": "u",
+      "default": "{{route:en:stay}}",
+      "label": "Link · {{t:shades_text_54}}"
+    }
+  ]
+}

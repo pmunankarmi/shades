@@ -1,0 +1,270 @@
+{
+  "route": "about",
+  "lang": "ar",
+  "template": "about",
+  "page_type": "about",
+  "title": "عن شيدز بيتش | شيدز بيتش",
+  "description": "أول نادٍ شاطئي في المملكة العربية السعودية، على شواطئ درة العروس بالقرب من جدة.",
+  "body_class": [],
+  "html_class": [],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "عن شيدز",
+      "label": "hero hero-sub acc-day · p · عن شيدز"
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "جدة",
+      "label": "hero hero-sub acc-day · span · جدة"
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "بلون آخر.",
+      "label": "hero hero-sub acc-day · span · بلون آخر."
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "الموقع",
+      "label": "sec · p · الموقع"
+    },
+    {
+      "name": "shades_text_5",
+      "kind": "t",
+      "default": "على شواطئ درة العروس",
+      "label": "sec · h2 · على شواطئ درة العروس"
+    },
+    {
+      "name": "shades_text_6",
+      "kind": "t",
+      "default": "رحلة قصيرة بالسيارة إلى شمال جدة تأخذك إلى شاطئ البحر الأحمر. اقضِ معنا يومك أو ابقَ حتى الصباح.",
+      "label": "sec · p · رحلة قصيرة بالسيارة إلى شمال جدة تأخذك إلى شا"
+    },
+    {
+      "name": "shades_text_7",
+      "kind": "t",
+      "default": "الفكرة",
+      "label": "sec · p · الفكرة"
+    },
+    {
+      "name": "shades_text_8",
+      "kind": "t",
+      "default": "أول نادٍ شاطئي في المملكة العربية السعودية",
+      "label": "sec · h2 · أول نادٍ شاطئي في المملكة العربية السعودية"
+    },
+    {
+      "name": "shades_text_9",
+      "kind": "t",
+      "default": "وجهة عائلية رحبة تجمع على الشاطئ كل ما تحتاج إليه من خدمات راقية وراحة وخصوصية.",
+      "label": "sec · p · وجهة عائلية رحبة تجمع على الشاطئ كل ما تحتاج "
+    },
+    {
+      "name": "shades_text_10",
+      "kind": "t",
+      "default": "نظام الدخول",
+      "label": "sec · p · نظام الدخول"
+    },
+    {
+      "name": "shades_text_11",
+      "kind": "t",
+      "default": "عضويات وزيارات يومية وفق ضوابط محدّدة",
+      "label": "sec · h2 · عضويات وزيارات يومية وفق ضوابط محدّدة"
+    },
+    {
+      "name": "shades_text_12",
+      "kind": "t",
+      "default": "نستقبل الأعضاء ونراجع طلبات الزيارة اليومية بعناية حفاظًا على طابع النادي وأجوائه.",
+      "label": "sec · p · نستقبل الأعضاء ونراجع طلبات الزيارة اليومية ب"
+    },
+    {
+      "name": "shades_text_13",
+      "kind": "t",
+      "default": "الترفيه",
+      "label": "sec · p · الترفيه"
+    },
+    {
+      "name": "shades_text_14",
+      "kind": "t",
+      "default": "فعاليات على مدار العام",
+      "label": "sec · h2 · فعاليات على مدار العام"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "تتجدّد أجواء النادي كل أسبوع مع أنشطة وعروض تتنوّع بتنوّع المواسم.",
+      "label": "sec · p · تتجدّد أجواء النادي كل أسبوع مع أنشطة وعروض ت"
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "كيف تصل إلينا؟",
+      "label": "sec sec-sand · p · كيف تصل إلينا؟"
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "درة العروس.",
+      "label": "sec sec-sand · h2 · درة العروس."
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "درة العروس، جدة، المملكة العربية السعودية",
+      "label": "sec sec-sand · p · درة العروس، جدة، المملكة العربية السعودية"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "من الاثنين إلى السبت",
+      "label": "sec sec-sand · span · من الاثنين إلى السبت"
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "من 9 صباحًا حتى منتصف الليل",
+      "label": "sec sec-sand · b · من 9 صباحًا حتى منتصف الليل"
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "الأحد",
+      "label": "sec sec-sand · span · الأحد"
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "مغلق",
+      "label": "sec sec-sand · b · مغلق"
+    },
+    {
+      "name": "shades_text_23",
+      "kind": "t",
+      "default": "خدمة العملاء",
+      "label": "sec sec-sand · span · خدمة العملاء"
+    },
+    {
+      "name": "shades_text_24",
+      "kind": "t",
+      "default": "من الأربعاء إلى السبت، من 9 صباحًا إلى 5 مساءً",
+      "label": "sec sec-sand · b · من الأربعاء إلى السبت، من 9 صباحًا إلى 5 مساء"
+    },
+    {
+      "name": "shades_text_25",
+      "kind": "t",
+      "default": "اعرض مسار الوصول",
+      "label": "sec sec-sand · span · اعرض مسار الوصول"
+    },
+    {
+      "name": "shades_text_26",
+      "kind": "t",
+      "default": "تواصل معنا",
+      "label": "sec sec-sand · span · تواصل معنا"
+    },
+    {
+      "name": "shades_text_27",
+      "kind": "t",
+      "default": "شيدز بيتش",
+      "label": "sec sec-sand · b · شيدز بيتش"
+    },
+    {
+      "name": "shades_text_28",
+      "kind": "t",
+      "default": "درة العروس، جدة، المملكة العربية السعودية",
+      "label": "sec sec-sand · div · درة العروس، جدة، المملكة العربية السعودية"
+    },
+    {
+      "name": "shades_text_29",
+      "kind": "t",
+      "default": "عطلة نهاية الأسبوع",
+      "label": "cta · h2 · عطلة نهاية الأسبوع"
+    },
+    {
+      "name": "shades_text_30",
+      "kind": "t",
+      "default": "تبدأ هنا.",
+      "label": "cta · h2 · تبدأ هنا."
+    },
+    {
+      "name": "shades_text_31",
+      "kind": "t",
+      "default": "احجز زيارة ليوم واحد",
+      "label": "cta · span · احجز زيارة ليوم واحد"
+    },
+    {
+      "name": "shades_text_32",
+      "kind": "t",
+      "default": "استكشف العضويات",
+      "label": "cta · span · استكشف العضويات"
+    },
+    {
+      "name": "shades_image_1",
+      "kind": "i",
+      "default": "{{asset}}/img/about-wide-1200.webp",
+      "label": "Image · الممشى المؤدي إلى المطعم في شيدز بيتش"
+    },
+    {
+      "name": "shades_image_2",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06503-1200.webp",
+      "label": "Image · على شواطئ درة العروس"
+    },
+    {
+      "name": "shades_image_3",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06471-1200.webp",
+      "label": "Image · أول نادٍ شاطئي في المملكة العربية السعودية"
+    },
+    {
+      "name": "shades_image_4",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06440-1200.webp",
+      "label": "Image · عضويات وزيارات يومية وفق ضوابط محدّدة"
+    },
+    {
+      "name": "shades_image_5",
+      "kind": "i",
+      "default": "{{asset}}/img/t-2300-1200.webp",
+      "label": "Image · فعاليات على مدار العام"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "https://www.google.com/maps/search/?api=1&query=Shades+Beach+Durrat+Al+Arous",
+      "label": "Link · {{t:shades_text_25}}"
+    },
+    {
+      "name": "shades_link_2",
+      "kind": "u",
+      "default": "{{route:ar:contact}}",
+      "label": "Link · {{t:shades_text_26}}"
+    },
+    {
+      "name": "shades_image_6",
+      "kind": "i",
+      "default": "{{asset}}/img/DSC06543-1200.webp",
+      "label": "Image · المدخل عند الغسق"
+    },
+    {
+      "name": "shades_image_7",
+      "kind": "i",
+      "default": "{{asset}}/img/hero-day-1200.webp",
+      "label": "Image · Page image"
+    },
+    {
+      "name": "shades_link_3",
+      "kind": "u",
+      "default": "{{route:ar:visit}}",
+      "label": "Link · {{t:shades_text_31}}"
+    },
+    {
+      "name": "shades_link_4",
+      "kind": "u",
+      "default": "{{route:ar:memberships}}",
+      "label": "Link · {{t:shades_text_32}}"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "route": "404",
+  "lang": "ar",
+  "template": "404",
+  "page_type": "",
+  "title": "الصفحة غير موجودة | شيدز بيتش",
+  "description": "شيدز بيتش نادٍ شاطئي راقٍ في درة العروس بالقرب من جدة. اكتشف التذاكر اليومية والفندق والشاليهات والتخييم الفاخر وباقات العضوية.",
+  "body_class": [],
+  "html_class": [],
+  "fields": [
+    {
+      "name": "shades_text_1",
+      "kind": "t",
+      "default": "ضللت الطريق؟",
+      "label": "sec wheel-sec · h2 · ضللت الطريق؟"
+    },
+    {
+      "name": "shades_text_2",
+      "kind": "t",
+      "default": "لم نجد الصفحة التي تبحث عنها، لكن الشاطئ ما زال في انتظارك.",
+      "label": "sec wheel-sec · p · لم نجد الصفحة التي تبحث عنها، لكن الشاطئ ما ز"
+    },
+    {
+      "name": "shades_text_3",
+      "kind": "t",
+      "default": "الرئيسية",
+      "label": "sec wheel-sec · span · الرئيسية"
+    },
+    {
+      "name": "shades_text_4",
+      "kind": "t",
+      "default": "احجز الآن",
+      "label": "sec wheel-sec · span · احجز الآن"
+    },
+    {
+      "name": "shades_link_1",
+      "kind": "u",
+      "default": "{{route:ar:}}",
+      "label": "Link · {{t:shades_text_3}}"
+    }
+  ]
+}
