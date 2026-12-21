@@ -52,12 +52,12 @@ function shades_render_page($route=null){
 add_filter('nav_menu_submenu_css_class',function($classes){$classes[]='sub';return $classes;});
 add_filter('nav_menu_css_class',function($classes){if(in_array('menu-item-has-children',$classes,true))$classes[]='has-sub';return $classes;});
 add_action('wp_enqueue_scripts',function(){
- $url=get_template_directory_uri();wp_enqueue_style('shades-design',$url.'/assets/css/shades.css',[],'6.6');wp_enqueue_style('shades-wordpress',$url.'/assets/css/wordpress.css',['shades-design'],'1.0');
+ $url=get_template_directory_uri();$version=wp_get_theme(get_template())->get('Version');wp_enqueue_style('shades-design',$url.'/assets/css/shades.css',[],$version);wp_enqueue_style('shades-wordpress',$url.'/assets/css/wordpress.css',['shades-design'],$version);
  wp_enqueue_style('shades-google-fonts','https://fonts.googleapis.com/css2?family=Pacifico&family=Readex+Pro:wght@500&display=swap',[],null);
- wp_enqueue_script('shades-api',$url.'/assets/js/api.js',[],'6.6',true);
- wp_enqueue_script('shades-wp-bridge',$url.'/assets/js/wordpress-bridge.js',array_merge(['shades-api'],class_exists('Shades_Booking_Connector')?['shades-booking-connector','shades-visit-calendar']:[]),'1.0',true);
+ wp_enqueue_script('shades-api',$url.'/assets/js/api.js',[],$version,true);
+ wp_enqueue_script('shades-wp-bridge',$url.'/assets/js/wordpress-bridge.js',array_merge(['shades-api'],class_exists('Shades_Booking_Connector')?['shades-booking-connector','shades-visit-calendar']:[]),$version,true);
  wp_localize_script('shades-wp-bridge','ShadesThemeBooking',['enabled'=>(bool)shades_option('shades_booking_enabled',false),'assets'=>$url.'/assets/']);
- $prev='shades-wp-bridge';foreach(['shades','flows','dial','quickbook','home-fx','my'] as $name){if($name==='home-fx'&&!is_front_page())continue;wp_enqueue_script('shades-'.$name,$url.'/assets/js/'.$name.'.js',[$prev],'6.6',true);$prev='shades-'.$name;}
+ $prev='shades-wp-bridge';foreach(['shades','flows','dial','quickbook','home-fx','my'] as $name){if($name==='home-fx'&&!is_front_page())continue;wp_enqueue_script('shades-'.$name,$url.'/assets/js/'.$name.'.js',[$prev],$version,true);$prev='shades-'.$name;}
 });
 require_once __DIR__.'/includes/fields.php';
 require_once __DIR__.'/includes/import.php';
