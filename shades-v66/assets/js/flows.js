@@ -64,6 +64,7 @@
   function waLink(text) { return 'https://api.whatsapp.com/send/?phone=' + D.site.contact.whatsapp + '&text=' + encodeURIComponent(text); }
   /* the last line of a finished request: what really happened, by mode */
   function sentNote() {
+    if (API.mode === 'wordpress') return isAr ? 'أُرسل طلبك إلى نظام الحجز وهو بانتظار المراجعة. لم يُخصم أي مبلغ.' : 'Your request was sent to the booking service and is awaiting review. Nothing has been charged.';
     if (API.mode === 'live') return isAr ? 'لم يُخصم أي مبلغ. إذا لم تجد رسالة شيدز في صندوق الوارد، فتحقّق من مجلد البريد غير المرغوب فيه.' : 'Nothing has been charged. If the email from Shades does not arrive, check your spam folder.';
     if (API.mode === 'test') return isAr ? 'عنوان تجريبي: لم يُرسل هذا الطلب إلى شيدز.' : 'Test address: this request was not sent to Shades.';
     if (API.mode === 'local') return isAr ? 'نسخة اختبار: بقي هذا الطلب على هذا الجهاز ولم يصل إلى شيدز.' : 'Test copy: this request stayed on this computer and did not reach Shades.';

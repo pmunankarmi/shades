@@ -40,3 +40,7 @@ The theme uses [pmunankarmi/shades](https://github.com/pmunankarmi/shades) and t
 ## V7.0 design update (theme 1.1.0)
 
 Includes the expanded English/Arabic hotel page, brand sun-pattern image reveals and removal of the expired Jazz Night event. Existing fields retain their names and saved edits. New hotel content uses new fields and template defaults; no re-import is needed. The installed theme folder remains `shades-v66` for update continuity. Booking service settings and connector behavior are preserved.
+
+### Confirmation correction (1.1.1)
+
+WordPress service confirmations now say that the request was sent and is awaiting review, with no charge collected. They no longer fall through to the original prototype message. This applies to English and Arabic visit/stay confirmations after a successful service response. Other transport modes retain their original messages.
