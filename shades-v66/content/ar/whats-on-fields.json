@@ -21,96 +21,6 @@
       "label": "hero hero-short acc-events · span · في شيدز؟"
     },
     {
-      "name": "shades_text_3",
-      "kind": "t",
-      "default": "18",
-      "label": "upcoming · b · 18"
-    },
-    {
-      "name": "shades_text_4",
-      "kind": "t",
-      "default": "ديسمبر",
-      "label": "upcoming · span · ديسمبر"
-    },
-    {
-      "name": "shades_text_5",
-      "kind": "t",
-      "default": "ليلة الجاز",
-      "label": "upcoming · h2 · ليلة الجاز"
-    },
-    {
-      "name": "shades_text_6",
-      "kind": "t",
-      "default": "الجمعة 18 ديسمبر",
-      "label": "upcoming · b · الجمعة 18 ديسمبر"
-    },
-    {
-      "name": "shades_text_7",
-      "kind": "t",
-      "default": "لم يتحدّد وقت البدء بعد",
-      "label": "upcoming · span · لم يتحدّد وقت البدء بعد"
-    },
-    {
-      "name": "shades_text_8",
-      "kind": "t",
-      "default": "أمسية على البحر مع عزف حيّ لموسيقى الجاز.",
-      "label": "upcoming · p · أمسية على البحر مع عزف حيّ لموسيقى الجاز."
-    },
-    {
-      "name": "shades_text_9",
-      "kind": "t",
-      "default": "السيدات",
-      "label": "upcoming · span · السيدات"
-    },
-    {
-      "name": "shades_text_10",
-      "kind": "t",
-      "default": "150 ر.س",
-      "label": "upcoming · b · 150 ر.س"
-    },
-    {
-      "name": "shades_text_11",
-      "kind": "t",
-      "default": "الرجال",
-      "label": "upcoming · span · الرجال"
-    },
-    {
-      "name": "shades_text_12",
-      "kind": "t",
-      "default": "200 ر.س",
-      "label": "upcoming · b · 200 ر.س"
-    },
-    {
-      "name": "shades_text_13",
-      "kind": "t",
-      "default": "لشخصين",
-      "label": "upcoming · span · لشخصين"
-    },
-    {
-      "name": "shades_text_14",
-      "kind": "t",
-      "default": "250 ر.س",
-      "label": "upcoming · b · 250 ر.س"
-    },
-    {
-      "name": "shades_text_15",
-      "kind": "t",
-      "default": "السعر للفرد أو لشخصين، ويشمل ضريبة القيمة المضافة.",
-      "label": "upcoming · p · السعر للفرد أو لشخصين، ويشمل ضريبة القيمة الم"
-    },
-    {
-      "name": "shades_text_16",
-      "kind": "t",
-      "default": "احجز تذكرتك لليلة الجاز",
-      "label": "upcoming · span · احجز تذكرتك لليلة الجاز"
-    },
-    {
-      "name": "shades_text_17",
-      "kind": "t",
-      "default": "التفاصيل",
-      "label": "upcoming · span · التفاصيل"
-    },
-    {
       "name": "shades_text_18",
       "kind": "t",
       "default": "لا توجد فعاليات هذا الأسبوع",
@@ -147,40 +57,16 @@
       "label": "Image · عزف موسيقي حيّ ليلًا في شيدز بيتش"
     },
     {
-      "name": "shades_link_1",
-      "kind": "u",
-      "default": "{{route:ar:whats-on/jazz-night}}",
-      "label": "Link · {{t:shades_text_3}} {{t:shades_text_4}}"
-    },
-    {
-      "name": "shades_image_2",
-      "kind": "i",
-      "default": "{{asset}}/img/ev-music-1200.webp",
-      "label": "Image · Page image"
-    },
-    {
-      "name": "shades_link_2",
-      "kind": "u",
-      "default": "{{route:ar:visit}}?date=2026-12-18&slot=JazzNight",
-      "label": "Link · {{t:shades_text_16}}"
-    },
-    {
-      "name": "shades_link_3",
-      "kind": "u",
-      "default": "{{route:ar:whats-on/jazz-night}}",
-      "label": "Link · {{t:shades_text_17}}"
-    },
-    {
       "name": "shades_link_4",
       "kind": "u",
       "default": "{{route:ar:visit}}",
-      "label": "Link · {{t:shades_text_20}}"
+      "label": "Link · {{t:shades_text_5}}"
     },
     {
       "name": "shades_link_5",
       "kind": "u",
       "default": "https://www.instagram.com/shadesbeach/",
-      "label": "Link · {{t:shades_text_22}}"
+      "label": "Link · {{t:shades_text_7}}"
     }
   ]
 }

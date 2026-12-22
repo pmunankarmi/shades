@@ -879,17 +879,80 @@ html.gf .efeat-txt h2{font-family:var(--font-script);font-weight:400}
 .hero .hero-copy .lead{color:#fff}
 .card .prose+.kv{margin-top:14px}
 
+/* ---------- hotel page: Shades' own hotel text, one idea per section (22 Dec 2026) ---------- */
+.ht-hero .hero-ctas{margin-top:22px}
+.ht-hero .hero-copy{max-width:min(100%,1040px)}
+.ht-hero.hero-sub h1.display,html.gf .ht-hero.hero-sub h1.display{font-size:clamp(1.9rem,3.7vw,3.5rem);line-height:1.25;margin:8px 0 6px}
+html[lang=ar] .ht-hero h1.display{line-height:1.45}
+/* opening lines: side by side on the brand's sun-and-waves pattern, not a tall centred stack (his note, 22 Dec) */
+.ht-intro{position:relative;isolation:isolate;overflow:hidden;background:var(--teal-soft);padding-block:clamp(40px,6vw,76px)}
+.ht-intro::before{content:"";position:absolute;inset:0;z-index:-1;background:url(../brand/pattern-waves.svg) 0 0/230px auto;opacity:.22}
+.ht-intro-g{display:grid;gap:16px;justify-items:center;text-align:center}
+.ht-say+.ht-say::before{content:"";display:block;width:44px;height:2px;background:var(--teal-6);margin:2px auto 18px}
+.ht-say{font-family:var(--font-display);font-size:clamp(1rem,1.4vw,1.25rem);line-height:1.6;color:var(--ink);max-width:46ch;text-wrap:balance}
+/* balanced (his note): two equal halves either side of a centred line, both sentences leaning towards it, same colour, same number of lines */
+@media (min-width:990px){
+  .ht-intro-g{grid-template-columns:1fr 1fr;gap:0;align-items:center}
+  .ht-say{max-width:31em;padding-block:6px}
+  .ht-say:first-child{justify-self:end;text-align:end;padding-inline-end:clamp(22px,3vw,44px)}
+  .ht-say+.ht-say{justify-self:start;text-align:start;padding-inline-start:clamp(22px,3vw,44px);border-inline-start:2px solid var(--teal-6)}
+  .ht-say+.ht-say::before{display:none}
+}
+.ht-h2{font-size:clamp(1.9rem,3.6vw,3.1rem);margin-bottom:18px}
+.ht-copy p,.ht-offers p,.ht-philo p,.ht-contact p{color:var(--ink-2);font-size:1.05rem;line-height:1.6;max-width:56ch;text-wrap:pretty}
+.ht-copy p+p,.ht-offers p+p,.ht-philo p+p{margin-top:14px}
+.ht-first{font-size:clamp(1.12rem,1.5vw,1.3rem)!important;color:var(--ink)!important;font-weight:500}
+.ht-copy .btn-row,.ht-offers .btn-row,.ht-contact .btn-row{margin-top:24px}
+.ht-sign{font-size:clamp(1.6rem,2.8vw,2.4rem);margin-top:26px;color:var(--teal-ink);text-wrap:balance}
+.ht-split{display:grid;gap:18px;margin-bottom:clamp(26px,4vw,44px)}
+@media (min-width:900px){.ht-split{grid-template-columns:1fr 1fr;gap:64px;align-items:end}}
+.ht-chapters .exp-sec:first-child{border-top:0}
+.ht-ch .etxt .btn-row{margin-top:8px}
+.sec-dark .ht-copy p{color:rgba(255,255,255,.8)}
+.sec-dark .ht-first{color:#fff!important}
+.ht-events .feature .fimg{aspect-ratio:5/4}
+.ht-offers{position:relative;background:var(--teal-soft);text-align:center;isolation:isolate;overflow:hidden}
+.ht-offers::before{content:"";position:absolute;inset:0;background:url(../brand/pattern-rings-turquoise.svg) 50% 50%/150px auto;opacity:.14;z-index:-1}
+.ht-offers p{margin-inline:auto}
+.ht-offers .btn-row{justify-content:center}
+.ht-book{position:relative;color:#fff;isolation:isolate;overflow:hidden;padding-block:clamp(64px,9vw,120px);background:var(--deep)}
+.ht-book>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.ht-book::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(34,32,31,.55),rgba(34,32,31,.35) 60%,rgba(34,32,31,.6));z-index:-1}
+.ht-book-head{text-align:center;max-width:760px;margin:0 auto clamp(26px,4vw,40px)}
+.ht-book-head h2{font-size:clamp(2.1rem,5vw,4.2rem);margin-bottom:16px}
+.ht-book-head p{color:rgba(255,255,255,.9);font-size:clamp(1.02rem,1.4vw,1.2rem);line-height:1.55}
+.ht-book .hero-panel{max-width:980px;margin-inline:auto}
+.ht-philo{text-align:center}
+.ht-philo p{margin-inline:auto}
+html[lang=ar] .ht-say{line-height:1.7}
+html[lang=ar] .ht-copy p,html[lang=ar] .ht-offers p,html[lang=ar] .ht-philo p,html[lang=ar] .ht-contact p,html[lang=ar] .ht-book-head p{line-height:1.8}
+
 /* =====================================================================
    Home page: the shutter and the motion around it.
    Everything below waits for .fx, which the script sets on <html>, so the
    page stays whole without it.
    ===================================================================== */
 
-/* ---------- the shutter ---------- */
+/* ---------- the reveal: the brand's sun symbol opens the picture (22 Dec 2026, replaces the slat lines) ----------
+   Four mask layers, top to bottom: a fill that closes the gaps at the end, a soft front sweeping from the reading
+   side, the sun symbol on a grid, and a circle on the same grid that grows so each sun opens from its centre.
+   (fill) + (front x sun x circle). Driven by --fx-s (front), --fx-r (suns) and --fx-f (fill), all 0 to 1.
+   One continuous motion (his note, 22 Dec: no stop between the suns and the fill): the keyframes are sampled
+   from overlapping curves and played linearly, so nothing eases to a halt mid-way. Same curves in ctaFrame(). */
+@property --fx-s{syntax:'<number>';inherits:true;initial-value:0}
+@property --fx-r{syntax:'<number>';inherits:true;initial-value:0}
+@property --fx-f{syntax:'<number>';inherits:true;initial-value:0}
 .fx-slats{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
-.fx-slats i{position:absolute;top:0;bottom:0;display:block;background-repeat:no-repeat;will-change:clip-path}
-.fx-slats b{position:absolute;inset:0;display:block;background:linear-gradient(90deg,rgba(34,32,31,.42),rgba(34,32,31,0) 62%)}
-[dir=rtl] .fx-slats b{background:linear-gradient(270deg,rgba(34,32,31,.42),rgba(34,32,31,0) 62%)}
+.fx-slats i{position:absolute;top:0;bottom:0;display:block;background-repeat:no-repeat;animation:fxSun 1s linear both}
+.fx-slats i,.fx .cta:not(.is-open) img{--fx-dir:90deg;
+  -webkit-mask-image:linear-gradient(rgba(0,0,0,var(--fx-f)),rgba(0,0,0,var(--fx-f))),linear-gradient(var(--fx-dir),#000 calc(var(--fx-s)*135% - 35%),transparent calc(var(--fx-s)*135%)),url(../brand/symbol-white.svg),radial-gradient(circle closest-side,#000 calc(var(--fx-r)*100%),transparent calc(var(--fx-r)*100% + 1.5px));
+  mask-image:linear-gradient(rgba(0,0,0,var(--fx-f)),rgba(0,0,0,var(--fx-f))),linear-gradient(var(--fx-dir),#000 calc(var(--fx-s)*135% - 35%),transparent calc(var(--fx-s)*135%)),url(../brand/symbol-white.svg),radial-gradient(circle closest-side,#000 calc(var(--fx-r)*100%),transparent calc(var(--fx-r)*100% + 1.5px));
+  -webkit-mask-size:100% 100%,100% 100%,var(--fx-cell) var(--fx-cell),var(--fx-cell) var(--fx-cell);mask-size:100% 100%,100% 100%,var(--fx-cell) var(--fx-cell),var(--fx-cell) var(--fx-cell);
+  -webkit-mask-repeat:no-repeat,no-repeat,repeat,repeat;mask-repeat:no-repeat,no-repeat,repeat,repeat;
+  -webkit-mask-position:0 0,0 0,50% 50%,50% 50%;mask-position:0 0,0 0,50% 50%,50% 50%;
+  -webkit-mask-composite:source-over,source-in,source-in;mask-composite:add,intersect,intersect}
+[dir=rtl] .fx-slats i,[dir=rtl] .fx .cta:not(.is-open) img{--fx-dir:270deg}
+@keyframes fxSun{0%{--fx-s:0.000;--fx-r:0.000;--fx-f:0.000}3.33%{--fx-s:0.129;--fx-r:0.102;--fx-f:0.000}6.67%{--fx-s:0.249;--fx-r:0.199;--fx-f:0.000}10%{--fx-s:0.360;--fx-r:0.291;--fx-f:0.000}13.33%{--fx-s:0.462;--fx-r:0.378;--fx-f:0.000}16.67%{--fx-s:0.556;--fx-r:0.459;--fx-f:0.000}20%{--fx-s:0.640;--fx-r:0.535;--fx-f:0.000}23.33%{--fx-s:0.716;--fx-r:0.605;--fx-f:0.000}26.67%{--fx-s:0.782;--fx-r:0.671;--fx-f:0.000}30%{--fx-s:0.840;--fx-r:0.731;--fx-f:0.000}33.33%{--fx-s:0.889;--fx-r:0.785;--fx-f:0.007}36.67%{--fx-s:0.929;--fx-r:0.835;--fx-f:0.025}40%{--fx-s:0.960;--fx-r:0.879;--fx-f:0.055}43.33%{--fx-s:0.982;--fx-r:0.917;--fx-f:0.095}46.67%{--fx-s:0.996;--fx-r:0.951;--fx-f:0.143}50%{--fx-s:1.000;--fx-r:0.979;--fx-f:0.198}53.33%{--fx-s:1.000;--fx-r:1.002;--fx-f:0.259}56.67%{--fx-s:1.000;--fx-r:1.019;--fx-f:0.325}60%{--fx-s:1.000;--fx-r:1.031;--fx-f:0.394}63.33%{--fx-s:1.000;--fx-r:1.038;--fx-f:0.464}66.67%{--fx-s:1.000;--fx-r:1.040;--fx-f:0.536}70%{--fx-s:1.000;--fx-r:1.040;--fx-f:0.606}73.33%{--fx-s:1.000;--fx-r:1.040;--fx-f:0.675}76.67%{--fx-s:1.000;--fx-r:1.040;--fx-f:0.741}80%{--fx-s:1.000;--fx-r:1.040;--fx-f:0.802}83.33%{--fx-s:1.000;--fx-r:1.040;--fx-f:0.857}86.67%{--fx-s:1.000;--fx-r:1.040;--fx-f:0.905}90%{--fx-s:1.000;--fx-r:1.040;--fx-f:0.945}93.33%{--fx-s:1.000;--fx-r:1.040;--fx-f:0.975}96.67%{--fx-s:1.000;--fx-r:1.040;--fx-f:0.993}100%{--fx-s:1.000;--fx-r:1.040;--fx-f:1.000}}
 .no-fade img{transition:none!important}
 
 /* ---------- hero: stays put while the next section slides over it ---------- */
@@ -1006,10 +1069,9 @@ body.in-hero .wa-fab{opacity:0;pointer-events:none;transform:translateY(12px)}
 .fx #gallery .mosaic .mi:nth-child(odd){transform:translate3d(0,calc(var(--g,0)*-16px),0)}
 .fx #gallery .mosaic .mi:nth-child(even){transform:translate3d(0,calc(var(--g,0)*16px),0)}
 
-/* ---------- the last picture: shutters open with the scroll ---------- */
-.fx .cta{--open:0;--slat:clamp(56px,8vw,120px);min-height:72svh}
+/* ---------- the last picture: the suns open with the scroll (masks above, values set by home-fx.js) ---------- */
+.fx .cta{--open:0;--fx-cell:clamp(96px,10vw,170px);min-height:72svh}
 .fx .cta img{transform:scale(calc(1.16 - var(--open)*.16));will-change:transform}
-.fx .cta:not(.is-open) img{-webkit-mask-image:repeating-linear-gradient(90deg,#000 0,#000 calc(var(--open)*var(--slat)),transparent calc(var(--open)*var(--slat)),transparent var(--slat));mask-image:repeating-linear-gradient(90deg,#000 0,#000 calc(var(--open)*var(--slat)),transparent calc(var(--open)*var(--slat)),transparent var(--slat))}
 
 /* ---------- footer: the email can wrap, so a tablet never scrolls sideways ---------- */
 .ft-col{min-width:0}

@@ -1,7 +1,7 @@
 /* Shades Beach, direction A: home page motion.
    The idea is in the name: pictures open like a beach shutter. The hero plays through Day, Stay and Member
    until a guest touches it, the day section's sky runs from morning to night as you scroll, the sun turning into the moon, and the page ends with
-   the shutters opening on the last picture. One rAF loop, native scroll, no library. */
+   the brand's suns opening the last picture. One rAF loop, native scroll, no library. */
 (function () {
   'use strict';
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -13,34 +13,32 @@
   var fine = window.matchMedia('(hover:hover) and (pointer:fine)');
   document.documentElement.classList.add('fx');
 
-  /* ---- the shutter: slats of the next picture open across the box, then the real image takes over ---- */
+  /* ---- the reveal: the next picture opens through the brand's sun symbol (his call, 22 Dec 2026: the
+     guideline's pattern, not lines). One layer holds the picture, laid exactly over the box; a soft front
+     sweeps across from the reading side, the suns grow open behind it, then the gaps fill and the real image
+     takes over. The masks are in home-fx.css; n only sets how many suns fit across. ---- */
   function shutter(box, im, n, done, o) {
     o = o || {};
     if (box._wipe) box._wipe();
     if (!im.complete || !im.naturalWidth) { done(); return; }
     var W = box.clientWidth, H = box.clientHeight, s = Math.max(W / im.naturalWidth, H / im.naturalHeight);
     var bw = im.naturalWidth * s, bh = im.naturalHeight * s, ox = (W - bw) / 2, oy = (H - bh) / 2;
-    var D = o.dur || 720, S = o.step || 38, url = im.currentSrc || im.src, w = W / n;
+    var T = (o.dur || 720) + n * (o.step || 38) + 380, url = im.currentSrc || im.src, ended = false;
+    var cell = Math.max(78, Math.round(W / Math.max(3, Math.round(n * 0.62))));
     var wrap = document.createElement('div'); wrap.className = 'fx-slats'; wrap.setAttribute('aria-hidden', 'true');
-    var from = rtl ? 'inset(0 0 0 100%)' : 'inset(0 100% 0 0)', ended = false;
-    for (var i = 0; i < n; i++) {
-      var a = Math.floor(i * w), b = Math.min(W, Math.ceil((i + 1) * w)), delay = (rtl ? n - 1 - i : i) * S;
-      var el = document.createElement('i');
-      el.style.cssText = 'left:' + a + 'px;width:' + (b - a) + 'px;background-image:url("' + url + '");background-size:' + bw + 'px ' + bh + 'px;background-position:' + (ox - a) + 'px ' + oy + 'px';
-      var edge = document.createElement('b'); el.appendChild(edge);
-      el.animate([{ clipPath: from }, { clipPath: 'inset(0 0 0 0)' }], { duration: D, delay: delay, easing: 'cubic-bezier(.65,0,.2,1)', fill: 'both' });
-      edge.animate([{ opacity: 1 }, { opacity: 0 }], { duration: D, delay: delay + D * 0.35, easing: 'ease-out', fill: 'both' });
-      wrap.appendChild(el);
-    }
+    var el = document.createElement('i');
+    el.style.cssText = 'left:0;width:' + W + 'px;--fx-cell:' + cell + 'px;background-image:url("' + url + '");background-size:' + bw + 'px ' + bh + 'px;background-position:' + ox + 'px ' + oy + 'px;animation-duration:' + T + 'ms';
+    wrap.appendChild(el);
     box.appendChild(wrap);
     function finish() {
       if (ended) return; ended = true; box._wipe = null;
       done();
-      /* one frame later, so the real image has painted under the slats */
+      /* one frame later, so the real image has painted under the layer */
       requestAnimationFrame(function () { wrap.remove(); });
     }
     box._wipe = finish;
-    setTimeout(finish, D + n * S + 60);
+    el.addEventListener('animationend', finish);
+    setTimeout(finish, T + 80);
   }
   function setOn(box, list, im) {
     box.classList.add('no-fade');
@@ -322,6 +320,12 @@
     var r = cta.getBoundingClientRect(); if (r.bottom < 0 || r.top > vh) return;
     var open = smooth(clamp((vh - r.top - 60) / (Math.min(r.height, vh) * 0.86), 0, 1));
     cta.style.setProperty('--open', open.toFixed(3));
+    /* the same suns open the last picture, driven by the scroll: front, then suns, then the gaps */
+    /* same overlapping curves as the fxSun keyframes: suns from the first moment, no stop before the fill */
+    var out = function (x) { return 1 - (1 - x) * (1 - x); };
+    cta.style.setProperty('--fx-s', out(clamp(open / 0.5, 0, 1)).toFixed(3));
+    cta.style.setProperty('--fx-r', (out(clamp(open / 0.66, 0, 1)) * 1.04).toFixed(3));
+    cta.style.setProperty('--fx-f', smooth(clamp((open - 0.30) / 0.70, 0, 1)).toFixed(3));
     cta.classList.toggle('is-open', open > 0.995);
   }
 

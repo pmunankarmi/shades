@@ -25,6 +25,7 @@ jobs:
         run: |
           php tests/theme-updater-test.php
           node tests/bridge-test.cjs
+          python3 tests/layout-test.py
       - name: Validate installable package
         run: python3 scripts/build-release.py
   release:

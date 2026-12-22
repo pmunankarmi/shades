@@ -1,7 +1,7 @@
 {
   "lang": "en",
   "dir": "ltr",
-  "buildDate": "2026-12-17",
+  "buildDate": "2026-12-22",
   "site": {
     "contact": {
       "phone": "+966549028080",
@@ -774,42 +774,7 @@
       }
     }
   },
-  "events": [
-    {
-      "id": "jazz-night",
-      "category": "music",
-      "date": "2026-12-18",
-      "time": null,
-      "title": {
-        "en": "Jazz Night",
-        "ar": "ليلة الجاز"
-      },
-      "blurb": {
-        "en": "An evening of live jazz by the sea.",
-        "ar": "أمسية على البحر مع عزف حيّ لموسيقى الجاز."
-      },
-      "location": {
-        "en": "Shades Beach, Durrat Al Arous",
-        "ar": "شيدز بيتش، درة العروس"
-      },
-      "image": "ev-music",
-      "slot": "JazzNight",
-      "checked": "2026-12-16",
-      "units": {
-        "couples": 217.39,
-        "ladies": 130.43,
-        "gentlemen": 173.91,
-        "youngAdults": 0,
-        "kids": 52.17,
-        "householdAssistants": 52.17
-      },
-      "book": {
-        "en": "Book Jazz Night",
-        "ar": "احجز تذكرتك لليلة الجاز"
-      },
-      "dow": 4
-    }
-  ],
+  "events": [],
   "eventCategories": [
     {
       "id": "music",

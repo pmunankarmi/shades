@@ -1,6 +1,6 @@
-# Shades V6.6 WordPress theme
+# Shades V7.0 WordPress theme
 
-Converted from the supplied Shades Beach Website V6.6 ZIP. English and Arabic page templates retain the original CSS, images, animation, responsive layouts and booking journey.
+Converted from the supplied Shades Beach Website V7.0 ZIP. English and Arabic page templates retain the original CSS, images, animation, responsive layouts and booking journey.
 
 ## Dependencies and installation
 
@@ -36,3 +36,7 @@ The theme includes a real 1200 × 900 WordPress theme screenshot. Source assets 
 ## GitHub theme updates
 
 The theme uses [pmunankarmi/shades](https://github.com/pmunankarmi/shades) and the standard WordPress theme update screens. There is no extra updater page or button. Each successful push to the repository's `main` branch publishes a versioned `shades-v66.zip`; use that release asset when installing. Administrator visits refresh this theme's update entry at most once per 15 minutes, alongside normal WordPress update checks. The updater never changes the booking destination or reruns the content import. Install the updater-enabled theme once on older sites to enable future native updates.
+
+## V7.0 design update (theme 1.1.0)
+
+Includes the expanded English/Arabic hotel page, brand sun-pattern image reveals and removal of the expired Jazz Night event. Existing fields retain their names and saved edits. New hotel content uses new fields and template defaults; no re-import is needed. The installed theme folder remains `shades-v66` for update continuity. Booking service settings and connector behavior are preserved.

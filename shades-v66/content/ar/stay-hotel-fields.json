@@ -12,139 +12,637 @@
       "name": "shades_text_1",
       "kind": "t",
       "default": "الإقامة · الفندق",
-      "label": "hero hero-sub acc-stay · p · الإقامة · الفندق"
+      "label": "hero hero-sub acc-stay ht-hero · p · الإقامة · الفندق"
     },
     {
-      "name": "shades_text_2",
+      "name": "shades_text_23",
       "kind": "t",
-      "default": "ابدأ صباحك",
-      "label": "hero hero-sub acc-stay · span · ابدأ صباحك"
+      "default": "إقامتك. استرخائك. يعني شيدز",
+      "label": "hero hero-sub acc-stay ht-hero · span · إقامتك. استرخائك. يعني شيدز"
     },
     {
-      "name": "shades_text_3",
+      "name": "shades_text_24",
       "kind": "t",
-      "default": "في شيدز.",
-      "label": "hero hero-sub acc-stay · span · في شيدز."
+      "default": "احجز إقامتك",
+      "label": "hero hero-sub acc-stay ht-hero · span · احجز إقامتك"
+    },
+    {
+      "name": "shades_text_25",
+      "kind": "t",
+      "default": "اكتشف شيدز",
+      "label": "hero hero-sub acc-stay ht-hero · span · اكتشف شيدز"
+    },
+    {
+      "name": "shades_text_26",
+      "kind": "t",
+      "default": "استيقظ بجوار البحر، واستمتع بأشعة الشمس، واكتشف مكانًا يجعل لكل لحظة طابعًا خاصًا.",
+      "label": "ht-intro · p · استيقظ بجوار البحر، واستمتع بأشعة الشمس، واكت"
+    },
+    {
+      "name": "shades_text_27",
+      "kind": "t",
+      "default": "أهلًا بك في فندق شيدز، حيث تلتقي الحياة على الشاطئ بدفء الضيافة والراحة والتجارب التي تبقى في الذاكرة.",
+      "label": "ht-intro · p · أهلًا بك في فندق شيدز، حيث تلتقي الحياة على ا"
+    },
+    {
+      "name": "shades_text_28",
+      "kind": "t",
+      "default": "مرحبًا بك في فندق شيدز",
+      "label": "sec-tight · p · مرحبًا بك في فندق شيدز"
+    },
+    {
+      "name": "shades_text_29",
+      "kind": "t",
+      "default": "أكثر من إقامة… تجربة تُلامس المشاعر.",
+      "label": "sec-tight · h2 · أكثر من إقامة… تجربة تُلامس المشاعر."
+    },
+    {
+      "name": "shades_text_30",
+      "kind": "t",
+      "default": "للحياة بجوار البحر سحرها الخاص.",
+      "label": "sec-tight · p · للحياة بجوار البحر سحرها الخاص."
+    },
+    {
+      "name": "shades_text_31",
+      "kind": "t",
+      "default": "في فندق شيدز، نجمع بين جمال الحياة الساحلية والمساحات المصممة بعناية والضيافة الأصيلة، لنمنحك تجربة تشعر بأنها صُممت من أجلك.",
+      "label": "sec-tight · p · في فندق شيدز، نجمع بين جمال الحياة الساحلية و"
+    },
+    {
+      "name": "shades_text_32",
+      "kind": "t",
+      "default": "سواء كنت تخطط لقضاء عطلة نهاية الأسبوع، أو للاستمتاع بأوقات مميزة مع أحبائك، أو تبحث عن تغيير الأجواء، فإن شيدز هو ملاذك للاسترخاء والتواصل وصنع ذكريات لا تُنسى.",
+      "label": "sec-tight · p · سواء كنت تخطط لقضاء عطلة نهاية الأسبوع، أو لل"
+    },
+    {
+      "name": "shades_text_33",
+      "kind": "t",
+      "default": "من لحظة وصولك، ستشعر بدفء الترحيب والراحة وكأنك في المكان الذي تنتمي إليه.",
+      "label": "sec-tight · p · من لحظة وصولك، ستشعر بدفء الترحيب والراحة وكأ"
+    },
+    {
+      "name": "shades_text_34",
+      "kind": "t",
+      "default": "من نحن",
+      "label": "sec sec-paper · p · من نحن"
+    },
+    {
+      "name": "shades_text_35",
+      "kind": "t",
+      "default": "فصل جديد على ضفاف البحر",
+      "label": "sec sec-paper · h2 · فصل جديد على ضفاف البحر"
+    },
+    {
+      "name": "shades_text_36",
+      "kind": "t",
+      "default": "بعد النجاح الكبير لشاطئ شيدز، توسعنا لنقدم لكم فندق شيدز الذي يحمل بعدا جديدًا لتجربة الحياة على الشاطئ.",
+      "label": "sec sec-paper · p · بعد النجاح الكبير لشاطئ شيدز، توسعنا لنقدم لك"
+    },
+    {
+      "name": "shades_text_37",
+      "kind": "t",
+      "default": "ما بدأ كوجهة للاستمتاع بأشعة الشمس والاسترخاء وقضاء لحظات لا تُنسى على الشاطئ، أصبح اليوم مكانًا تمتد فيه التجربة إلى ما بعد نهاية اليوم.",
+      "label": "sec sec-paper · p · ما بدأ كوجهة للاستمتاع بأشعة الشمس والاسترخاء"
+    },
+    {
+      "name": "shades_text_38",
+      "kind": "t",
+      "default": "يجمع فندق شيدز بين الراحة العصرية والأجواء الساحلية النابضة بالحياة، ويدعوك للبقاء مدة أطول، واكتشاف المزيد، والاستمتاع بكل لحظة على طريقتك.",
+      "label": "sec sec-paper · p · يجمع فندق شيدز بين الراحة العصرية والأجواء ال"
+    },
+    {
+      "name": "shades_text_39",
+      "kind": "t",
+      "default": "الروح التي أحببتها… بتجربة جديدة كليًا.",
+      "label": "sec sec-paper · p · الروح التي أحببتها… بتجربة جديدة كليًا."
+    },
+    {
+      "name": "shades_text_40",
+      "kind": "t",
+      "default": "الغرف والإقامة",
+      "label": "rooms · p · الغرف والإقامة"
+    },
+    {
+      "name": "shades_text_41",
+      "kind": "t",
+      "default": "ملاذك الخاص بعد يوم حافل باللحظات الجميلة.",
+      "label": "rooms · h2 · ملاذك الخاص بعد يوم حافل باللحظات الجميلة."
+    },
+    {
+      "name": "shades_text_42",
+      "kind": "t",
+      "default": "اكتشف أماكن إقامة صُممت بعناية، مستوحاة من هدوء الساحل. تتناغم التصاميم الداخلية العصرية والمساحات المريحة والأجواء الدافئة لتمنحك إقامة يسودها الاسترخاء.",
+      "label": "rooms · p · اكتشف أماكن إقامة صُممت بعناية، مستوحاة من هد"
+    },
+    {
+      "name": "shades_text_43",
+      "kind": "t",
+      "default": "سواء كنت تستعد لمغامرة جديدة أو تسترخي بعد يوم ممتع على الشاطئ، فإن غرفتك هي مساحتك الخاصة للراحة واستعادة نشاطك والشعور وكأنك في منزلك.",
+      "label": "rooms · p · سواء كنت تستعد لمغامرة جديدة أو تسترخي بعد يو"
+    },
+    {
+      "name": "shades_text_44",
+      "kind": "t",
+      "default": "اكتشف غرفنا",
+      "label": "rooms · span · اكتشف غرفنا"
     },
     {
       "name": "shades_text_4",
       "kind": "t",
       "default": "الفندق",
-      "label": "sec-tight · p · الفندق"
+      "label": "rooms · p · الفندق"
     },
     {
       "name": "shades_text_5",
       "kind": "t",
       "default": "غرفة فردية",
-      "label": "sec-tight · a · غرفة فردية"
+      "label": "rooms · a · غرفة فردية"
     },
     {
       "name": "shades_text_6",
       "kind": "t",
       "default": "ضيف واحد",
-      "label": "sec-tight · span · ضيف واحد"
+      "label": "rooms · span · ضيف واحد"
     },
     {
       "name": "shades_text_7",
       "kind": "t",
       "default": "السعر عند الطلب",
-      "label": "sec-tight · b · السعر عند الطلب"
+      "label": "rooms · b · السعر عند الطلب"
     },
     {
       "name": "shades_text_8",
       "kind": "t",
       "default": "احجز هذه الغرفة",
-      "label": "sec-tight · span · احجز هذه الغرفة"
+      "label": "rooms · span · احجز هذه الغرفة"
     },
     {
       "name": "shades_text_9",
       "kind": "t",
       "default": "التفاصيل",
-      "label": "sec-tight · a · التفاصيل"
+      "label": "rooms · a · التفاصيل"
     },
     {
       "name": "shades_text_10",
       "kind": "t",
       "default": "الفندق",
-      "label": "sec-tight · p · الفندق"
+      "label": "rooms · p · الفندق"
     },
     {
       "name": "shades_text_11",
       "kind": "t",
       "default": "غرفة مزدوجة",
-      "label": "sec-tight · a · غرفة مزدوجة"
+      "label": "rooms · a · غرفة مزدوجة"
     },
     {
       "name": "shades_text_12",
       "kind": "t",
       "default": "لضيفين كحد أقصى",
-      "label": "sec-tight · span · لضيفين كحد أقصى"
+      "label": "rooms · span · لضيفين كحد أقصى"
     },
     {
       "name": "shades_text_13",
       "kind": "t",
       "default": "السعر عند الطلب",
-      "label": "sec-tight · b · السعر عند الطلب"
+      "label": "rooms · b · السعر عند الطلب"
     },
     {
       "name": "shades_text_14",
       "kind": "t",
       "default": "احجز هذه الغرفة",
-      "label": "sec-tight · span · احجز هذه الغرفة"
+      "label": "rooms · span · احجز هذه الغرفة"
     },
     {
       "name": "shades_text_15",
       "kind": "t",
       "default": "التفاصيل",
-      "label": "sec-tight · a · التفاصيل"
+      "label": "rooms · a · التفاصيل"
     },
     {
       "name": "shades_text_16",
       "kind": "t",
       "default": "الفندق",
-      "label": "sec-tight · p · الفندق"
+      "label": "rooms · p · الفندق"
     },
     {
       "name": "shades_text_17",
       "kind": "t",
       "default": "غرفة ثلاثية",
-      "label": "sec-tight · a · غرفة ثلاثية"
+      "label": "rooms · a · غرفة ثلاثية"
     },
     {
       "name": "shades_text_18",
       "kind": "t",
       "default": "حتى 3 ضيوف",
-      "label": "sec-tight · span · حتى 3 ضيوف"
+      "label": "rooms · span · حتى 3 ضيوف"
     },
     {
       "name": "shades_text_19",
       "kind": "t",
       "default": "السعر عند الطلب",
-      "label": "sec-tight · b · السعر عند الطلب"
+      "label": "rooms · b · السعر عند الطلب"
     },
     {
       "name": "shades_text_20",
       "kind": "t",
       "default": "احجز هذه الغرفة",
-      "label": "sec-tight · span · احجز هذه الغرفة"
+      "label": "rooms · span · احجز هذه الغرفة"
     },
     {
       "name": "shades_text_21",
       "kind": "t",
       "default": "التفاصيل",
-      "label": "sec-tight · a · التفاصيل"
+      "label": "rooms · a · التفاصيل"
     },
     {
       "name": "shades_text_22",
       "kind": "t",
       "default": "حدّد تواريخ إقامتك، وسنؤكّد لك حجز الغرفة وسعرها عبر البريد الإلكتروني.",
-      "label": "sec-tight · p · حدّد تواريخ إقامتك، وسنؤكّد لك حجز الغرفة وسع"
+      "label": "rooms · p · حدّد تواريخ إقامتك، وسنؤكّد لك حجز الغرفة وسع"
+    },
+    {
+      "name": "shades_text_45",
+      "kind": "t",
+      "default": "تجربة الشاطئ",
+      "label": "ht-chapters · p · تجربة الشاطئ"
+    },
+    {
+      "name": "shades_text_46",
+      "kind": "t",
+      "default": "حيث يصبح كل يوم عطلة",
+      "label": "ht-chapters · h2 · حيث يصبح كل يوم عطلة"
+    },
+    {
+      "name": "shades_text_47",
+      "kind": "t",
+      "default": "أشعة شمس ذهبية، ونسمات بحر منعشة، وأسباب لا تنتهي للبقاء مدة أطول.",
+      "label": "ht-chapters · p · أشعة شمس ذهبية، ونسمات بحر منعشة، وأسباب لا ت"
+    },
+    {
+      "name": "shades_text_48",
+      "kind": "t",
+      "default": "اكتشف تجربة شاطئ شيدز المميزة، حيث تلتقي لحظات الاسترخاء بالأجواء النابضة بالحياة. اقضِ يومك تحت أشعة الشمس، واستمتع بالمياه، أو تأمّل جمال الساحل.",
+      "label": "ht-chapters · p · اكتشف تجربة شاطئ شيدز المميزة، حيث تلتقي لحظا"
+    },
+    {
+      "name": "shades_text_49",
+      "kind": "t",
+      "default": "من هدوء الصباح إلى لحظات الغروب التي لا تُنسى، استمتع بالشاطئ على طريقتك.",
+      "label": "ht-chapters · p · من هدوء الصباح إلى لحظات الغروب التي لا تُنسى"
+    },
+    {
+      "name": "shades_text_50",
+      "kind": "t",
+      "default": "اكتشف شاطئ شيدز",
+      "label": "ht-chapters · span · اكتشف شاطئ شيدز"
+    },
+    {
+      "name": "shades_text_51",
+      "kind": "t",
+      "default": "المأكولات والمشروبات",
+      "label": "ht-chapters · p · المأكولات والمشروبات"
+    },
+    {
+      "name": "shades_text_52",
+      "kind": "t",
+      "default": "نكهات لذيذة… ولحظات أجمل",
+      "label": "ht-chapters · h2 · نكهات لذيذة… ولحظات أجمل"
+    },
+    {
+      "name": "shades_text_53",
+      "kind": "t",
+      "default": "لكل إقامة لا تُنسى مذاقها الخاص.",
+      "label": "ht-chapters · p · لكل إقامة لا تُنسى مذاقها الخاص."
+    },
+    {
+      "name": "shades_text_54",
+      "kind": "t",
+      "default": "استمتع بنكهات شهية ومشروبات منعشة ولحظات جميلة تستحق المشاركة، وسط أجواء ساحلية مريحة.",
+      "label": "ht-chapters · p · استمتع بنكهات شهية ومشروبات منعشة ولحظات جميل"
+    },
+    {
+      "name": "shades_text_55",
+      "kind": "t",
+      "default": "من صباحات هادئة على مائدة الإفطار إلى وجبات ممتعة برفقة الأصدقاء والأحباء، اكتشف تجارب طعام تُكمل جمال إقامتك في كل لحظة.",
+      "label": "ht-chapters · p · من صباحات هادئة على مائدة الإفطار إلى وجبات م"
+    },
+    {
+      "name": "shades_text_56",
+      "kind": "t",
+      "default": "تأتي من أجل النكهات… وتبقى من أجل الأجواء.",
+      "label": "ht-chapters · p · تأتي من أجل النكهات… وتبقى من أجل الأجواء."
+    },
+    {
+      "name": "shades_text_57",
+      "kind": "t",
+      "default": "اكتشف المطعم",
+      "label": "ht-chapters · span · اكتشف المطعم"
+    },
+    {
+      "name": "shades_text_58",
+      "kind": "t",
+      "default": "الترفيه والتجارب",
+      "label": "ht-chapters · p · الترفيه والتجارب"
+    },
+    {
+      "name": "shades_text_59",
+      "kind": "t",
+      "default": "استمتع بكل لحظة على طريقتك",
+      "label": "ht-chapters · h2 · استمتع بكل لحظة على طريقتك"
+    },
+    {
+      "name": "shades_text_60",
+      "kind": "t",
+      "default": "في شيدز، يحمل كل يوم تجربة مختلفة.",
+      "label": "ht-chapters · p · في شيدز، يحمل كل يوم تجربة مختلفة."
+    },
+    {
+      "name": "shades_text_61",
+      "kind": "t",
+      "default": "اكتشف التوازن بين الاسترخاء والمغامرة، واستمتع بالأجواء المفتوحة والأنشطة الممتعة، أو امنح نفسك وقتًا للراحة بعيدًا عن كل الانشغالات.",
+      "label": "ht-chapters · p · اكتشف التوازن بين الاسترخاء والمغامرة، واستمت"
+    },
+    {
+      "name": "shades_text_62",
+      "kind": "t",
+      "default": "سواء كنت تبحث عن الحيوية أو الهدوء أو لحظات قيّمة مع من تحب، ستجد دائمًا المزيد لتكتشفه في شيدز.",
+      "label": "ht-chapters · p · سواء كنت تبحث عن الحيوية أو الهدوء أو لحظات ق"
+    },
+    {
+      "name": "shades_text_63",
+      "kind": "t",
+      "default": "اكتشف التجارب",
+      "label": "ht-chapters · span · اكتشف التجارب"
+    },
+    {
+      "name": "shades_text_64",
+      "kind": "t",
+      "default": "الاجتماعات والفعاليات",
+      "label": "sec sec-dark ht-events · p · الاجتماعات والفعاليات"
+    },
+    {
+      "name": "shades_text_65",
+      "kind": "t",
+      "default": "لحظات استثنائية في وجهة استثنائية",
+      "label": "sec sec-dark ht-events · h2 · لحظات استثنائية في وجهة استثنائية"
+    },
+    {
+      "name": "shades_text_66",
+      "kind": "t",
+      "default": "اجمع ضيوفك في وجهة تلهم التواصل وتصنع الذكريات.",
+      "label": "sec sec-dark ht-events · p · اجمع ضيوفك في وجهة تلهم التواصل وتصنع الذكريا"
+    },
+    {
+      "name": "shades_text_67",
+      "kind": "t",
+      "default": "من اجتماعات الشركات وأنشطة بناء الفرق إلى المناسبات الخاصة والاحتفالات، يقدم شيدز أجواءً مميزة تجعل من كل فعالية تجربة لا تُنسى.",
+      "label": "sec sec-dark ht-events · p · من اجتماعات الشركات وأنشطة بناء الفرق إلى الم"
+    },
+    {
+      "name": "shades_text_68",
+      "kind": "t",
+      "default": "بفضل الضيافة الدافئة، والاهتمام بالتفاصيل، والأجواء الساحلية المميزة، نساعدك على تحويل رؤيتك إلى واقع.",
+      "label": "sec sec-dark ht-events · p · بفضل الضيافة الدافئة، والاهتمام بالتفاصيل، وا"
+    },
+    {
+      "name": "shades_text_69",
+      "kind": "t",
+      "default": "خطط لفعاليتك القادمة معنا",
+      "label": "sec sec-dark ht-events · span · خطط لفعاليتك القادمة معنا"
+    },
+    {
+      "name": "shades_text_70",
+      "kind": "t",
+      "default": "العروض والباقات الخاصة",
+      "label": "sec ht-offers · p · العروض والباقات الخاصة"
+    },
+    {
+      "name": "shades_text_71",
+      "kind": "t",
+      "default": "أسباب كثيرة لزيارة شيدز",
+      "label": "sec ht-offers · h2 · أسباب كثيرة لزيارة شيدز"
+    },
+    {
+      "name": "shades_text_72",
+      "kind": "t",
+      "default": "اجعل عطلتك القادمة أكثر تميزًا.",
+      "label": "sec ht-offers · p · اجعل عطلتك القادمة أكثر تميزًا."
+    },
+    {
+      "name": "shades_text_73",
+      "kind": "t",
+      "default": "اكتشف عروضنا الخاصة وباقاتنا الموسمية والتجارب المختارة بعناية، والمصممة لتمنحك المزيد من الاستمتاع بكل ما يقدمه شيدز.",
+      "label": "sec ht-offers · p · اكتشف عروضنا الخاصة وباقاتنا الموسمية والتجار"
+    },
+    {
+      "name": "shades_text_74",
+      "kind": "t",
+      "default": "عطلتك المثالية أقرب مما تتخيل.",
+      "label": "sec ht-offers · p · عطلتك المثالية أقرب مما تتخيل."
+    },
+    {
+      "name": "shades_text_75",
+      "kind": "t",
+      "default": "اكتشف عروضنا الخاصة",
+      "label": "sec ht-offers · span · اكتشف عروضنا الخاصة"
+    },
+    {
+      "name": "shades_text_76",
+      "kind": "t",
+      "default": "عطلتك القادمة تبدأ من هنا",
+      "label": "ht-book · h2 · عطلتك القادمة تبدأ من هنا"
+    },
+    {
+      "name": "shades_text_77",
+      "kind": "t",
+      "default": "قليل من دفء الشمس، ولحظات من الاسترخاء، وتجربة جديدة بالكامل.",
+      "label": "ht-book · p · قليل من دفء الشمس، ولحظات من الاسترخاء، وتجرب"
+    },
+    {
+      "name": "shades_text_78",
+      "kind": "t",
+      "default": "اكتشف متعة الإقامة بجوار البحر، واجعل شيدز وجهتك لعطلتك القادمة.",
+      "label": "ht-book · p · اكتشف متعة الإقامة بجوار البحر، واجعل شيدز وج"
+    },
+    {
+      "name": "shades_text_79",
+      "kind": "t",
+      "default": "نتطلع إلى الترحيب بك.",
+      "label": "ht-book · p · نتطلع إلى الترحيب بك."
+    },
+    {
+      "name": "shades_text_80",
+      "kind": "t",
+      "default": "الإقامة",
+      "label": "ht-book · label · الإقامة"
+    },
+    {
+      "name": "shades_text_81",
+      "kind": "t",
+      "default": "غرفة فردية",
+      "label": "ht-book · option · غرفة فردية"
+    },
+    {
+      "name": "shades_text_82",
+      "kind": "t",
+      "default": "غرفة مزدوجة",
+      "label": "ht-book · option · غرفة مزدوجة"
+    },
+    {
+      "name": "shades_text_83",
+      "kind": "t",
+      "default": "غرفة ثلاثية",
+      "label": "ht-book · option · غرفة ثلاثية"
+    },
+    {
+      "name": "shades_text_84",
+      "kind": "t",
+      "default": "شاليه بغرفة نوم واحدة",
+      "label": "ht-book · option · شاليه بغرفة نوم واحدة"
+    },
+    {
+      "name": "shades_text_85",
+      "kind": "t",
+      "default": "شاليه بغرفتي نوم",
+      "label": "ht-book · option · شاليه بغرفتي نوم"
+    },
+    {
+      "name": "shades_text_86",
+      "kind": "t",
+      "default": "أكواخ التخييم الفاخر",
+      "label": "ht-book · option · أكواخ التخييم الفاخر"
+    },
+    {
+      "name": "shades_text_87",
+      "kind": "t",
+      "default": "تسجيل الوصول",
+      "label": "ht-book · b · تسجيل الوصول"
+    },
+    {
+      "name": "shades_text_88",
+      "kind": "t",
+      "default": "اختر التاريخ",
+      "label": "ht-book · span · اختر التاريخ"
+    },
+    {
+      "name": "shades_text_89",
+      "kind": "t",
+      "default": "عدد الليالي",
+      "label": "ht-book · b · عدد الليالي"
+    },
+    {
+      "name": "shades_text_90",
+      "kind": "t",
+      "default": "ليلة واحدة",
+      "label": "ht-book · span · ليلة واحدة"
+    },
+    {
+      "name": "shades_text_91",
+      "kind": "t",
+      "default": "الضيوف",
+      "label": "ht-book · b · الضيوف"
+    },
+    {
+      "name": "shades_text_92",
+      "kind": "t",
+      "default": "ضيفان",
+      "label": "ht-book · span · ضيفان"
+    },
+    {
+      "name": "shades_text_93",
+      "kind": "t",
+      "default": "احجز إقامتك الآن",
+      "label": "ht-book · span · احجز إقامتك الآن"
+    },
+    {
+      "name": "shades_text_94",
+      "kind": "t",
+      "default": "تواصل معنا",
+      "label": "sec ht-contact · p · تواصل معنا"
+    },
+    {
+      "name": "shades_text_95",
+      "kind": "t",
+      "default": "نحن هنا من أجلك",
+      "label": "sec ht-contact · h2 · نحن هنا من أجلك"
+    },
+    {
+      "name": "shades_text_96",
+      "kind": "t",
+      "default": "هل تخطط لإقامتك، أو تحتفل بمناسبة خاصة، أو ترغب في معرفة المزيد عن فندق شيدز؟",
+      "label": "sec ht-contact · p · هل تخطط لإقامتك، أو تحتفل بمناسبة خاصة، أو تر"
+    },
+    {
+      "name": "shades_text_97",
+      "kind": "t",
+      "default": "يسعد فريقنا دائمًا بمساعدتك والعمل على جعل تجربتك مميزة ولا تُنسى.",
+      "label": "sec ht-contact · p · يسعد فريقنا دائمًا بمساعدتك والعمل على جعل تج"
+    },
+    {
+      "name": "shades_text_98",
+      "kind": "t",
+      "default": "تواصل معنا",
+      "label": "sec ht-contact · span · تواصل معنا"
+    },
+    {
+      "name": "shades_text_99",
+      "kind": "t",
+      "default": "فلسفة الضيافة",
+      "label": "sec sec-paper ht-philo · h2 · فلسفة الضيافة"
+    },
+    {
+      "name": "shades_text_100",
+      "kind": "t",
+      "default": "في فندق شيدز نؤمن بأن الضيافة الحقيقية لا تقتصر على تقديم الخدمات، بل تتمثل في المشاعر التي نتركها لدى ضيوفنا.",
+      "label": "sec sec-paper ht-philo · p · في فندق شيدز نؤمن بأن الضيافة الحقيقية لا تقت"
+    },
+    {
+      "name": "shades_text_101",
+      "kind": "t",
+      "default": "في دفء الاستقبال، والاهتمام بأدق التفاصيل، والعناية الصادقة التي تجعل كل زيارة مميزة.",
+      "label": "sec sec-paper ht-philo · p · في دفء الاستقبال، والاهتمام بأدق التفاصيل، وا"
+    },
+    {
+      "name": "shades_text_102",
+      "kind": "t",
+      "default": "يحرص فريق فندق شيدز على تقديم تجربة إقامة مريحة وممتعة، لتستمتع بكل لحظة وتصنع ذكريات تبقى معك طويلًا.",
+      "label": "sec sec-paper ht-philo · p · يحرص فريق فندق شيدز على تقديم تجربة إقامة مري"
     },
     {
       "name": "shades_image_1",
       "kind": "i",
       "default": "{{asset}}/img/hero-hotel-1200.webp",
       "label": "Image · تسجيل الوصول في استقبال شيدز بيتش"
+    },
+    {
+      "name": "shades_link_13",
+      "kind": "u",
+      "default": "{{route:ar:book/stay}}?kind=hotel",
+      "label": "Link · {{t:shades_text_3}}"
+    },
+    {
+      "name": "shades_link_14",
+      "kind": "u",
+      "default": "{{route:ar:}}",
+      "label": "Link · {{t:shades_text_4}}"
+    },
+    {
+      "name": "shades_image_5",
+      "kind": "i",
+      "default": "{{asset}}/img/hotel-lobby-1200.webp",
+      "label": "Image · ردهة الاستقبال في شيدز بيتش"
+    },
+    {
+      "name": "shades_image_6",
+      "kind": "i",
+      "default": "{{asset}}/img/t-2300-1200.webp",
+      "label": "Image · نزهة مسائية بين الحدائق"
+    },
+    {
+      "name": "shades_link_15",
+      "kind": "u",
+      "default": "#room-list",
+      "label": "Link · {{t:shades_text_23}}"
     },
     {
       "name": "shades_link_1",
@@ -162,19 +660,19 @@
       "name": "shades_link_2",
       "kind": "u",
       "default": "{{route:ar:stay/hotel/single-room}}",
-      "label": "Link · {{t:shades_text_5}}"
+      "label": "Link · {{t:shades_text_25}}"
     },
     {
       "name": "shades_link_3",
       "kind": "u",
       "default": "{{route:ar:book/stay}}?type=hotel-1",
-      "label": "Link · {{t:shades_text_8}}"
+      "label": "Link · {{t:shades_text_28}}"
     },
     {
       "name": "shades_link_4",
       "kind": "u",
       "default": "{{route:ar:stay/hotel/single-room}}",
-      "label": "Link · {{t:shades_text_9}}"
+      "label": "Link · {{t:shades_text_29}}"
     },
     {
       "name": "shades_link_5",
@@ -192,19 +690,19 @@
       "name": "shades_link_6",
       "kind": "u",
       "default": "{{route:ar:stay/hotel/double-room}}",
-      "label": "Link · {{t:shades_text_11}}"
+      "label": "Link · {{t:shades_text_31}}"
     },
     {
       "name": "shades_link_7",
       "kind": "u",
       "default": "{{route:ar:book/stay}}?type=hotel-2",
-      "label": "Link · {{t:shades_text_14}}"
+      "label": "Link · {{t:shades_text_34}}"
     },
     {
       "name": "shades_link_8",
       "kind": "u",
       "default": "{{route:ar:stay/hotel/double-room}}",
-      "label": "Link · {{t:shades_text_15}}"
+      "label": "Link · {{t:shades_text_35}}"
     },
     {
       "name": "shades_link_9",
@@ -222,19 +720,91 @@
       "name": "shades_link_10",
       "kind": "u",
       "default": "{{route:ar:stay/hotel/triple-room}}",
-      "label": "Link · {{t:shades_text_17}}"
+      "label": "Link · {{t:shades_text_37}}"
     },
     {
       "name": "shades_link_11",
       "kind": "u",
       "default": "{{route:ar:book/stay}}?type=hotel-3",
-      "label": "Link · {{t:shades_text_20}}"
+      "label": "Link · {{t:shades_text_40}}"
     },
     {
       "name": "shades_link_12",
       "kind": "u",
       "default": "{{route:ar:stay/hotel/triple-room}}",
-      "label": "Link · {{t:shades_text_21}}"
+      "label": "Link · {{t:shades_text_41}}"
+    },
+    {
+      "name": "shades_image_7",
+      "kind": "i",
+      "default": "{{asset}}/img/f-beach-1200.webp",
+      "label": "Image · ضيوف يتمشّون على شاطئ شيدز"
+    },
+    {
+      "name": "shades_link_16",
+      "kind": "u",
+      "default": "{{route:ar:experience}}#beach",
+      "label": "Link · {{t:shades_text_48}}"
+    },
+    {
+      "name": "shades_image_8",
+      "kind": "i",
+      "default": "{{asset}}/img/ev-food-1200.webp",
+      "label": "Image · الغداء في المطعم"
+    },
+    {
+      "name": "shades_link_17",
+      "kind": "u",
+      "default": "{{route:ar:experience}}#fnb",
+      "label": "Link · {{t:shades_text_55}}"
+    },
+    {
+      "name": "shades_image_9",
+      "kind": "i",
+      "default": "{{asset}}/img/f-pool-1200.webp",
+      "label": "Image · ضيوف في المسبح"
+    },
+    {
+      "name": "shades_link_18",
+      "kind": "u",
+      "default": "{{route:ar:experience}}",
+      "label": "Link · {{t:shades_text_61}}"
+    },
+    {
+      "name": "shades_image_10",
+      "kind": "i",
+      "default": "{{asset}}/img/ev-music-1200.webp",
+      "label": "Image · عزف موسيقي حيّ ليلًا في شيدز بيتش"
+    },
+    {
+      "name": "shades_link_19",
+      "kind": "u",
+      "default": "{{route:ar:contact}}#message",
+      "label": "Link · {{t:shades_text_67}}"
+    },
+    {
+      "name": "shades_link_20",
+      "kind": "u",
+      "default": "{{route:ar:whats-on}}",
+      "label": "Link · {{t:shades_text_73}}"
+    },
+    {
+      "name": "shades_image_11",
+      "kind": "i",
+      "default": "{{asset}}/img/g-silhouettes-1200.webp",
+      "label": "Image · Page image"
+    },
+    {
+      "name": "shades_link_21",
+      "kind": "u",
+      "default": "{{route:ar:book/stay}}?type=hotel-2",
+      "label": "Link · {{t:shades_text_91}}"
+    },
+    {
+      "name": "shades_link_22",
+      "kind": "u",
+      "default": "{{route:ar:contact}}",
+      "label": "Link · {{t:shades_text_96}}"
     }
   ]
 }

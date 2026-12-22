@@ -1,6 +1,6 @@
 # Shades WordPress theme
 
-The V6.6 Shades Beach design as an English/Arabic classic WordPress theme, with ACF Pro content and the existing Shades Booking Connector integration.
+The V7.0 Shades Beach design as an English/Arabic classic WordPress theme, with ACF Pro content and the existing Shades Booking Connector integration.
 
 ## Install
 

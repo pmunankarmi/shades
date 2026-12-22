@@ -14,139 +14,637 @@
       "name": "shades_text_1",
       "kind": "t",
       "default": "Stay · Hotel",
-      "label": "hero hero-sub acc-stay · p · Stay · Hotel"
+      "label": "hero hero-sub acc-stay ht-hero · p · Stay · Hotel"
     },
     {
-      "name": "shades_text_2",
+      "name": "shades_text_23",
       "kind": "t",
-      "default": "Wake up",
-      "label": "hero hero-sub acc-stay · span · Wake up"
+      "default": "Your Shades. Your Stay. Your Escape",
+      "label": "hero hero-sub acc-stay ht-hero · span · Your Shades. Your Stay. Your Escape"
     },
     {
-      "name": "shades_text_3",
+      "name": "shades_text_24",
       "kind": "t",
-      "default": "at Shades.",
-      "label": "hero hero-sub acc-stay · span · at Shades."
+      "default": "Book Your Stay",
+      "label": "hero hero-sub acc-stay ht-hero · span · Book Your Stay"
+    },
+    {
+      "name": "shades_text_25",
+      "kind": "t",
+      "default": "Explore Shades",
+      "label": "hero hero-sub acc-stay ht-hero · span · Explore Shades"
+    },
+    {
+      "name": "shades_text_26",
+      "kind": "t",
+      "default": "Wake up by the sea, embrace the sunshine and discover a place where every moment feels a little more special.",
+      "label": "ht-intro · p · Wake up by the sea, embrace the sunshine and "
+    },
+    {
+      "name": "shades_text_27",
+      "kind": "t",
+      "default": "Welcome to Shades Hotel, where beachfront living meets warm hospitality, effortless comfort and memorable experiences.",
+      "label": "ht-intro · p · Welcome to Shades Hotel, where beachfront liv"
+    },
+    {
+      "name": "shades_text_28",
+      "kind": "t",
+      "default": "Welcome to Shades Hotel",
+      "label": "sec-tight · p · Welcome to Shades Hotel"
+    },
+    {
+      "name": "shades_text_29",
+      "kind": "t",
+      "default": "More Than a Stay. A Way to Feel.",
+      "label": "sec-tight · h2 · More Than a Stay. A Way to Feel."
+    },
+    {
+      "name": "shades_text_30",
+      "kind": "t",
+      "default": "There is something special about life by the sea.",
+      "label": "sec-tight · p · There is something special about life by the "
+    },
+    {
+      "name": "shades_text_31",
+      "kind": "t",
+      "default": "At Shades Hotel, we bring together the beauty of coastal living, thoughtfully designed spaces and genuine hospitality to create an experience that feels naturally yours.",
+      "label": "sec-tight · p · At Shades Hotel, we bring together the beauty"
+    },
+    {
+      "name": "shades_text_32",
+      "kind": "t",
+      "default": "Whether you are planning a weekend escape, spending quality time with loved ones or simply looking for a change of scenery, Shades is your place to unwind, reconnect and create lasting memories.",
+      "label": "sec-tight · p · Whether you are planning a weekend escape, sp"
+    },
+    {
+      "name": "shades_text_33",
+      "kind": "t",
+      "default": "From the moment you arrive, feel welcomed, relaxed and right where you belong.",
+      "label": "sec-tight · p · From the moment you arrive, feel welcomed, re"
+    },
+    {
+      "name": "shades_text_34",
+      "kind": "t",
+      "default": "About us",
+      "label": "sec sec-paper · p · About us"
+    },
+    {
+      "name": "shades_text_35",
+      "kind": "t",
+      "default": "A New Chapter by the Sea",
+      "label": "sec sec-paper · h2 · A New Chapter by the Sea"
+    },
+    {
+      "name": "shades_text_36",
+      "kind": "t",
+      "default": "Following the remarkable success of Shades Beach, we have expanded our horizons to introduce Shades Hotel, bringing a whole new dimension to the beachfront lifestyle.",
+      "label": "sec sec-paper · p · Following the remarkable success of Shades Be"
+    },
+    {
+      "name": "shades_text_37",
+      "kind": "t",
+      "default": "What began as a destination for sunshine, relaxation, and unforgettable beach moments has now evolved into a place where the experience continues long after the sun sets.",
+      "label": "sec sec-paper · p · What began as a destination for sunshine, rel"
+    },
+    {
+      "name": "shades_text_38",
+      "kind": "t",
+      "default": "Combining contemporary comfort with a vibrant coastal atmosphere, Shades Hotel invites you to stay longer, discover more, and enjoy every moment your way.",
+      "label": "sec sec-paper · p · Combining contemporary comfort with a vibrant"
+    },
+    {
+      "name": "shades_text_39",
+      "kind": "t",
+      "default": "The spirit you love. A whole new way to experience it.",
+      "label": "sec sec-paper · p · The spirit you love. A whole new way to exper"
+    },
+    {
+      "name": "shades_text_40",
+      "kind": "t",
+      "default": "Rooms & Accommodation",
+      "label": "rooms · p · Rooms & Accommodation"
+    },
+    {
+      "name": "shades_text_41",
+      "kind": "t",
+      "default": "Your personal retreat after a day well spent.",
+      "label": "rooms · h2 · Your personal retreat after a day well spent."
+    },
+    {
+      "name": "shades_text_42",
+      "kind": "t",
+      "default": "Discover thoughtfully designed accommodation inspired by the calmness of the coast. Contemporary interiors, inviting spaces and comfortable surroundings come together to make every stay feel effortless.",
+      "label": "rooms · p · Discover thoughtfully designed accommodation "
+    },
+    {
+      "name": "shades_text_43",
+      "kind": "t",
+      "default": "Whether you are waking up to a new adventure or winding down after a day by the beach, your room is a place to relax, recharge and make yourself at home.",
+      "label": "rooms · p · Whether you are waking up to a new adventure "
+    },
+    {
+      "name": "shades_text_44",
+      "kind": "t",
+      "default": "Explore Our Rooms",
+      "label": "rooms · span · Explore Our Rooms"
     },
     {
       "name": "shades_text_4",
       "kind": "t",
       "default": "Hotel",
-      "label": "sec-tight · p · Hotel"
+      "label": "rooms · p · Hotel"
     },
     {
       "name": "shades_text_5",
       "kind": "t",
       "default": "Single Room",
-      "label": "sec-tight · a · Single Room"
+      "label": "rooms · a · Single Room"
     },
     {
       "name": "shades_text_6",
       "kind": "t",
       "default": "1 guest",
-      "label": "sec-tight · span · 1 guest"
+      "label": "rooms · span · 1 guest"
     },
     {
       "name": "shades_text_7",
       "kind": "t",
       "default": "Price on request",
-      "label": "sec-tight · b · Price on request"
+      "label": "rooms · b · Price on request"
     },
     {
       "name": "shades_text_8",
       "kind": "t",
       "default": "Book this room",
-      "label": "sec-tight · span · Book this room"
+      "label": "rooms · span · Book this room"
     },
     {
       "name": "shades_text_9",
       "kind": "t",
       "default": "Details",
-      "label": "sec-tight · a · Details"
+      "label": "rooms · a · Details"
     },
     {
       "name": "shades_text_10",
       "kind": "t",
       "default": "Hotel",
-      "label": "sec-tight · p · Hotel"
+      "label": "rooms · p · Hotel"
     },
     {
       "name": "shades_text_11",
       "kind": "t",
       "default": "Double Room",
-      "label": "sec-tight · a · Double Room"
+      "label": "rooms · a · Double Room"
     },
     {
       "name": "shades_text_12",
       "kind": "t",
       "default": "Up to 2 guests",
-      "label": "sec-tight · span · Up to 2 guests"
+      "label": "rooms · span · Up to 2 guests"
     },
     {
       "name": "shades_text_13",
       "kind": "t",
       "default": "Price on request",
-      "label": "sec-tight · b · Price on request"
+      "label": "rooms · b · Price on request"
     },
     {
       "name": "shades_text_14",
       "kind": "t",
       "default": "Book this room",
-      "label": "sec-tight · span · Book this room"
+      "label": "rooms · span · Book this room"
     },
     {
       "name": "shades_text_15",
       "kind": "t",
       "default": "Details",
-      "label": "sec-tight · a · Details"
+      "label": "rooms · a · Details"
     },
     {
       "name": "shades_text_16",
       "kind": "t",
       "default": "Hotel",
-      "label": "sec-tight · p · Hotel"
+      "label": "rooms · p · Hotel"
     },
     {
       "name": "shades_text_17",
       "kind": "t",
       "default": "Triple Room",
-      "label": "sec-tight · a · Triple Room"
+      "label": "rooms · a · Triple Room"
     },
     {
       "name": "shades_text_18",
       "kind": "t",
       "default": "Up to 3 guests",
-      "label": "sec-tight · span · Up to 3 guests"
+      "label": "rooms · span · Up to 3 guests"
     },
     {
       "name": "shades_text_19",
       "kind": "t",
       "default": "Price on request",
-      "label": "sec-tight · b · Price on request"
+      "label": "rooms · b · Price on request"
     },
     {
       "name": "shades_text_20",
       "kind": "t",
       "default": "Book this room",
-      "label": "sec-tight · span · Book this room"
+      "label": "rooms · span · Book this room"
     },
     {
       "name": "shades_text_21",
       "kind": "t",
       "default": "Details",
-      "label": "sec-tight · a · Details"
+      "label": "rooms · a · Details"
     },
     {
       "name": "shades_text_22",
       "kind": "t",
       "default": "Tell us your dates. Shades confirms the room and the price by email.",
-      "label": "sec-tight · p · Tell us your dates. Shades confirms the room "
+      "label": "rooms · p · Tell us your dates. Shades confirms the room "
+    },
+    {
+      "name": "shades_text_45",
+      "kind": "t",
+      "default": "Beach Experience",
+      "label": "ht-chapters · p · Beach Experience"
+    },
+    {
+      "name": "shades_text_46",
+      "kind": "t",
+      "default": "Where Every Day Feels Like a Getaway",
+      "label": "ht-chapters · h2 · Where Every Day Feels Like a Getaway"
+    },
+    {
+      "name": "shades_text_47",
+      "kind": "t",
+      "default": "Golden sunshine, refreshing sea breezes and endless reasons to stay a little longer.",
+      "label": "ht-chapters · p · Golden sunshine, refreshing sea breezes and e"
+    },
+    {
+      "name": "shades_text_48",
+      "kind": "t",
+      "default": "Discover the signature Shades Beach experience, where laid-back moments meet vibrant energy. Spend your day soaking up the sun, enjoying the water or simply taking in the beauty of the coastline.",
+      "label": "ht-chapters · p · Discover the signature Shades Beach experienc"
+    },
+    {
+      "name": "shades_text_49",
+      "kind": "t",
+      "default": "From peaceful mornings to unforgettable sunsets, the beach is yours to experience.",
+      "label": "ht-chapters · p · From peaceful mornings to unforgettable sunse"
+    },
+    {
+      "name": "shades_text_50",
+      "kind": "t",
+      "default": "Discover Shades Beach",
+      "label": "ht-chapters · span · Discover Shades Beach"
+    },
+    {
+      "name": "shades_text_51",
+      "kind": "t",
+      "default": "Dining",
+      "label": "ht-chapters · p · Dining"
+    },
+    {
+      "name": "shades_text_52",
+      "kind": "t",
+      "default": "Good Food. Great Moments.",
+      "label": "ht-chapters · h2 · Good Food. Great Moments."
+    },
+    {
+      "name": "shades_text_53",
+      "kind": "t",
+      "default": "Every memorable stay deserves something delicious.",
+      "label": "ht-chapters · p · Every memorable stay deserves something delic"
+    },
+    {
+      "name": "shades_text_54",
+      "kind": "t",
+      "default": "Enjoy inviting flavours, refreshing drinks and moments worth sharing in a relaxed coastal setting.",
+      "label": "ht-chapters · p · Enjoy inviting flavours, refreshing drinks an"
+    },
+    {
+      "name": "shades_text_55",
+      "kind": "t",
+      "default": "From slow mornings over breakfast to enjoyable meals with friends and loved ones, discover dining experiences that complement every part of your stay.",
+      "label": "ht-chapters · p · From slow mornings over breakfast to enjoyabl"
+    },
+    {
+      "name": "shades_text_56",
+      "kind": "t",
+      "default": "Come for the flavours. Stay for the atmosphere.",
+      "label": "ht-chapters · p · Come for the flavours. Stay for the atmospher"
+    },
+    {
+      "name": "shades_text_57",
+      "kind": "t",
+      "default": "Explore Dining",
+      "label": "ht-chapters · span · Explore Dining"
+    },
+    {
+      "name": "shades_text_58",
+      "kind": "t",
+      "default": "Leisure & Experience",
+      "label": "ht-chapters · p · Leisure & Experience"
+    },
+    {
+      "name": "shades_text_59",
+      "kind": "t",
+      "default": "Make Every Moment Yours",
+      "label": "ht-chapters · h2 · Make Every Moment Yours"
+    },
+    {
+      "name": "shades_text_60",
+      "kind": "t",
+      "default": "At Shades, no two days have to feel the same.",
+      "label": "ht-chapters · p · At Shades, no two days have to feel the same."
+    },
+    {
+      "name": "shades_text_61",
+      "kind": "t",
+      "default": "Find your balance between relaxation and adventure, embrace the outdoors, discover exciting activities or simply enjoy doing nothing at all.",
+      "label": "ht-chapters · p · Find your balance between relaxation and adve"
+    },
+    {
+      "name": "shades_text_62",
+      "kind": "t",
+      "default": "Whether you are seeking energy, tranquillity or meaningful moments with the people who matter most, there is always more to experience at Shades.",
+      "label": "ht-chapters · p · Whether you are seeking energy, tranquillity "
+    },
+    {
+      "name": "shades_text_63",
+      "kind": "t",
+      "default": "Discover Experiences",
+      "label": "ht-chapters · span · Discover Experiences"
+    },
+    {
+      "name": "shades_text_64",
+      "kind": "t",
+      "default": "Meetings & Events",
+      "label": "sec sec-dark ht-events · p · Meetings & Events"
+    },
+    {
+      "name": "shades_text_65",
+      "kind": "t",
+      "default": "Exceptional Moments Deserve Exceptional Settings",
+      "label": "sec sec-dark ht-events · h2 · Exceptional Moments Deserve Exceptional Setti"
+    },
+    {
+      "name": "shades_text_66",
+      "kind": "t",
+      "default": "Bring people together in a destination that inspires connection.",
+      "label": "sec sec-dark ht-events · p · Bring people together in a destination that i"
+    },
+    {
+      "name": "shades_text_67",
+      "kind": "t",
+      "default": "From corporate gatherings and team retreats to private celebrations and special occasions, Shades offers a refreshing setting to turn your event into a memorable experience.",
+      "label": "sec sec-dark ht-events · p · From corporate gatherings and team retreats t"
+    },
+    {
+      "name": "shades_text_68",
+      "kind": "t",
+      "default": "With welcoming hospitality, thoughtful planning and a distinctive coastal atmosphere, we help bring your vision to life.",
+      "label": "sec sec-dark ht-events · p · With welcoming hospitality, thoughtful planni"
+    },
+    {
+      "name": "shades_text_69",
+      "kind": "t",
+      "default": "Plan Your Event",
+      "label": "sec sec-dark ht-events · span · Plan Your Event"
+    },
+    {
+      "name": "shades_text_70",
+      "kind": "t",
+      "default": "Offers & Packages",
+      "label": "sec ht-offers · p · Offers & Packages"
+    },
+    {
+      "name": "shades_text_71",
+      "kind": "t",
+      "default": "More Reasons to Escape",
+      "label": "sec ht-offers · h2 · More Reasons to Escape"
+    },
+    {
+      "name": "shades_text_72",
+      "kind": "t",
+      "default": "Make your next getaway even more rewarding.",
+      "label": "sec ht-offers · p · Make your next getaway even more rewarding."
+    },
+    {
+      "name": "shades_text_73",
+      "kind": "t",
+      "default": "Discover our special offers, seasonal packages and curated experiences designed to help you enjoy more of Shades.",
+      "label": "sec ht-offers · p · Discover our special offers, seasonal package"
+    },
+    {
+      "name": "shades_text_74",
+      "kind": "t",
+      "default": "Your next memorable escape is closer than you think.",
+      "label": "sec ht-offers · p · Your next memorable escape is closer than you"
+    },
+    {
+      "name": "shades_text_75",
+      "kind": "t",
+      "default": "View Special Offers",
+      "label": "sec ht-offers · span · View Special Offers"
+    },
+    {
+      "name": "shades_text_76",
+      "kind": "t",
+      "default": "Your Next Shades Starts Here",
+      "label": "ht-book · h2 · Your Next Shades Starts Here"
+    },
+    {
+      "name": "shades_text_77",
+      "kind": "t",
+      "default": "A little sunshine. A little relaxation. A whole new experience.",
+      "label": "ht-book · p · A little sunshine. A little relaxation. A who"
+    },
+    {
+      "name": "shades_text_78",
+      "kind": "t",
+      "default": "Discover the joy of staying by the sea and make your next getaway a Shades getaway.",
+      "label": "ht-book · p · Discover the joy of staying by the sea and ma"
+    },
+    {
+      "name": "shades_text_79",
+      "kind": "t",
+      "default": "We look forward to welcoming you.",
+      "label": "ht-book · p · We look forward to welcoming you."
+    },
+    {
+      "name": "shades_text_80",
+      "kind": "t",
+      "default": "Stay",
+      "label": "ht-book · label · Stay"
+    },
+    {
+      "name": "shades_text_81",
+      "kind": "t",
+      "default": "Single Room",
+      "label": "ht-book · option · Single Room"
+    },
+    {
+      "name": "shades_text_82",
+      "kind": "t",
+      "default": "Double Room",
+      "label": "ht-book · option · Double Room"
+    },
+    {
+      "name": "shades_text_83",
+      "kind": "t",
+      "default": "Triple Room",
+      "label": "ht-book · option · Triple Room"
+    },
+    {
+      "name": "shades_text_84",
+      "kind": "t",
+      "default": "Single-Bedroom Chalet",
+      "label": "ht-book · option · Single-Bedroom Chalet"
+    },
+    {
+      "name": "shades_text_85",
+      "kind": "t",
+      "default": "Double-Bedroom Chalet",
+      "label": "ht-book · option · Double-Bedroom Chalet"
+    },
+    {
+      "name": "shades_text_86",
+      "kind": "t",
+      "default": "Glamping Pods",
+      "label": "ht-book · option · Glamping Pods"
+    },
+    {
+      "name": "shades_text_87",
+      "kind": "t",
+      "default": "Check-in",
+      "label": "ht-book · b · Check-in"
+    },
+    {
+      "name": "shades_text_88",
+      "kind": "t",
+      "default": "Select a date",
+      "label": "ht-book · span · Select a date"
+    },
+    {
+      "name": "shades_text_89",
+      "kind": "t",
+      "default": "Nights",
+      "label": "ht-book · b · Nights"
+    },
+    {
+      "name": "shades_text_90",
+      "kind": "t",
+      "default": "1 night",
+      "label": "ht-book · span · 1 night"
+    },
+    {
+      "name": "shades_text_91",
+      "kind": "t",
+      "default": "Guests",
+      "label": "ht-book · b · Guests"
+    },
+    {
+      "name": "shades_text_92",
+      "kind": "t",
+      "default": "2 guests",
+      "label": "ht-book · span · 2 guests"
+    },
+    {
+      "name": "shades_text_93",
+      "kind": "t",
+      "default": "Book your Stay",
+      "label": "ht-book · span · Book your Stay"
+    },
+    {
+      "name": "shades_text_94",
+      "kind": "t",
+      "default": "Contact us",
+      "label": "sec ht-contact · p · Contact us"
+    },
+    {
+      "name": "shades_text_95",
+      "kind": "t",
+      "default": "We Are Here for You",
+      "label": "sec ht-contact · h2 · We Are Here for You"
+    },
+    {
+      "name": "shades_text_96",
+      "kind": "t",
+      "default": "Planning your stay, celebrating a special occasion or looking to discover more about Shades Hotel?",
+      "label": "sec ht-contact · p · Planning your stay, celebrating a special occ"
+    },
+    {
+      "name": "shades_text_97",
+      "kind": "t",
+      "default": "Our team is always happy to assist you and help make your experience truly memorable.",
+      "label": "sec ht-contact · p · Our team is always happy to assist you and he"
+    },
+    {
+      "name": "shades_text_98",
+      "kind": "t",
+      "default": "Get in Touch",
+      "label": "sec ht-contact · span · Get in Touch"
+    },
+    {
+      "name": "shades_text_99",
+      "kind": "t",
+      "default": "Our Hospitality Philosophy",
+      "label": "sec sec-paper ht-philo · h2 · Our Hospitality Philosophy"
+    },
+    {
+      "name": "shades_text_100",
+      "kind": "t",
+      "default": "At Shades Hotel, we believe that true hospitality goes beyond providing exceptional service. It is about how we make our guests feel.",
+      "label": "sec sec-paper ht-philo · p · At Shades Hotel, we believe that true hospita"
+    },
+    {
+      "name": "shades_text_101",
+      "kind": "t",
+      "default": "It is reflected in the warmth of our welcome, our attention to the smallest details, and the genuine care that makes every visit special.",
+      "label": "sec sec-paper ht-philo · p · It is reflected in the warmth of our welcome,"
+    },
+    {
+      "name": "shades_text_102",
+      "kind": "t",
+      "default": "Our team is dedicated to creating a comfortable, enjoyable and memorable stay, allowing you to cherish every moment and create memories that last long after your departure.",
+      "label": "sec sec-paper ht-philo · p · Our team is dedicated to creating a comfortab"
     },
     {
       "name": "shades_image_1",
       "kind": "i",
       "default": "{{asset}}/img/hero-hotel-1200.webp",
       "label": "Image · Checking in at the Shades Beach reception"
+    },
+    {
+      "name": "shades_link_13",
+      "kind": "u",
+      "default": "{{route:en:book/stay}}?kind=hotel",
+      "label": "Link · {{t:shades_text_3}}"
+    },
+    {
+      "name": "shades_link_14",
+      "kind": "u",
+      "default": "{{route:en:}}",
+      "label": "Link · {{t:shades_text_4}}"
+    },
+    {
+      "name": "shades_image_5",
+      "kind": "i",
+      "default": "{{asset}}/img/hotel-lobby-1200.webp",
+      "label": "Image · The lobby at Shades Beach"
+    },
+    {
+      "name": "shades_image_6",
+      "kind": "i",
+      "default": "{{asset}}/img/t-2300-1200.webp",
+      "label": "Image · An evening walk through the gardens"
+    },
+    {
+      "name": "shades_link_15",
+      "kind": "u",
+      "default": "#room-list",
+      "label": "Link · {{t:shades_text_23}}"
     },
     {
       "name": "shades_link_1",
@@ -164,19 +662,19 @@
       "name": "shades_link_2",
       "kind": "u",
       "default": "{{route:en:stay/hotel/single-room}}",
-      "label": "Link · {{t:shades_text_5}}"
+      "label": "Link · {{t:shades_text_25}}"
     },
     {
       "name": "shades_link_3",
       "kind": "u",
       "default": "{{route:en:book/stay}}?type=hotel-1",
-      "label": "Link · {{t:shades_text_8}}"
+      "label": "Link · {{t:shades_text_28}}"
     },
     {
       "name": "shades_link_4",
       "kind": "u",
       "default": "{{route:en:stay/hotel/single-room}}",
-      "label": "Link · {{t:shades_text_9}}"
+      "label": "Link · {{t:shades_text_29}}"
     },
     {
       "name": "shades_link_5",
@@ -194,19 +692,19 @@
       "name": "shades_link_6",
       "kind": "u",
       "default": "{{route:en:stay/hotel/double-room}}",
-      "label": "Link · {{t:shades_text_11}}"
+      "label": "Link · {{t:shades_text_31}}"
     },
     {
       "name": "shades_link_7",
       "kind": "u",
       "default": "{{route:en:book/stay}}?type=hotel-2",
-      "label": "Link · {{t:shades_text_14}}"
+      "label": "Link · {{t:shades_text_34}}"
     },
     {
       "name": "shades_link_8",
       "kind": "u",
       "default": "{{route:en:stay/hotel/double-room}}",
-      "label": "Link · {{t:shades_text_15}}"
+      "label": "Link · {{t:shades_text_35}}"
     },
     {
       "name": "shades_link_9",
@@ -224,19 +722,91 @@
       "name": "shades_link_10",
       "kind": "u",
       "default": "{{route:en:stay/hotel/triple-room}}",
-      "label": "Link · {{t:shades_text_17}}"
+      "label": "Link · {{t:shades_text_37}}"
     },
     {
       "name": "shades_link_11",
       "kind": "u",
       "default": "{{route:en:book/stay}}?type=hotel-3",
-      "label": "Link · {{t:shades_text_20}}"
+      "label": "Link · {{t:shades_text_40}}"
     },
     {
       "name": "shades_link_12",
       "kind": "u",
       "default": "{{route:en:stay/hotel/triple-room}}",
-      "label": "Link · {{t:shades_text_21}}"
+      "label": "Link · {{t:shades_text_41}}"
+    },
+    {
+      "name": "shades_image_7",
+      "kind": "i",
+      "default": "{{asset}}/img/f-beach-1200.webp",
+      "label": "Image · Guests walking on the beach at Shades"
+    },
+    {
+      "name": "shades_link_16",
+      "kind": "u",
+      "default": "{{route:en:experience}}#beach",
+      "label": "Link · {{t:shades_text_48}}"
+    },
+    {
+      "name": "shades_image_8",
+      "kind": "i",
+      "default": "{{asset}}/img/ev-food-1200.webp",
+      "label": "Image · Lunch at the restaurant"
+    },
+    {
+      "name": "shades_link_17",
+      "kind": "u",
+      "default": "{{route:en:experience}}#fnb",
+      "label": "Link · {{t:shades_text_55}}"
+    },
+    {
+      "name": "shades_image_9",
+      "kind": "i",
+      "default": "{{asset}}/img/f-pool-1200.webp",
+      "label": "Image · Guests in the pool"
+    },
+    {
+      "name": "shades_link_18",
+      "kind": "u",
+      "default": "{{route:en:experience}}",
+      "label": "Link · {{t:shades_text_61}}"
+    },
+    {
+      "name": "shades_image_10",
+      "kind": "i",
+      "default": "{{asset}}/img/ev-music-1200.webp",
+      "label": "Image · Live music at night at Shades Beach"
+    },
+    {
+      "name": "shades_link_19",
+      "kind": "u",
+      "default": "{{route:en:contact}}#message",
+      "label": "Link · {{t:shades_text_67}}"
+    },
+    {
+      "name": "shades_link_20",
+      "kind": "u",
+      "default": "{{route:en:whats-on}}",
+      "label": "Link · {{t:shades_text_73}}"
+    },
+    {
+      "name": "shades_image_11",
+      "kind": "i",
+      "default": "{{asset}}/img/g-silhouettes-1200.webp",
+      "label": "Image · Page image"
+    },
+    {
+      "name": "shades_link_21",
+      "kind": "u",
+      "default": "{{route:en:book/stay}}?type=hotel-2",
+      "label": "Link · {{t:shades_text_91}}"
+    },
+    {
+      "name": "shades_link_22",
+      "kind": "u",
+      "default": "{{route:en:contact}}",
+      "label": "Link · {{t:shades_text_96}}"
     }
   ]
 }
