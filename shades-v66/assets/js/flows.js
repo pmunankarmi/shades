@@ -254,21 +254,8 @@
       state.quote = null;
     }
     function onRequest() { return API.isRequestOnly(state.type); }
-    /* the hotel is not in Shades' system yet: on the real site its request goes to them on WhatsApp instead */
-    function byWhatsApp() { return onRequest() && !API.mock; }
-    function hotelText() {
-      var end = API.addDays(state.checkin, state.nights);
-      var text = isAr ? 'مرحبًا، أرغب في حجز ' + tname() + ' في فندق شيدز. تاريخ الوصول ' + S.fmtDate(state.checkin) + '، وتاريخ المغادرة ' + S.fmtDate(end) + '، وعدد الضيوف ' + state.guests + '.'
-        : 'Hello, I would like to book a ' + tname() + ' at the Shades hotel.\nCheck-in: ' + S.fmtDate(state.checkin) + '\nCheck-out: ' + S.fmtDate(end) + '\nGuests: ' + state.guests;
-      var primary = state.gdata.g0 || {};
-      for (var i = 0; i < state.guests; i++) {
-        var guest = state.gdata['g' + i] || {}, name = [guest.forename, guest.surname].filter(Boolean).join(' ');
-        if (name) text += '\n' + (i ? I.guestN.replace('{n}', i + 1) : I.primaryGuest) + ': ' + name;
-      }
-      if (primary.phone) text += '\n' + (isAr ? 'الجوّال: ' : 'Mobile: ') + primary.phone;
-      if (primary.email) text += '\n' + (isAr ? 'البريد الإلكتروني: ' : 'Email: ') + primary.email;
-      return text;
-    }
+    var hotelReference = null;
+    function localHotel() { return onRequest() && API.mode === 'wordpress'; }
     function hotelGuest(prefix, title, guest, primary) {
       guest = guest || {};
       return '<div class="card"><h3>' + esc(title) + '</h3><div class="grid-2">' +
@@ -289,7 +276,7 @@
     /* the system gives one price for the whole stay, the snapshot one per night */
     function nightRow(n, short) { return n.count > 1 ? S.nightsLabel(n.count) : S.fmtDate(n.date, short); }
     function render() {
-      stepper(stepRoot, byWhatsApp() ? steps.slice(0, 5).concat([isAr ? 'إرسال الطلب' : 'Send request']) : steps, state.step); var h = '';
+      stepper(stepRoot, localHotel() ? steps.slice(0, 5).concat([isAr ? 'تم استلام الطلب' : 'Request received']) : steps, state.step); var h = '';
       if (state.step === 0) {
         h = '<div class="pane-h"><h2>' + (isAr ? 'اختر مكان إقامتك' : 'Choose your stay') + '</h2></div>' +
           ['hotel', 'chalet', 'glamping'].map(function (kind) {
@@ -303,23 +290,23 @@
           fld('checkin', I.checkIn, state.checkin ? S.fmtDate(state.checkin, true) : I.selectDate, 'cal') + fld('nights', isAr ? 'عدد الليالي' : 'Nights', S.nightsLabel(state.nights), 'moon') + fld('sguests', isAr ? 'الضيوف' : 'Guests', S.guestsLabel(state.guests), 'users') + '</div></div>' + nav(true, true);
       } else if (state.step === 2 && onRequest()) {
         h = '<div class="pane-h"><h2>' + (isAr ? 'راجع طلبك' : 'Review your request') + '</h2></div>' + kv([[isAr ? 'الغرفة' : 'Room', tname()], [I.checkIn, S.fmtDate(state.checkin)], [I.checkOut, S.fmtDate(API.addDays(state.checkin, state.nights))], [isAr ? 'عدد الليالي' : 'Nights', S.nightsLabel(state.nights)], [isAr ? 'الضيوف' : 'Guests', S.guestsLabel(state.guests)], [isAr ? 'السعر' : 'Price', I.onRequest]]) +
-          '<div class="alert alert-info">' + ico('alert') + '<span>' + (byWhatsApp() ? (isAr ? 'أرسل طلبك عبر واتساب، وسنؤكّد لك حجز الغرفة وسعرها في المحادثة نفسها. لا يلزم الدفع الآن.' : 'Send your request on WhatsApp and Shades confirms the room and its price there. You pay nothing now.') : isAr ? 'سنؤكّد لك حجز الغرفة وسعرها عبر البريد الإلكتروني. لا يلزم الدفع الآن.' : 'Shades confirms the room and its price by email. You pay nothing now.') + '</span></div>' +
+          '<div class="alert alert-info">' + ico('alert') + '<span>' + (localHotel() ? (isAr ? 'سيُحفظ طلبك ليراجعه فريق شيدز ويؤكّد توافر الغرفة وسعرها. لا يلزم الدفع الآن.' : 'Your hotel request will be saved for Shades to review and confirm the room and price. You pay nothing now.') : isAr ? 'سنؤكّد لك حجز الغرفة وسعرها عبر البريد الإلكتروني. لا يلزم الدفع الآن.' : 'Shades confirms the room and its price by email. You pay nothing now.') + '</span></div>' +
           nav(true, true);
       } else if (state.step === 2) {
         h = '<div class="pane-h"><h2>' + (isAr ? 'التوافر والسعر' : 'Availability & price') + '</h2></div><div class="card"><div data-avail class="avail wait"><i></i>' + I.checking + '</div><div data-price style="margin-top:14px"><div class="skel" style="height:110px"></div></div></div>' +
           '<div class="alert alert-warn">' + ico('alert') + '<span>' + I.deposit + '</span></div>' + promoBox(state) + nav(true, true);
       } else if (state.step === 3) {
-        h = '<div class="pane-h"><h2>' + I.guestDetails + '</h2></div>' + (byWhatsApp() ? hotelGuest('g0', I.primaryGuest, state.gdata.g0, true) : guestBlock('g0', I.primaryGuest, typed(state.gdata.g0 || {})));
-        for (var gi = 1; gi < state.guests; gi++) h += byWhatsApp() ? hotelGuest('g' + gi, I.guestN.replace('{n}', gi + 1), state.gdata['g' + gi], false) : guestBlock('g' + gi, I.guestN.replace('{n}', gi + 1), Object.assign({ contact: false }, typed(state.gdata['g' + gi] || {})));
+        h = '<div class="pane-h"><h2>' + I.guestDetails + '</h2></div>' + (localHotel() ? hotelGuest('g0', I.primaryGuest, state.gdata.g0, true) : guestBlock('g0', I.primaryGuest, typed(state.gdata.g0 || {})));
+        for (var gi = 1; gi < state.guests; gi++) h += localHotel() ? hotelGuest('g' + gi, I.guestN.replace('{n}', gi + 1), state.gdata['g' + gi], false) : guestBlock('g' + gi, I.guestN.replace('{n}', gi + 1), Object.assign({ contact: false }, typed(state.gdata['g' + gi] || {})));
         h += nav(true, true);
       } else if (state.step === 4) {
         var q = state.quote || {};
         h = '<div class="pane-h"><h2>' + (isAr ? 'أكّد طلبك' : 'Confirm your request') + '</h2><p>' + (onRequest() ? (isAr ? 'سنرسل لك التأكيد والسعر عبر البريد الإلكتروني، ثم يمكنك السداد.' : 'Shades replies by email with the confirmation and the price. You pay after that.') : L(D.site.booking.payment_note)) + '</p></div>' +
-          kv([[isAr ? 'الإقامة' : 'Stay', tname()], [I.checkIn, S.fmtDate(state.checkin)], [I.checkOut, S.fmtDate(API.addDays(state.checkin, state.nights))], [isAr ? 'الضيوف' : 'Guests', S.guestsLabel(state.guests)]].concat(onRequest() ? [[isAr ? 'السعر' : 'Price', I.onRequest]] : [[I.total, q.totalWithTaxes ? S.fmtMoney(q.totalWithTaxes) : ''], [isAr ? 'مبلغ التأمين' : 'Deposit', S.fmtMoney(D.stays.deposit_sar) + ' ' + (isAr ? 'نقدًا عند الوصول' : 'cash on arrival')]])) + termsBox(onRequest() ? 'hotel' : 'stay') + (byWhatsApp() ? '<div class="pane-nav"><button type="button" class="btn btn-outline" data-back><span>' + I.back + '</span></button><button type="button" class="btn btn-primary btn-lg" data-prepare-hotel><span>' + (isAr ? 'تجهيز الطلب' : 'Prepare request') + '</span>' + ico('arrow') + '</button></div>' : submitBtn());
-      } else if (byWhatsApp()) {
-        h = '<div class="pane-h"><h2>' + (isAr ? 'طلب الفندق جاهز' : 'Your hotel request is ready') + '</h2><p>' + (isAr ? 'افتح واتساب لإرسال التفاصيل إلى شيدز. لم يُرسل طلبك بعد، وسيؤكّد شيدز توافر الغرفة والسعر.' : 'Open WhatsApp to send your details to Shades. Your request has not been sent yet; Shades will confirm the room and price.') + '</p></div>' +
-          kv([[isAr ? 'الغرفة' : 'Room', tname()], [I.checkIn, S.fmtDate(state.checkin)], [I.checkOut, S.fmtDate(API.addDays(state.checkin, state.nights))], [isAr ? 'الضيوف' : 'Guests', S.guestsLabel(state.guests)], [I.primaryGuest, [state.gdata.g0.forename, state.gdata.g0.surname].join(' ')]]) +
-          '<div class="pane-nav"><button type="button" class="btn btn-outline" data-back><span>' + I.back + '</span></button><a class="btn btn-primary btn-lg" data-hotel-wa href="' + esc(waLink(hotelText())) + '" target="_blank" rel="noopener" data-track="hotel_whatsapp"><span>' + (isAr ? 'إرسال عبر واتساب' : 'Send on WhatsApp') + '</span>' + ico('arrow') + '</a></div>';
+          kv([[isAr ? 'الإقامة' : 'Stay', tname()], [I.checkIn, S.fmtDate(state.checkin)], [I.checkOut, S.fmtDate(API.addDays(state.checkin, state.nights))], [isAr ? 'الضيوف' : 'Guests', S.guestsLabel(state.guests)]].concat(onRequest() ? [[isAr ? 'السعر' : 'Price', I.onRequest]] : [[I.total, q.totalWithTaxes ? S.fmtMoney(q.totalWithTaxes) : ''], [isAr ? 'مبلغ التأمين' : 'Deposit', S.fmtMoney(D.stays.deposit_sar) + ' ' + (isAr ? 'نقدًا عند الوصول' : 'cash on arrival')]])) + termsBox(onRequest() ? 'hotel' : 'stay') + (localHotel() ? '<div class="pane-nav"><button type="button" class="btn btn-outline" data-back><span>' + I.back + '</span></button><button type="button" class="btn btn-primary btn-lg" data-submit-hotel><span>' + (isAr ? 'إرسال طلب الفندق' : 'Send hotel request') + '</span>' + ico('arrow') + '</button></div>' : submitBtn());
+      } else if (localHotel()) {
+        h = '<div class="pane-h"><h2>' + (isAr ? 'تم استلام طلب الفندق' : 'Hotel request received') + '</h2><p>' + (isAr ? 'حُفظ طلبك وهو بانتظار التأكيد. سيتواصل معك فريق شيدز لتأكيد الغرفة والسعر. لم يُخصم أي مبلغ.' : 'Your request has been saved and is pending confirmation. Shades will contact you to confirm the room and price. Nothing has been charged.') + '</p></div>' +
+          kv([[isAr ? 'رقم الطلب' : 'Request reference', 'H-' + hotelReference], [isAr ? 'الحالة' : 'Status', isAr ? 'بانتظار التأكيد' : 'Pending confirmation'], [isAr ? 'الغرفة' : 'Room', tname()], [I.checkIn, S.fmtDate(state.checkin)], [I.checkOut, S.fmtDate(API.addDays(state.checkin, state.nights))], [isAr ? 'الضيوف' : 'Guests', S.guestsLabel(state.guests)], [I.primaryGuest, [state.gdata.g0.forename, state.gdata.g0.surname].join(' ')]]) +
+          '<div class="btn-row"><a class="btn btn-outline" href="' + esc(D.routes.home) + '">' + (isAr ? 'الرئيسية' : 'Home') + '</a></div>';
       } else h = '<div class="pane-h"><h2>' + I.reqSent + '</h2></div><div data-conf></div>';
       pane.innerHTML = h; pane.classList.add('is-on'); wire(); renderSide(); scrollTop(root);
     }
@@ -353,9 +340,15 @@
       });
       wirePromo(pane, state, { CategoryType: 'accommodation' }, save, quote);
       if (state.step === 2 && !onRequest()) { $('[data-next]', pane).disabled = true; quote(); }
-      var prepare = $('[data-prepare-hotel]', pane); if (prepare) prepare.addEventListener('click', function () {
-        if (!agreed(pane)) return;
-        state.step = 5; render(); scrollTop(root);
+      var hotelSubmit = $('[data-submit-hotel]', pane); if (hotelSubmit) hotelSubmit.addEventListener('click', function () {
+        if (!agreed(pane) || hotelSubmit.disabled) return;
+        hotelSubmit.disabled = true; hotelSubmit.querySelector('span').textContent = I.submitting;
+        var guests = []; for (var i = 0; i < state.guests; i++) guests.push(state.gdata['g' + i] || {});
+        var saveRequest = typeof API.createHotelRequest === 'function' ? API.createHotelRequest({type:state.type,checkin:state.checkin,checkout:API.addDays(state.checkin,state.nights),guests:guests}) : Promise.reject(new Error(isAr ? 'يرجى تحديث إضافة ربط الحجز لتفعيل طلبات الفندق.' : 'Update the booking connector to enable WordPress hotel requests.'));
+        saveRequest.then(function (r) {
+          if (!r || !Number.isInteger(r.HotelRequest) || r.HotelRequest < 1 || r.status !== 'pending_confirmation' || r.destination !== 'wordpress') throw new Error(isAr ? 'لم يتم تأكيد حفظ طلب الفندق. حاول إرسال الطلب نفسه مرة أخرى.' : 'Your hotel request was not confirmed. Retry the same request.');
+          hotelReference = r.HotelRequest; S.store('stay', null); state.step = 5; render(); S.track('hotel_request_saved', {reference:hotelReference});
+        }).catch(function (error) { hotelSubmit.disabled = false; hotelSubmit.querySelector('span').textContent = isAr ? 'إرسال طلب الفندق' : 'Send hotel request'; showReasons(pane, {Message:error.message}); });
       });
       var sub = $('[data-submit]', pane); if (sub) sub.addEventListener('click', function () {
         if (!agreed(pane)) return;

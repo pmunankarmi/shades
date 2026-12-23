@@ -11,8 +11,19 @@
  api.mode='wordpress';api.mock=false;api.sends=enabled;api.base='';api.ready=Promise.resolve();api.isOpenDate=function(){return false;};api.maxNights=function(){return 14;};
  api.login=api.register=api.createMembership=function(){return Promise.reject(new Error(d.lang==='ar'?'يرجى التواصل مع شيدز بخصوص الحساب أو العضوية.':'Please contact Shades for account access or membership applications.'));};
  api.getTimeslots=function(){return Promise.resolve(d.timeslots.filter(function(s){return !s.date||s.date>=api.iso(new Date());}));};api.getAnnouncement=function(){return Promise.resolve({});};api.validateReferral=function(){return Promise.resolve({Valid:false});};api.getStayOpenDates=function(){return Promise.resolve([]);};api.getVisitPrices=function(){return Promise.resolve(null);};
- ['getVisitAvailability','getVisitPrice','getVisitQuoteForGuests','getStayAvailability','getStayPrice','createVisit','createStay','calendarBatch'].forEach(function(name){api[name]=unavailable;});
+ ['createHotelRequest','getVisitAvailability','getVisitPrice','getVisitQuoteForGuests','getStayAvailability','getStayPrice','createVisit','createStay','calendarBatch'].forEach(function(name){api[name]=unavailable;});
  if(!enabled){if(d.memberships){d.memberships.packages=[];api.membershipError=message;if(document.querySelectorAll){document.querySelectorAll('[data-membership-price]').forEach(function(el){el.textContent=d.lang==='ar'?'غير متاح':'Unavailable';});}}if(document.querySelector('[data-steps],#qb,[data-stay]')){var n=document.createElement('div');n.className='shades-booking-notice';n.setAttribute('role','status');n.textContent=message;document.body.appendChild(n);}return;}
+ // Hotel enquiries are stored only in WordPress, with their own local reference.
+ api.createHotelRequest=async function(p){
+  if(typeof c.hotelRequest!=='function')throw new Error(d.lang==='ar'?'يرجى تحديث إضافة ربط الحجز لتفعيل طلبات الفندق.':'Update the booking connector to enable WordPress hotel requests.');
+  var agree=document.getElementById('agree');if(!agree||!agree.checked)throw new Error(d.i18n.agree);
+  if(busy.hotel)throw new Error('A hotel request is already being saved.');
+  var payload={SearchType:p.type,SearchDateStart:p.checkin,SearchDateEnd:p.checkout,agreement:true,guests:p.guests.map(function(g,i){var guest={forename:g.forename,surname:g.surname};if(!i){guest.phone=g.phone;guest.email=g.email;}return guest;})};
+  busy.hotel=true;
+  try{keys.hotel=keys.hotel||c.newKey();remember();var r=await c.hotelRequest(payload,keys.hotel);if(!r||!Number.isInteger(r.HotelRequest)||r.HotelRequest<1||r.status!=='pending_confirmation'||r.destination!=='wordpress')throw new Error('Your hotel request was not confirmed. Retry the same request.');keys.hotel=null;remember();return r;}
+  catch(e){if([400,422,429].includes(e.status)){keys.hotel=null;remember();}throw e;}
+  finally{busy.hotel=false;}
+ };
  // Guest account cookies remain on the WordPress server, scoped to this visitor.
  if(typeof c.membership==='function'){
   api.membershipReadOnly=!!(window.ShadesBookingConfig&&window.ShadesBookingConfig.membershipReadOnly);

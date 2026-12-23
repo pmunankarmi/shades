@@ -22,7 +22,7 @@ Only the expected published release asset is accepted. Downloaded ZIPs are check
 
 The booking launcher and stay form retain the supplied design. Chalets, villas and glamping use the configured service for availability, dates, prices and booking requests. No demo rates or simulated confirmation are used in WordPress.
 
-Hotel requests follow the same six stages: room, dates, review, guest details, terms and request handoff. Hotel room rates are confirmed by Shades. The final screen prepares a WhatsApp message with room, dates, guest names and the primary contact; it does not send a message automatically or claim a booking was saved. No hotel pricing or creation endpoint is called. Hotel requests are not saved as service bookings or WordPress booking records. Guest identity/passport numbers are not collected for this handoff. English and Arabic are supported.
+Hotel requests follow the same six stages: room, dates, review, guest details, terms and receipt. With Booking Connector 1.11.0 or newer, Send hotel request saves names, dates and primary contact in WordPress only. Guests receive a local H- reference with Pending confirmation status after a successful save. Staff can review requests in Shades Booking → Hotel Requests. No WhatsApp handoff, service booking, hotel quote, payment or automatic confirmation email is created. Hotel room availability and price require staff confirmation. Guest identity/passport numbers are not collected. English and Arabic are supported. Update the connector before updating the theme; old connectors show an update-required message rather than falling back to WhatsApp or the live booking API.
 
 ## Release workflow
 
