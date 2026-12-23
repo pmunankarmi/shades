@@ -43,5 +43,16 @@ check(Shades_Theme_GitHub_Updates::download('prior',$package,null,['theme'=>'sha
 check(Shades_Theme_GitHub_Updates::download(false,$package,null,['theme'=>'other'])===false,'other theme downloads untouched');
 Shades_Theme_GitHub_Updates::clear(null,['type'=>'plugin','plugins'=>['other']]);check(get_site_transient(Shades_Theme_GitHub_Updates::CACHE)!==false,'plugin updates do not clear theme cache');
 Shades_Theme_GitHub_Updates::clear(null,['type'=>'theme','themes'=>['shades-v66']]);check(get_site_transient(Shades_Theme_GitHub_Updates::CACHE)===false,'theme update clears metadata cache');
+fixture($body);$GLOBALS['installed']='1.0.3';Shades_Theme_GitHub_Updates::refresh();$requests=count($GLOBALS['requests']);
+Shades_Theme_GitHub_Updates::refresh();check(count($GLOBALS['requests'])===$requests,'ordinary admin visits remain throttled');
+$GLOBALS['pagenow']='update-core.php';$_GET['force-check']='1';
+$new=$body;$new['tag_name']='v1.2.2';$new['assets'][0]['browser_download_url']='https://github.com/pmunankarmi/shades/releases/download/v1.2.2/shades-v66.zip';
+$GLOBALS['response']=['status'=>200,'body'=>json_encode($new)];
+Shades_Theme_GitHub_Updates::refresh();
+check(count($GLOBALS['requests'])===$requests+1,'native Check again fetches fresh GitHub data despite cached metadata and throttle');
+check(get_site_transient('update_themes')->response['shades-v66']['new_version']==='1.2.2','native Check again exposes the new release');
+$GLOBALS['can_update']=false;$requests=count($GLOBALS['requests']);Shades_Theme_GitHub_Updates::refresh();
+check(count($GLOBALS['requests'])===$requests,'unauthorized visitors cannot force a release check');
+unset($_GET['force-check']);$GLOBALS['can_update']=true;
 check(!array_intersect(['admin_menu','admin_notices','admin_post_shades_theme_check_updates'],$GLOBALS['hooks']),'no updater menu, notice or button endpoint');
 echo "Passed $checks native theme updater checks; no external requests.\n";

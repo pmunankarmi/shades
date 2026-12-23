@@ -54,7 +54,13 @@ final class Shades_Theme_GitHub_Updates {
 
     /** Refresh only this theme's native update entry, without any custom admin UI. */
     public static function refresh() {
-        if (!current_user_can('update_themes') || get_site_transient(self::CHECKED)) { return; }
+        if (!current_user_can('update_themes')) { return; }
+        // WordPress's own "Check again" must bypass both layers of our cache.
+        if (($GLOBALS['pagenow'] ?? '') === 'update-core.php' && ($_GET['force-check'] ?? '') === '1') {
+            delete_site_transient(self::CACHE);
+            delete_site_transient(self::CHECKED);
+        }
+        if (get_site_transient(self::CHECKED)) { return; }
         set_site_transient(self::CHECKED, 1, 15 * MINUTE_IN_SECONDS);
         $theme = wp_get_theme(self::SLUG);
         if (!$theme->exists()) { return; }
