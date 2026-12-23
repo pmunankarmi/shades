@@ -94,9 +94,11 @@
   }catch(e){if(e.status&&[400,422,429].includes(e.status))keys[kind]=null;else if(keys[kind]){uncertain[kind]=true;e.Unsure=true;}if(e.status===429)e.Busy=true;throw e;}finally{busy[kind]=false;remember();}
  }
  api.reviewed={};var visitPrice=api.getVisitPrice,visitGuests=api.getVisitQuoteForGuests,stayPrice=api.getStayPrice;
- // Remember the quote displayed by the form for the final price check.
- api.getVisitPrice=function(){return visitPrice.apply(api,arguments).then(function(q){api.reviewed.visit=q;return q;});};
- api.getVisitQuoteForGuests=function(){return visitGuests.apply(api,arguments).then(function(q){api.reviewed.visit=q;return q;});};
- api.getStayPrice=function(){return stayPrice.apply(api,arguments).then(function(q){api.reviewed.stay=q;return q;});};
+ // Only the latest requested quote may become the reviewed price.
+ var reviewSequence={visit:0,stay:0};
+ function reviewQuote(kind,work,args){var sequence=++reviewSequence[kind];api.reviewed[kind]=null;return work.apply(api,args).then(function(q){if(sequence===reviewSequence[kind])api.reviewed[kind]=q;return q;});}
+ api.getVisitPrice=function(){return reviewQuote('visit',visitPrice,arguments);};
+ api.getVisitQuoteForGuests=function(){return reviewQuote('visit',visitGuests,arguments);};
+ api.getStayPrice=function(){return reviewQuote('stay',stayPrice,arguments);};
  api.createVisit=function(p){return submit('visit',p);};api.createStay=function(p){return submit('stay',p);};
 })();

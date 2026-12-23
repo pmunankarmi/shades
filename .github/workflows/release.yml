@@ -29,6 +29,7 @@ jobs:
           node tests/confirmation-test.cjs
           node tests/stay-flow-test.cjs
           node tests/hotel-bridge-test.cjs
+          node tests/booking-errors-test.cjs
           python3 tests/layout-test.py
       - name: Validate installable package
         run: python3 scripts/build-release.py

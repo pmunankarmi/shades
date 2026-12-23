@@ -76,6 +76,7 @@
     if (r && r.Changed) return [I.priceChanged];
     if (r && r.Busy) return [isAr ? 'تجاوزت عدد المحاولات المسموح به. انتظر دقيقة ثم حاول مجددًا.' : 'Too many attempts. Wait a minute and try again.'];
     if (r && typeof r.Message === 'string') return [r.Message];
+    if (API.mode === 'wordpress' && r && typeof r.message === 'string') return [r.message];
     var what = isAr ? { forename: 'الاسم الأول', surname: 'اسم العائلة', gender: 'الجنس', age: 'الفئة العمرية', email: 'البريد الإلكتروني', phone: 'رقم الجوّال', 'id number': 'رقم الهوية', title: 'اللقب', relationship: 'صلة القرابة أو العلاقة', 'date of birth': 'تاريخ الميلاد', 'id type': 'نوع الهوية', nationality: 'الجنسية', residency: 'مكان الإقامة', address: 'عنوان السكن', 'job title': 'المسمّى الوظيفي', 'company name': 'الشركة', image: 'الصورة الشخصية' }
       : { forename: 'first name', surname: 'last name', gender: 'gender', age: 'age group', email: 'email', phone: 'mobile number', 'id number': 'ID number', title: 'title', relationship: 'relationship', 'date of birth': 'date of birth', 'id type': 'ID type', nationality: 'nationality', residency: 'place of residence', address: 'home address', 'job title': 'job title', 'company name': 'company', image: 'photo' };
     var out = [], other = false;
@@ -152,7 +153,9 @@
     /* a period Shades no longer sells is not carried over */
     if (!API.mock && !S.slotByName(state.slot)) state.slot = API.mode==='wordpress' ? null : (D.timeslots[0] || {}).name || null;
     function guestList() { var out = []; for (var i = 0, n = S.total(state.counts); i < n; i++) out.push(Object.assign({ isPrimary: i === 0 }, state.guests['g' + i] || {})); return out; }
+    var quoteSequence = 0;
     function render() {
+      quoteSequence++;
       stepper(stepRoot, steps, state.step); var h = '';
       if (state.step === 0) {
         h = '<div class="pane-h"><h2>' + (isAr ? 'اختر يوم الزيارة' : 'Pick your day') + '</h2></div><div class="card"><div class="fld-grid">' +
@@ -183,26 +186,31 @@
       summaryCard(side, I.dayAccess, rows, lines, tot, isAr ? 'يشمل السعر ضريبة القيمة المضافة. لن يُخصم أي مبلغ الآن.' : 'Includes VAT. Nothing is charged now.');
     }
     function quote() {
+      var sequence = ++quoteSequence;
       var av = $('[data-avail]', pane), pr = $('[data-price]', pane); if (!av) return;
       Promise.all([API.getVisitAvailability(state.date, S.total(state.counts)), API.getVisitPrice(state.date, state.slot, state.counts, state.promo)]).then(function (r) {
+        if (sequence !== quoteSequence) return;
         var ok = r[0] === 'Available' && !r[1].Error, full = r[0] === 'Unavailable', why = full ? I.fullDay : r[0] !== 'Available' ? (API.dayType(state.date) ? I.dateClosed : I.sunday) : r[1].NotSold ? I.notThatDay : I.priceUnavailable;
         av.className = 'avail ' + (ok ? 'ok' : 'no'); av.innerHTML = '<i></i>' + (full ? I.soldOut : r[0] !== 'Available' ? I.closed : ok ? I.available : I.notAvailable);
         state.quote = ok ? r[1] : null;
         if (ok) { var q = r[1]; pr.innerHTML = '<table class="rate-table"><tbody>' + q.lines.map(function (l) { return '<tr><td>' + l.n + ' × ' + I[l.cat] + '</td><td>' + S.fmtMoney(l.gross) + '</td></tr>'; }).join('') + (q.discount ? '<tr><td>' + I.promoApplied + '</td><td>−' + S.fmtMoney(Math.round(q.discount * 1.15)) + '</td></tr>' : '') + '<tr><td>' + I.vat + '</td><td>' + S.fmtMoney(q.vatAmount) + '</td></tr><tr><th>' + I.total + '</th><th>' + S.fmtMoney(q.totalWithTaxes) + '</th></tr></tbody></table><p class="tiny muted" style="margin-top:8px">' + (q.dayType === 'service' ? (isAr ? 'السعر من نظام الحجز' : 'Price from booking service') : q.dayType === 'weekend' ? I.weekend : I.weekday) + ' · ' + S.fmtDate(state.date) + '</p>'; $('[data-next]', pane).disabled = false; }
         else { pr.innerHTML = '<div class="alert alert-err">' + ico('alert') + '<span>' + why + '</span></div>'; $('[data-next]', pane).disabled = true; }
         renderSide();
-      }).catch(function (error) { av.className = 'avail no'; av.innerHTML = '<i></i>' + esc(error.message || I.priceUnavailable); pr.innerHTML = ''; $('[data-next]', pane).disabled = true; });
+      }).catch(function (error) { if (sequence !== quoteSequence) return; av.className = 'avail no'; av.innerHTML = '<i></i>' + esc(error.message || I.priceUnavailable); pr.innerHTML = ''; $('[data-next]', pane).disabled = true; });
     }
     /* Shades prices the guests as typed in the form, so the total is asked again with their real gender and age */
     function requote() {
+      var sequence = ++quoteSequence;
       var sub = $('[data-submit]', pane), box = $('[data-requote]', pane), was = state.quote && state.quote.totalWithTaxes; if (!sub || !box) return;
       sub.disabled = true;
       API.getVisitPrice(state.date, state.slot, guestList(), state.promo).then(function (q) {
+        if (sequence !== quoteSequence) return;
         if (q.Error) { box.innerHTML = '<div class="alert alert-err">' + ico('alert') + '<span>' + (q.NotSold ? I.notThatDay : I.priceUnavailable) + '</span></div>'; return; }
         sub.disabled = false; if (q.totalWithTaxes === was) return;
+        var agreement = $('#agree', pane); if (agreement) agreement.checked = false;
         state.quote = q; var rows = $$('.kv > div', pane); rows[rows.length - 1].querySelector('b').textContent = S.fmtMoney(q.totalWithTaxes); renderSide();
         box.innerHTML = '<div class="alert alert-info">' + ico('info') + '<span>' + I.newTotal.replace('{a}', S.fmtMoney(q.totalWithTaxes)).replace('{b}', S.fmtMoney(was || 0)) + '</span></div>';
-      }).catch(function () { box.innerHTML = '<div class="alert alert-err">' + ico('alert') + '<span>' + I.netError + '</span></div>'; });
+      }).catch(function () { if (sequence !== quoteSequence) return; box.innerHTML = '<div class="alert alert-err">' + ico('alert') + '<span>' + I.netError + '</span></div>'; });
     }
     function wire() {
       var fd = $('[data-fld="date"]', pane); if (fd) fd.addEventListener('click', function () { S.pickDate('visit', state.date, 1, function (iso) { state.date = iso; state.quote = null; save(); $('[data-out="date"]', pane).textContent = S.fmtDate(iso, true); renderSide(); }, null, null, S.total(state.counts)); });
@@ -223,7 +231,7 @@
       if (state.step === 1) { $('[data-next]', pane).disabled = true; quote(); }
       var sub = $('[data-submit]', pane); if (sub) sub.addEventListener('click', function () {
         if (!agreed(pane)) return;
-        sub.disabled = true; sub.querySelector('span').textContent = I.submitting;
+        sub.disabled = true; sub.querySelector('span').textContent = I.submitting; if (back) back.disabled = true;
         API.createVisit({ date: state.date, slot: state.slot, guests: guestList(), code: state.promo ? state.promo.code : '', referer: state.referer || '', hash: state.quote && state.quote.hash }).then(function (r) {
           if (!r.Created) throw r;
           S.track('booking_completed', { product: 'day', value: state.quote ? state.quote.totalWithTaxes : 0, currency: 'SAR' });
@@ -231,7 +239,7 @@
           confirmation($('[data-conf]', pane), r.Created, [[I.dayAccess, slotLabel()], [isAr ? 'التاريخ' : 'Date', S.fmtDate(state.date)], [isAr ? 'الضيوف' : 'Guests', S.guestSummary(state.counts)], [I.total, state.quote ? S.fmtMoney(state.quote.totalWithTaxes) : '']],
             isAr ? ['سنؤكّد طلبك عبر البريد الإلكتروني.', 'أحضر وثيقة هوية رسمية لكل ضيف.', 'الأولوية في استخدام كراسي التشمّس لمن يصل أولًا.'] : ['Shades confirms by email.', 'Bring an official ID for every guest.', 'Sunbeds are first come, first served.'],
             'Shades Beach: ' + slotLabel(), state.date);
-        }).catch(function (r) { sub.disabled = false; sub.querySelector('span').textContent = I.submit; showReasons(pane, r); });
+        }).catch(function (r) { if (back) back.disabled = false; sub.disabled = false; sub.querySelector('span').textContent = I.submit; showReasons(pane, r); });
       });
     }
     render();
@@ -275,7 +283,9 @@
     function tname() { return state.type ? L(byId[state.type].name) : '—'; }
     /* the system gives one price for the whole stay, the snapshot one per night */
     function nightRow(n, short) { return n.count > 1 ? S.nightsLabel(n.count) : S.fmtDate(n.date, short); }
+    var quoteSequence = 0;
     function render() {
+      quoteSequence++;
       stepper(stepRoot, localHotel() ? steps.slice(0, 5).concat([isAr ? 'تم استلام الطلب' : 'Request received']) : steps, state.step); var h = '';
       if (state.step === 0) {
         h = '<div class="pane-h"><h2>' + (isAr ? 'اختر مكان إقامتك' : 'Choose your stay') + '</h2></div>' +
@@ -317,14 +327,16 @@
       summaryCard(side, tname() === '—' ? (isAr ? 'إقامتك' : 'Your stay') : tname(), onRequest() ? rows.concat([[isAr ? 'السعر' : 'Price', I.onRequest]]) : rows, lines, tot, !state.type ? '' : onRequest() ? (isAr ? 'لا يلزم الدفع الآن.' : 'You pay nothing now.') : I.deposit + '.');
     }
     function quote() {
+      var sequence = ++quoteSequence;
       var av = $('[data-avail]', pane), pr = $('[data-price]', pane); if (!av) return;
       var end = API.addDays(state.checkin, state.nights);
       Promise.all([API.getStayAvailability(state.type, state.checkin, end, state.guests), API.getStayPrice(state.type, state.checkin, end, state.promo, state.guests)]).then(function (r) {
+        if (sequence !== quoteSequence) return;
         var ok = r[0] === 'Available' && !r[1].Error, full = r[0] === 'Unavailable'; av.className = 'avail ' + (ok ? 'ok' : 'no'); av.innerHTML = '<i></i>' + (ok ? I.available : full ? I.soldOut : I.closed); state.quote = ok ? r[1] : null;
         if (ok) { var q = r[1]; pr.innerHTML = '<table class="rate-table"><tbody>' + q.nights.map(function (n) { return '<tr><td>' + nightRow(n) + '</td><td>' + S.fmtMoney(n.rate) + '</td></tr>'; }).join('') + (q.discount ? '<tr><td>' + I.promoApplied + '</td><td>−' + S.fmtMoney(q.discount) + '</td></tr>' : '') + '<tr><td>' + I.vat + '</td><td>' + S.fmtMoney(q.vatAmount) + '</td></tr><tr><td>' + I.muni + '</td><td>' + S.fmtMoney(q.municipalityFeeAmount) + '</td></tr><tr><th>' + I.total + '</th><th>' + S.fmtMoney(q.totalWithTaxes) + '</th></tr></tbody></table>'; $('[data-next]', pane).disabled = false; }
         else { pr.innerHTML = '<div class="alert alert-err">' + ico('alert') + '<span>' + (full ? I.fullStay : isAr ? 'هذه الليالي غير متاحة. اختر تاريخًا آخر.' : 'Those nights are not open. Choose another date.') + '</span></div>'; $('[data-next]', pane).disabled = true; }
         renderSide();
-      }).catch(function (error) { av.className = 'avail no'; av.innerHTML = '<i></i>' + esc(error.message || I.priceUnavailable); pr.innerHTML = ''; $('[data-next]', pane).disabled = true; });
+      }).catch(function (error) { if (sequence !== quoteSequence) return; av.className = 'avail no'; av.innerHTML = '<i></i>' + esc(error.message || I.priceUnavailable); pr.innerHTML = ''; $('[data-next]', pane).disabled = true; });
     }
     function wire() {
       $$('[data-type]', pane).forEach(function (b) { b.addEventListener('click', function () { state.type = b.getAttribute('data-type'); fitType(); $$('[data-type]', pane).forEach(function (x) { x.setAttribute('aria-pressed', x === b); }); save(); renderSide(); S.track('stay_selected', { type: state.type }); }); });
@@ -342,17 +354,17 @@
       if (state.step === 2 && !onRequest()) { $('[data-next]', pane).disabled = true; quote(); }
       var hotelSubmit = $('[data-submit-hotel]', pane); if (hotelSubmit) hotelSubmit.addEventListener('click', function () {
         if (!agreed(pane) || hotelSubmit.disabled) return;
-        hotelSubmit.disabled = true; hotelSubmit.querySelector('span').textContent = I.submitting;
+        hotelSubmit.disabled = true; hotelSubmit.querySelector('span').textContent = I.submitting; if (back) back.disabled = true;
         var guests = []; for (var i = 0; i < state.guests; i++) guests.push(state.gdata['g' + i] || {});
         var saveRequest = typeof API.createHotelRequest === 'function' ? API.createHotelRequest({type:state.type,checkin:state.checkin,checkout:API.addDays(state.checkin,state.nights),guests:guests}) : Promise.reject(new Error(isAr ? 'يرجى تحديث إضافة ربط الحجز لتفعيل طلبات الفندق.' : 'Update the booking connector to enable WordPress hotel requests.'));
         saveRequest.then(function (r) {
           if (!r || !Number.isInteger(r.HotelRequest) || r.HotelRequest < 1 || r.status !== 'pending_confirmation' || r.destination !== 'wordpress') throw new Error(isAr ? 'لم يتم تأكيد حفظ طلب الفندق. حاول إرسال الطلب نفسه مرة أخرى.' : 'Your hotel request was not confirmed. Retry the same request.');
           hotelReference = r.HotelRequest; S.store('stay', null); state.step = 5; render(); S.track('hotel_request_saved', {reference:hotelReference});
-        }).catch(function (error) { hotelSubmit.disabled = false; hotelSubmit.querySelector('span').textContent = isAr ? 'إرسال طلب الفندق' : 'Send hotel request'; showReasons(pane, {Message:error.message}); });
+        }).catch(function (error) { if (back) back.disabled = false; hotelSubmit.disabled = false; hotelSubmit.querySelector('span').textContent = isAr ? 'إرسال طلب الفندق' : 'Send hotel request'; showReasons(pane, {Message:error.message}); });
       });
       var sub = $('[data-submit]', pane); if (sub) sub.addEventListener('click', function () {
         if (!agreed(pane)) return;
-        sub.disabled = true; sub.querySelector('span').textContent = I.submitting;
+        sub.disabled = true; sub.querySelector('span').textContent = I.submitting; if (back) back.disabled = true;
         var guests = [Object.assign({ isPrimary: true }, state.gdata.g0 || {})]; for (var gp = 1; gp < state.guests; gp++) guests.push(Object.assign({ isPrimary: false }, state.gdata['g' + gp] || {}));
         var end = API.addDays(state.checkin, state.nights);
         API.createStay({ type: state.type, checkin: state.checkin, checkout: end, nights: state.nights, guests: guests, code: state.promo ? state.promo.code : '', hash: state.quote && state.quote.hash }).then(function (r) {
@@ -362,7 +374,7 @@
             asked ? (isAr ? ['سنؤكّد لك حجز الغرفة وسعرها عبر البريد الإلكتروني.', 'يتم السداد بعد التأكيد.', 'أحضر وثيقة هوية رسمية لكل ضيف.'] : ['Shades confirms the room and the price by email.', 'You pay after the confirmation.', 'Bring an official ID for every guest.']) :
             isAr ? ['سنتحقّق من التوافر ونرسل لك عرض السعر عبر البريد الإلكتروني.', 'يجب السداد خلال 24 ساعة من التأكيد.', 'عند الوصول، أبرز هويتك وادفع مبلغ تأمين نقدي قدره 500 ريال سعودي.'] : ['Shades confirms availability and emails the quote.', 'Payment within 24 hours of confirmation.', 'SAR 500 cash deposit and ID on arrival.'],
             'Shades Beach: ' + tname(), state.checkin);
-        }).catch(function (r) { sub.disabled = false; sub.querySelector('span').textContent = I.submit; showReasons(pane, r); });
+        }).catch(function (r) { if (back) back.disabled = false; sub.disabled = false; sub.querySelector('span').textContent = I.submit; showReasons(pane, r); });
       });
     }
     if (state.type && P.get('in') && state.checkin) state.step = 2; else if (state.type && P.get('type')) state.step = 1;
