@@ -15,15 +15,19 @@
  if(!enabled){if(d.memberships){d.memberships.packages=[];api.membershipError=message;if(document.querySelectorAll){document.querySelectorAll('[data-membership-price]').forEach(function(el){el.textContent=d.lang==='ar'?'غير متاح':'Unavailable';});}}if(document.querySelector('[data-steps],#qb,[data-stay]')){var n=document.createElement('div');n.className='shades-booking-notice';n.setAttribute('role','status');n.textContent=message;document.body.appendChild(n);}return;}
  // Guest account cookies remain on the WordPress server, scoped to this visitor.
  if(typeof c.membership==='function'){
-  api.login=function(email,password){return c.membership('login',{Username:email,Password:password});};
-  api.register=function(email,password){return c.membership('register',{Username:email,Password:password,PasswordConfirm:password});};
+  api.membershipReadOnly=!!(window.ShadesBookingConfig&&window.ShadesBookingConfig.membershipReadOnly);
+  api.membershipApplicationEnabled=!(window.ShadesBookingConfig&&window.ShadesBookingConfig.membershipApplicationEnabled===false);
+  api.login=function(email,password){if(api.membershipReadOnly)return Promise.reject(new Error('Membership preview is read-only. No account details were sent.'));return c.membership('login',{Username:email,Password:password});};
+  api.register=function(email,password){if(api.membershipReadOnly)return Promise.reject(new Error('Membership preview is read-only. No account was created.'));return c.membership('register',{Username:email,Password:password,PasswordConfirm:password});};
   api.logout=function(){return c.membership('logout');};
   api.systemUrl=function(path){return path==='forgot-password.php'?'https://service.shades.orionstaging.dev/forgot-password.php':'#';};
   api.getMembershipPrices=function(){return c.membership('prices').then(function(r){
    if(!r||r.currency!=='SAR'||!Array.isArray(r.packages))throw new Error('Membership prices are unavailable.');
+   api.membershipReadOnly=r.readOnly===true;api.membershipApplicationEnabled=r.applicationEnabled!==false;api.membershipPublished=r.priceKind==='published';
    return r.packages;
   });};
   api.createMembership=async function(p){
+   if(api.membershipApplicationEnabled===false)throw Object.assign(new Error(d.lang==='ar'?'طلبات العضوية متوقفة حاليًا. لم يتم إرسال أي طلب.':'Membership applications are paused. Nothing has been submitted.'),{status:503});
    var agree=document.getElementById('agree');if(!agree||!agree.checked)throw new Error(d.i18n.agree);
    if(uncertain.membership)throw new Error('The earlier application was not confirmed. Contact Shades before trying again.');
    if(busy.membership)throw new Error('An application is already being sent.');
@@ -49,7 +53,7 @@
    if(!d.memberships.packages.length)api.membershipError=d.lang==='ar'?'لا توجد أسعار عضوية متاحة حاليًا.':'No staging membership prices are configured.';
   }).catch(function(e){api.membershipError=d.lang==='ar'?'أسعار العضوية غير متاحة حاليًا. يرجى التواصل مع شيدز.':'Membership prices are currently unavailable. Please contact Shades.';}).then(function(){
    document.querySelectorAll('[data-membership-price]').forEach(function(el){var p=d.memberships.packages.find(function(q){return q.package===Number(el.dataset.membershipPrice);});el.textContent=p?(window.SHADES?window.SHADES.fmtMoney(p.price):'SAR '+p.price):(d.lang==='ar'?'غير متاح':'Unavailable');});
-   var status=document.querySelector('[data-membership-status]');if(status){status.hidden=!api.membershipError;status.textContent=api.membershipError?(d.lang==='ar'?'أسعار العضوية غير متاحة حاليًا. يرجى التواصل مع شيدز قبل تقديم الطلب.':'Membership prices are currently unavailable. Please contact Shades before applying.'):'';}
+   var status=document.querySelector('[data-membership-status]');if(status){status.hidden=!api.membershipError&&api.membershipApplicationEnabled!==false;status.className=api.membershipError?'alert alert-err':'alert';status.textContent=api.membershipError?(d.lang==='ar'?'أسعار العضوية غير متاحة حاليًا. يرجى التواصل مع شيدز قبل تقديم الطلب.':'Membership prices are currently unavailable. Please contact Shades before applying.'):(d.lang==='ar'?'الأسعار المنشورة من موقع شيدز الأصلي. طلبات العضوية متوقفة حاليًا.':'Published prices are from the original Shades website. Membership applications are currently paused.');}
   });
  }
  api.calendarBatch=function(dates,o){if(o.mode==='stay'&&api.isRequestOnly(o.type))return Promise.resolve(Object.fromEntries(dates.map(function(date){return [date,'Available'];}))); var state=window.SHADES?window.SHADES.store(o.mode==='stay'?'stay':'visit')||{}:{};var n=o.guests|| (o.mode==='stay'?Number(state.guests||2):api.guestPlan(state.counts||{ladies:1}).length);var type=o.type||state.type||'glamp-1',nights=Number(o.nights||state.nights||1);var key=o.mode+':'+type+':'+nights;

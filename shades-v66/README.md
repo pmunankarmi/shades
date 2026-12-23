@@ -60,3 +60,7 @@ The existing Polylang slug integration is reused once. Neither the booking conne
 ## Staging memberships (theme 1.3.0)
 
 Requires connector 1.9.0 and the matching `cpanel/membership-staging` service patch. Install the service patch first, then replace the plugin/theme ZIPs without importing content. Both membership cards and comparison prices load from the service; the application plan picker waits for those prices, rechecks the selected rate on submission and requires renewed agreement if it changes. Guest identity fields and photos stay in memory rather than the join draft in browser storage. Service authentication cookies remain encrypted on the WordPress server for 20 minutes. Visit/stay service settings and native updaters are preserved. See the patch README for the exact deployment order, service contracts and validation limits.
+
+## Original live membership preview
+
+With connector 1.10.0, select Original live website and service for Membership service and retain read-only preview. Published prices load from the original live page, independently of visit/stay settings. The membership page identifies the published-price source and paused applications. Browser and server prevent account/application requests in preview mode. Live application submission stays paused pending review of deployed duration handling; the update does not modify either service or create any account/application.

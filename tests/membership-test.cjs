@@ -1,11 +1,11 @@
 const assert=require('node:assert/strict'),vm=require('node:vm'),fs=require('node:fs');
 const themeRoot=fs.existsSync('shades-v66')?'shades-v66':'wordpress-theme/shades-v66';
 const source=fs.readFileSync(themeRoot+'/assets/js/wordpress-bridge.js','utf8');
-function setup({fail=false,enabled=true,lang='en'}={}) {
+function setup({fail=false,enabled=true,lang='en',preview=false}={}) {
  const calls=[],storage={},agree={checked:true};let price=999;
  const window={SHADES_DATA:{lang,i18n:{agree:'Agree',priceChanged:'Price changed'},timeslots:[],memberships:{packages:[{package:1,price:12000,tier:'solo',months:12},{package:11,price:16500,tier:'solo',months:12}]}},ShadesThemeBooking:{enabled},SHADES_API:{},ShadesBooking:{newKey:()=> 'membership-key-stable-123',membership:async(action,payload,key)=>{
   calls.push({action,payload,key});if(fail)throw new Error('Price endpoint missing');
-  if(action==='prices')return {currency:'SAR',packages:[{package:1,price,months:12,members:1}]};
+  if(action==='prices')return {currency:'SAR',packages:[{package:1,price,months:12,members:1}],readOnly:preview,applicationEnabled:!preview,priceKind:preview?'published':'service'};
   if(action==='create')return {Created:777};
   return {ok:true,user:{email:payload.Username}};
  }},SHADES:{toAscii:x=>x,fmtMoney:x=>'SAR '+x}};
@@ -27,6 +27,7 @@ function setup({fail=false,enabled=true,lang='en'}={}) {
  assert.equal(JSON.parse(create.payload.get('Guests'))[0].Relationship,'Primary');assert.ok(create.payload.get('PrimaryPicture'));assert.equal(create.key,'membership-key-stable-123');
  assert.doesNotMatch(JSON.stringify(t.storage),/test-id|mock-password|Fixture/,'browser attempt storage has no identity/password');
  const changed=setup();await changed.api.ready;changed.setPrice(1100);await assert.rejects(changed.api.createMembership(p),/Price changed/);assert.equal(changed.agree.checked,false);assert.equal(changed.calls.filter(c=>c.action==='create').length,0);
+ const preview=setup({preview:true});await preview.api.ready;assert.equal(preview.window.SHADES_DATA.memberships.packages[0].price,999);await assert.rejects(preview.api.login('fixture@example.invalid','not-sent'),/read-only/);await assert.rejects(preview.api.register('fixture@example.invalid','not-sent'),/read-only/);await assert.rejects(preview.api.createMembership(p),/paused/);assert.deepEqual(preview.calls.map(c=>c.action),['prices'],'read-only preview never sends account/application actions');
  const missing=setup({fail:true});await missing.api.ready;assert.equal(missing.window.SHADES_DATA.memberships.packages.length,0);assert.match(missing.api.membershipError,/currently unavailable/);
  const disabled=setup({enabled:false});await disabled.api.ready;assert.equal(disabled.window.SHADES_DATA.memberships.packages.length,0);assert.equal(disabled.calls.length,0);
  const arabic=setup({lang:'ar'});await arabic.api.ready;assert.equal(arabic.window.SHADES_DATA.memberships.packages[0].price,999);
