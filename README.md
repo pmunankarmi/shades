@@ -18,6 +18,12 @@ An older installation that does not contain the updater needs the new release in
 
 Only the expected published release asset is accepted. Downloaded ZIPs are checked against GitHub's asset digest. Drafts, prereleases and incomplete releases are ignored. A missing release or GitHub outage leaves the installed theme working.
 
+## Stay booking flow
+
+The booking launcher and stay form retain the supplied design. Chalets, villas and glamping use the configured service for availability, dates, prices and booking requests. No demo rates or simulated confirmation are used in WordPress.
+
+Hotel requests follow the same six stages: room, dates, review, guest details, terms and request handoff. Hotel room rates are confirmed by Shades. The final screen prepares a WhatsApp message with room, dates, guest names and the primary contact; it does not send a message automatically or claim a booking was saved. No hotel pricing or creation endpoint is called. Hotel requests are not saved as service bookings or WordPress booking records. Guest identity/passport numbers are not collected for this handoff. English and Arabic are supported.
+
 ## Release workflow
 
 The source `Version` header is the minimum release version. Actions builds use the larger of that value and the previous published version plus one patch increment. To start a new minor/major version, change the header before pushing. Automated patch versions are stamped into the release ZIP without committing bot version bumps back to `main`.
