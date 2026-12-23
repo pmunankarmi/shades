@@ -61,13 +61,15 @@ add_filter('term_link',function($url,$term,$taxonomy){
 add_filter('request',function($vars){
  if(is_admin())return $vars;
  $path=trim($GLOBALS['wp']->request??'','/');
- if(!preg_match('~^(en|ar)/(stay|experience)/(.+)$~',$path,$match))return $vars;
- $lang=$match[1];$route=substr($path,3);$map=get_option('shades_v66_pages',[]);
+ if(preg_match('~^(en|ar)/(stay|experience)/(.+)$~',$path,$match)){$lang=$match[1];$route=substr($path,3);}
+ elseif(preg_match('~^(stay|experience)/(.+)$~',$path,$old)){$lang=function_exists('pll_default_language')?pll_default_language('slug'):'en';$lang=in_array($lang,['en','ar'],true)?$lang:'en';$route=$path;$match=[$path,$lang,$old[1],$old[2]];}
+ else return $vars;
+ $canonical_path=$lang.'/'.$route;$map=get_option('shades_v66_pages',[]);
  $candidate=$map[$lang][$route]??0;
  if(!$candidate||get_post_type($candidate)!=='shades_stay'){
   $type=$match[2]==='stay'?'shades_stay':'shades_experience';$candidate=0;
   foreach(get_posts(['post_type'=>$type,'post_status'=>'publish','name'=>basename($route),'numberposts'=>-1,'lang'=>$lang,'suppress_filters'=>false]) as $post){
-   if(trim(wp_parse_url(shades_content_permalink($post),PHP_URL_PATH),'/')===$path){$candidate=$post->ID;break;}
+   if(trim(wp_parse_url(shades_content_permalink($post),PHP_URL_PATH),'/')===$canonical_path){$candidate=$post->ID;break;}
   }
  }
  if(!$candidate||get_post_status($candidate)!=='publish')return $vars;

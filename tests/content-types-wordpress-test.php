@@ -19,6 +19,7 @@ foreach(['en','ar'] as $lang){
   $assert(pll_get_post($id,$lang==='en'?'ar':'en')===($pages[$lang==='en'?'ar':'en'][$item['route']]),'stay translation link retained');
   $GLOBALS['wp']->request=$lang.'/'.$item['route'];$vars=apply_filters('request',['pagename'=>$item['route'],'lang'=>$lang]);
   $assert(($vars['p']??0)===$id&&($vars['post_type']??'')==='shades_stay','legacy stay route resolves to CPT ID');
+  if($lang==='en'){$GLOBALS['wp']->request=$item['route'];$alias=apply_filters('request',['pagename'=>$item['route']]);$assert(($alias['p']??0)===$id&&($alias['post_type']??'')==='shades_stay','old language-neutral stay link resolves to the same entry');}
  }
  foreach($experiences[$lang] as $key=>$id){
   $assert(pll_get_post($id,$lang==='en'?'ar':'en')===$experiences[$lang==='en'?'ar':'en'][$key],'experience translation pair');
