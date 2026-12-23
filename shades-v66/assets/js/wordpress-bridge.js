@@ -21,7 +21,6 @@
   var payload={SearchType:p.type,SearchDateStart:p.checkin,SearchDateEnd:p.checkout,agreement:true,guests:p.guests.map(function(g,i){var guest={forename:g.forename,surname:g.surname};if(!i){guest.phone=g.phone;guest.email=g.email;}return guest;})};
   busy.hotel=true;
   try{keys.hotel=keys.hotel||c.newKey();remember();var r=await c.hotelRequest(payload,keys.hotel);if(!r||!Number.isInteger(r.HotelRequest)||r.HotelRequest<1||r.status!=='pending_confirmation'||r.destination!=='wordpress')throw new Error('Your hotel request was not confirmed. Retry the same request.');keys.hotel=null;remember();return r;}
-  catch(e){if([400,422,429].includes(e.status)){keys.hotel=null;remember();}throw e;}
   finally{busy.hotel=false;}
  };
  // Guest account cookies remain on the WordPress server, scoped to this visitor.
