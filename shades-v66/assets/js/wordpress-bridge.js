@@ -45,6 +45,8 @@
    finally{busy.membership=false;remember();}
   };
  }
+ // Remove the old listing notice when a page cache still contains its markup.
+ var oldMembershipNotice=document.querySelector('#plans [data-membership-status]');if(oldMembershipNotice)oldMembershipNotice.remove();
  // Replace static design rates before transactional flows start. Never fall back to them.
  if(d.memberships&&document.querySelector('#join-flow,.mcard')){
   var designs=d.memberships.packages.slice();d.memberships.packages=[];
@@ -53,7 +55,7 @@
    if(!d.memberships.packages.length)api.membershipError=d.lang==='ar'?'لا توجد أسعار عضوية متاحة حاليًا.':'No staging membership prices are configured.';
   }).catch(function(e){api.membershipError=d.lang==='ar'?'أسعار العضوية غير متاحة حاليًا. يرجى التواصل مع شيدز.':'Membership prices are currently unavailable. Please contact Shades.';}).then(function(){
    document.querySelectorAll('[data-membership-price]').forEach(function(el){var p=d.memberships.packages.find(function(q){return q.package===Number(el.dataset.membershipPrice);});el.textContent=p?(window.SHADES?window.SHADES.fmtMoney(p.price):'SAR '+p.price):(d.lang==='ar'?'غير متاح':'Unavailable');});
-   var status=document.querySelector('[data-membership-status]');if(status){status.hidden=!api.membershipError&&api.membershipApplicationEnabled!==false;status.className=api.membershipError?'alert alert-err':'alert';status.textContent=api.membershipError?(d.lang==='ar'?'أسعار العضوية غير متاحة حاليًا. يرجى التواصل مع شيدز قبل تقديم الطلب.':'Membership prices are currently unavailable. Please contact Shades before applying.'):(d.lang==='ar'?'الأسعار المنشورة من موقع شيدز الأصلي. طلبات العضوية متوقفة حاليًا.':'Published prices are from the original Shades website. Membership applications are currently paused.');}
+
   });
  }
  api.calendarBatch=function(dates,o){if(o.mode==='stay'&&api.isRequestOnly(o.type))return Promise.resolve(Object.fromEntries(dates.map(function(date){return [date,'Available'];}))); var state=window.SHADES?window.SHADES.store(o.mode==='stay'?'stay':'visit')||{}:{};var n=o.guests|| (o.mode==='stay'?Number(state.guests||2):api.guestPlan(state.counts||{ladies:1}).length);var type=o.type||state.type||'glamp-1',nights=Number(o.nights||state.nights||1);var key=o.mode+':'+type+':'+nights;
