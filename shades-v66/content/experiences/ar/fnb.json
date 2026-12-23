@@ -1,0 +1,43 @@
+{
+  "fields": [
+    {
+      "name": "shades_image_5",
+      "kind": "i",
+      "default": "{{asset}}/img/f-fnb-1200.webp",
+      "label": "Image"
+    },
+    {
+      "name": "shades_text_27",
+      "kind": "t",
+      "default": "المأكولات والمشروبات",
+      "label": "Title"
+    },
+    {
+      "name": "shades_text_28",
+      "kind": "t",
+      "default": "من الإفطار حتى آخر طلب.",
+      "label": "Headline"
+    },
+    {
+      "name": "shades_text_29",
+      "kind": "t",
+      "default": "يستقبلك مطعم النادي طوال اليوم. ولأمسية على البحر، اختر باقة الدخول المسائي مع العشاء.",
+      "label": "Description"
+    },
+    {
+      "name": "shades_link_13",
+      "kind": "u",
+      "default": "{{route:ar:visit}}?slot=After6PM_Dinner",
+      "label": "Booking link"
+    },
+    {
+      "name": "shades_text_30",
+      "kind": "t",
+      "default": "الدخول المسائي مع العشاء",
+      "label": "Button label"
+    }
+  ],
+  "title_field": "shades_text_27",
+  "image_field": "shades_image_5",
+  "body_field": "shades_text_29"
+}

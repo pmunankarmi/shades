@@ -10,7 +10,11 @@ add_action('acf/init',function(){
  $lang='en';$post=(int)($_GET['post']??$_POST['post_ID']??0);if($post)$lang=shades_lang($post);
  foreach(shades_json('manifest.json') as $route=>$m){if((string)$route==='404')continue;$slug=$m['template'];$info=shades_json($lang.'/'.$slug.'-fields.json');$fields=[['key'=>'field_shades_'.$slug.'_meta_title','name'=>'shades_meta_title','label'=>'Browser/search title','type'=>'text'],['key'=>'field_shades_'.$slug.'_meta_desc','name'=>'shades_meta_description','label'=>'Search description','type'=>'textarea','rows'=>2]];
   if($slug==='home'){$dial=shades_json('dial-'.$lang.'.json');foreach($dial['stops'] as $stop)$fields[]=['key'=>'field_shades_dial_'.$stop['id'],'name'=>'shades_dial_'.$stop['id'],'label'=>'Hero headline · '.$stop['id'],'type'=>'text','default_value'=>$stop['title']];foreach($dial['offers'] as $period=>$offer)foreach(['name','time'] as $key)$fields[]=['key'=>'field_shades_offer_'.$period.'_'.$key,'name'=>'shades_offer_'.$period.'_'.$key,'label'=>'Hero booking · '.$period.' '.$key,'type'=>'text','default_value'=>$offer[$key]];}
-  foreach($info['fields'] as $f)$fields[]=shades_acf_field($f,$slug);
+  $moved=[];if($slug==='experience'&&get_option('shades_content_migrated'))foreach(shades_json('experiences/manifest.json') as $key=>$item)foreach(shades_json('experiences/'.$lang.'/'.$key.'.json')['fields'] as $field)$moved[$field['name']]=true;
+  if(get_option('shades_content_migrated'))foreach(shades_json('dynamic-content-fields.json')[$lang][$slug]??[] as $name)$moved[$name]=true;
+  $featured='';if($post&&get_post_type($post)==='shades_stay')foreach($info['fields'] as $field)if($field['kind']==='i'){$featured=$field['name'];break;}
+  $labels=[];foreach($info['fields'] as $field)$labels[$field['name']]=$field['default'];
+  foreach($info['fields'] as $f)if(!isset($moved[$f['name']])&&$f['name']!==$featured){$f['label']=preg_replace_callback('/\{\{t:([^}]+)\}\}?/',function($m)use($labels){return $labels[$m[1]]??'Destination';},$f['label']);$fields[]=shades_acf_field($f,$slug);}
   acf_add_local_field_group(['key'=>'group_shades_'.$slug,'title'=>'Shades · '.ucwords(str_replace('-',' ',$slug)),'fields'=>$fields,'location'=>[[['param'=>'page_template','operator'=>'==','value'=>'templates/'.$slug.'.php']]],'position'=>'normal','style'=>'default']);
  }
 });
@@ -19,4 +23,4 @@ add_action('acf/save_post',function($id){if($id!=='options'&&$id!=='option')retu
 add_action('set_theme_mod_custom_logo',function(){});
 add_filter('pre_set_theme_mod_custom_logo',function($value){if(function_exists('update_field'))update_field('field_shades_logo',(int)$value,'option');else update_option('options_shades_logo',(int)$value);return $value;});
 add_action('admin_notices',function(){if(!function_exists('acf_add_options_page'))echo '<div class="notice notice-warning"><p>Shades V7.0: activate your licensed ACF Pro plugin for editable content and theme options.</p></div>';if(!function_exists('pll_get_post_language'))echo '<div class="notice notice-warning"><p>Shades V7.0: activate Polylang for linked English and Arabic pages.</p></div>';});
-add_filter('document_title_parts',function($parts){if(is_page()&&($v=get_post_meta(get_queried_object_id(),'shades_meta_title',true)))return ['title'=>$v];return $parts;});
+add_filter('document_title_parts',function($parts){if((is_page()||is_singular(['shades_stay','shades_experience']))&&($v=get_post_meta(get_queried_object_id(),'shades_meta_title',true)))return ['title'=>$v];return $parts;});

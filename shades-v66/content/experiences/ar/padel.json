@@ -1,0 +1,43 @@
+{
+  "fields": [
+    {
+      "name": "shades_image_4",
+      "kind": "i",
+      "default": "{{asset}}/img/f-padel-1200.webp",
+      "label": "Image"
+    },
+    {
+      "name": "shades_text_23",
+      "kind": "t",
+      "default": "البادل",
+      "label": "Title"
+    },
+    {
+      "name": "shades_text_24",
+      "kind": "t",
+      "default": "ملعبان في ضوء الغروب.",
+      "label": "Headline"
+    },
+    {
+      "name": "shades_text_25",
+      "kind": "t",
+      "default": "ملعبان للبادل بجوار البحر. يُحجز موعد اللعب بشكل منفصل عن تذكرة الدخول اليومية.",
+      "label": "Description"
+    },
+    {
+      "name": "shades_link_12",
+      "kind": "u",
+      "default": "{{route:ar:visit}}",
+      "label": "Booking link"
+    },
+    {
+      "name": "shades_text_26",
+      "kind": "t",
+      "default": "احجز يومك وجرّب البادل",
+      "label": "Button label"
+    }
+  ],
+  "title_field": "shades_text_23",
+  "image_field": "shades_image_4",
+  "body_field": "shades_text_25"
+}

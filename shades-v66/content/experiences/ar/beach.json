@@ -1,0 +1,43 @@
+{
+  "fields": [
+    {
+      "name": "shades_image_2",
+      "kind": "i",
+      "default": "{{asset}}/img/f-beach-1200.webp",
+      "label": "Image"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "الشاطئ",
+      "label": "Title"
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "أشرقت الشمس. حان وقت شيدز.",
+      "label": "Headline"
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "من التاسعة صباحًا حتى منتصف الليل، تنتظرك مياه البحر الأحمر والرمال الناعمة والمظلات البيضاء. احضر مبكرًا، فالأولوية في استخدام كراسي التشمّس لمن يصل أولًا.",
+      "label": "Description"
+    },
+    {
+      "name": "shades_link_10",
+      "kind": "u",
+      "default": "{{route:ar:visit}}",
+      "label": "Booking link"
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "احجز يومك",
+      "label": "Button label"
+    }
+  ],
+  "title_field": "shades_text_15",
+  "image_field": "shades_image_2",
+  "body_field": "shades_text_17"
+}

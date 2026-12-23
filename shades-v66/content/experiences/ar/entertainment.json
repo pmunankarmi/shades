@@ -1,0 +1,43 @@
+{
+  "fields": [
+    {
+      "name": "shades_image_8",
+      "kind": "i",
+      "default": "{{asset}}/img/f-entertainment-1200.webp",
+      "label": "Image"
+    },
+    {
+      "name": "shades_text_39",
+      "kind": "t",
+      "default": "الترفيه",
+      "label": "Title"
+    },
+    {
+      "name": "shades_text_40",
+      "kind": "t",
+      "default": "كل أسبوع موعد جديد.",
+      "label": "Headline"
+    },
+    {
+      "name": "shades_text_41",
+      "kind": "t",
+      "default": "أنشطة وعروض أسبوعية على مدار العام. وللمهرجانات الموسيقية تذاكر مستقلة.",
+      "label": "Description"
+    },
+    {
+      "name": "shades_link_16",
+      "kind": "u",
+      "default": "{{route:ar:whats-on}}",
+      "label": "Booking link"
+    },
+    {
+      "name": "shades_text_42",
+      "kind": "t",
+      "default": "استعرض الفعاليات",
+      "label": "Button label"
+    }
+  ],
+  "title_field": "shades_text_39",
+  "image_field": "shades_image_8",
+  "body_field": "shades_text_41"
+}

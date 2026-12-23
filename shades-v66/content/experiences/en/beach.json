@@ -1,0 +1,43 @@
+{
+  "fields": [
+    {
+      "name": "shades_image_2",
+      "kind": "i",
+      "default": "{{asset}}/img/f-beach-1200.webp",
+      "label": "Image"
+    },
+    {
+      "name": "shades_text_15",
+      "kind": "t",
+      "default": "Beach",
+      "label": "Title"
+    },
+    {
+      "name": "shades_text_16",
+      "kind": "t",
+      "default": "Sun up. Shades on.",
+      "label": "Headline"
+    },
+    {
+      "name": "shades_text_17",
+      "kind": "t",
+      "default": "Red Sea water, soft sand and white umbrellas from nine in the morning until midnight. Sunbeds go first come, first served, so early is a good idea.",
+      "label": "Description"
+    },
+    {
+      "name": "shades_link_10",
+      "kind": "u",
+      "default": "{{route:en:visit}}",
+      "label": "Booking link"
+    },
+    {
+      "name": "shades_text_18",
+      "kind": "t",
+      "default": "Book your day",
+      "label": "Button label"
+    }
+  ],
+  "title_field": "shades_text_15",
+  "image_field": "shades_image_2",
+  "body_field": "shades_text_17"
+}

@@ -1,0 +1,43 @@
+{
+  "fields": [
+    {
+      "name": "shades_image_3",
+      "kind": "i",
+      "default": "{{asset}}/img/f-pool-1200.webp",
+      "label": "Image"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "Pool",
+      "label": "Title"
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "The long, slow swim.",
+      "label": "Headline"
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "An outdoor pool with lifeguards on duty and palms overhead. Quiet water: no balls, no diving, and helpers stay poolside.",
+      "label": "Description"
+    },
+    {
+      "name": "shades_link_11",
+      "kind": "u",
+      "default": "{{route:en:visit}}",
+      "label": "Booking link"
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "Book your day",
+      "label": "Button label"
+    }
+  ],
+  "title_field": "shades_text_19",
+  "image_field": "shades_image_3",
+  "body_field": "shades_text_21"
+}

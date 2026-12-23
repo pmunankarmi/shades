@@ -1,0 +1,43 @@
+{
+  "fields": [
+    {
+      "name": "shades_image_6",
+      "kind": "i",
+      "default": "{{asset}}/img/f-gazebo-1200.webp",
+      "label": "Image"
+    },
+    {
+      "name": "shades_text_31",
+      "kind": "t",
+      "default": "الجلسات المظللة",
+      "label": "Title"
+    },
+    {
+      "name": "shades_text_32",
+      "kind": "t",
+      "default": "ركنك في الظل.",
+      "label": "Headline"
+    },
+    {
+      "name": "shades_text_33",
+      "kind": "t",
+      "default": "جلسة مظللة يحلو فيها الحديث ويطول، مع ثلاجة صغيرة تُبقي مشروباتك باردة.",
+      "label": "Description"
+    },
+    {
+      "name": "shades_link_14",
+      "kind": "u",
+      "default": "{{route:ar:visit}}",
+      "label": "Booking link"
+    },
+    {
+      "name": "shades_text_34",
+      "kind": "t",
+      "default": "احجز يومك",
+      "label": "Button label"
+    }
+  ],
+  "title_field": "shades_text_31",
+  "image_field": "shades_image_6",
+  "body_field": "shades_text_33"
+}

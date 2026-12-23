@@ -1,0 +1,43 @@
+{
+  "fields": [
+    {
+      "name": "shades_image_3",
+      "kind": "i",
+      "default": "{{asset}}/img/f-pool-1200.webp",
+      "label": "Image"
+    },
+    {
+      "name": "shades_text_19",
+      "kind": "t",
+      "default": "المسبح",
+      "label": "Title"
+    },
+    {
+      "name": "shades_text_20",
+      "kind": "t",
+      "default": "خذ وقتك في السباحة.",
+      "label": "Headline"
+    },
+    {
+      "name": "shades_text_21",
+      "kind": "t",
+      "default": "مسبح خارجي تحيط به أشجار النخيل ويشرف عليه فريق من المنقذين. حفاظًا على هدوء المسبح، يُمنع اللعب بالكرة والغطس، ويبقى أفراد العمالة المنزلية خارج الماء بجانب المسبح.",
+      "label": "Description"
+    },
+    {
+      "name": "shades_link_11",
+      "kind": "u",
+      "default": "{{route:ar:visit}}",
+      "label": "Booking link"
+    },
+    {
+      "name": "shades_text_22",
+      "kind": "t",
+      "default": "احجز يومك",
+      "label": "Button label"
+    }
+  ],
+  "title_field": "shades_text_19",
+  "image_field": "shades_image_3",
+  "body_field": "shades_text_21"
+}

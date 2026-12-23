@@ -1,0 +1,43 @@
+{
+  "fields": [
+    {
+      "name": "shades_image_6",
+      "kind": "i",
+      "default": "{{asset}}/img/f-gazebo-1200.webp",
+      "label": "Image"
+    },
+    {
+      "name": "shades_text_31",
+      "kind": "t",
+      "default": "Gazebo",
+      "label": "Title"
+    },
+    {
+      "name": "shades_text_32",
+      "kind": "t",
+      "default": "Your shaded corner.",
+      "label": "Headline"
+    },
+    {
+      "name": "shades_text_33",
+      "kind": "t",
+      "default": "A shaded gazebo with a mini fridge for refreshments, made for long conversations.",
+      "label": "Description"
+    },
+    {
+      "name": "shades_link_14",
+      "kind": "u",
+      "default": "{{route:en:visit}}",
+      "label": "Booking link"
+    },
+    {
+      "name": "shades_text_34",
+      "kind": "t",
+      "default": "Book your day",
+      "label": "Button label"
+    }
+  ],
+  "title_field": "shades_text_31",
+  "image_field": "shades_image_6",
+  "body_field": "shades_text_33"
+}

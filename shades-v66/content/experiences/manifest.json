@@ -1,0 +1,38 @@
+{
+  "beach": {
+    "order": 0,
+    "title": "Beach"
+  },
+  "pool": {
+    "order": 1,
+    "title": "Pool"
+  },
+  "padel": {
+    "order": 2,
+    "title": "Padel"
+  },
+  "fnb": {
+    "order": 3,
+    "title": "Food & Beverage"
+  },
+  "gazebo": {
+    "order": 4,
+    "title": "Gazebo"
+  },
+  "hookah": {
+    "order": 5,
+    "title": "Hookah"
+  },
+  "entertainment": {
+    "order": 6,
+    "title": "Entertainment"
+  },
+  "family": {
+    "order": 7,
+    "title": "Family"
+  },
+  "sunset": {
+    "order": 8,
+    "title": "Sunset & Night"
+  }
+}

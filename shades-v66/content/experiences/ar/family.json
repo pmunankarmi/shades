@@ -1,0 +1,43 @@
+{
+  "fields": [
+    {
+      "name": "shades_image_9",
+      "kind": "i",
+      "default": "{{asset}}/img/f-family-1200.webp",
+      "label": "Image"
+    },
+    {
+      "name": "shades_text_43",
+      "kind": "t",
+      "default": "العائلة",
+      "label": "Title"
+    },
+    {
+      "name": "shades_text_44",
+      "kind": "t",
+      "default": "للعائلة بأكملها.",
+      "label": "Headline"
+    },
+    {
+      "name": "shades_text_45",
+      "kind": "t",
+      "default": "للأطفال واليافعين والعمالة المنزلية أسعار خاصة بكل فئة. ويجب أن يرافق أحد الوالدين الأطفال دون الثامنة.",
+      "label": "Description"
+    },
+    {
+      "name": "shades_link_17",
+      "kind": "u",
+      "default": "{{route:ar:visit}}",
+      "label": "Booking link"
+    },
+    {
+      "name": "shades_text_46",
+      "kind": "t",
+      "default": "احجز يومًا عائليًا",
+      "label": "Button label"
+    }
+  ],
+  "title_field": "shades_text_43",
+  "image_field": "shades_image_9",
+  "body_field": "shades_text_45"
+}

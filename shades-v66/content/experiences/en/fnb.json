@@ -1,0 +1,43 @@
+{
+  "fields": [
+    {
+      "name": "shades_image_5",
+      "kind": "i",
+      "default": "{{asset}}/img/f-fnb-1200.webp",
+      "label": "Image"
+    },
+    {
+      "name": "shades_text_27",
+      "kind": "t",
+      "default": "Food & Beverage",
+      "label": "Title"
+    },
+    {
+      "name": "shades_text_28",
+      "kind": "t",
+      "default": "Breakfast to last order.",
+      "label": "Headline"
+    },
+    {
+      "name": "shades_text_29",
+      "kind": "t",
+      "default": "The on-site restaurant runs all day, and Night Access with dinner makes an evening of it.",
+      "label": "Description"
+    },
+    {
+      "name": "shades_link_13",
+      "kind": "u",
+      "default": "{{route:en:visit}}?slot=After6PM_Dinner",
+      "label": "Booking link"
+    },
+    {
+      "name": "shades_text_30",
+      "kind": "t",
+      "default": "Night access with dinner",
+      "label": "Button label"
+    }
+  ],
+  "title_field": "shades_text_27",
+  "image_field": "shades_image_5",
+  "body_field": "shades_text_29"
+}

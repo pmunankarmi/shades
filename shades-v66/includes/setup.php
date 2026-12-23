@@ -12,7 +12,8 @@ function shades_setup_screen(){
  if(!function_exists('acf_add_options_page')||!function_exists('pll_set_post_language')){echo '<p>Activate ACF Pro and Polylang before continuing.</p></div>';return;}
  if(isset($_GET['prepared']))echo '<div class="notice notice-success"><p>Languages configured. Import the pages next.</p></div>';
  if(isset($_GET['imported']))echo '<div class="notice notice-success"><p>Pages, media and menus imported. The staging booking connection is ready.</p></div>';
- foreach(['prepare'=>'1. Configure English and Arabic','import'=>'2. Import Shades pages and media'] as $action=>$label){echo '<form method="post" action="'.esc_url(admin_url('admin-post.php')).'">';wp_nonce_field('shades_theme_'.$action);echo '<input type="hidden" name="action" value="shades_theme_'.$action.'">';submit_button($label,'primary','submit',false);echo '</form><p></p>';}
+ if(isset($_GET['organized']))echo '<div class="notice notice-success"><p>Existing stays and experiences are now separate content entries. Saved content, accommodation URLs and translations were preserved.</p></div>';
+ foreach(['prepare'=>'1. Configure English and Arabic','import'=>'2. Import Shades pages and media','content'=>'3. Organize Stays and Experiences'] as $action=>$label){echo '<form method="post" action="'.esc_url(admin_url('admin-post.php')).'">';wp_nonce_field('shades_theme_'.$action);echo '<input type="hidden" name="action" value="shades_theme_'.$action.'">';submit_button($label,'primary','submit',false);echo '</form><p></p>';}
  echo '<p><a href="'.esc_url(home_url('/en/visit/')).'">Open booking page</a></p></div>';
 }
 function shades_setup_permission($action){if(!current_user_can('manage_options'))wp_die('Administrator access required.');check_admin_referer('shades_theme_'.$action);}

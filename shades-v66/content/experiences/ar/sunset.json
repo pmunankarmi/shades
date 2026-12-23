@@ -1,0 +1,43 @@
+{
+  "fields": [
+    {
+      "name": "shades_image_10",
+      "kind": "i",
+      "default": "{{asset}}/img/f-sunset-1200.webp",
+      "label": "Image"
+    },
+    {
+      "name": "shades_text_47",
+      "kind": "t",
+      "default": "من الغروب إلى المساء",
+      "label": "Title"
+    },
+    {
+      "name": "shades_text_48",
+      "kind": "t",
+      "default": "ابقَ معنا حتى الغروب.",
+      "label": "Headline"
+    },
+    {
+      "name": "shades_text_49",
+      "kind": "t",
+      "default": "تبدأ الزيارة المسائية عند السابعة وتستمر حتى منتصف الليل. وإن أحببت أن تشهد الشروق أيضًا، فأقم ليلتك في الفندق أو في شاليه أو كوخ من أكواخ التخييم الفاخر.",
+      "label": "Description"
+    },
+    {
+      "name": "shades_link_18",
+      "kind": "u",
+      "default": "{{route:ar:stay}}",
+      "label": "Booking link"
+    },
+    {
+      "name": "shades_text_50",
+      "kind": "t",
+      "default": "احجز ليلتك",
+      "label": "Button label"
+    }
+  ],
+  "title_field": "shades_text_47",
+  "image_field": "shades_image_10",
+  "body_field": "shades_text_49"
+}

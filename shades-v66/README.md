@@ -44,3 +44,15 @@ Includes the expanded English/Arabic hotel page, brand sun-pattern image reveals
 ### Confirmation correction (1.1.1)
 
 WordPress service confirmations now say that the request was sent and is awaiting review, with no charge collected. They no longer fall through to the original prototype message. This applies to English and Arabic visit/stay confirmations after a successful service response. Other transport modes retain their original messages.
+
+## Structured content (1.2.0)
+
+Stays and Experiences have separate classic-editor admin sections. Stays use the Stay Types taxonomy with linked English/Arabic Hotel, Chalets and Glamping terms. The existing hotel/chalet overview pages remain Pages; glamping remains its accommodation detail at its original address.
+
+After updating an existing site, open Appearance → Shades Theme Setup and run **Organize Stays and Experiences** once. This changes the six existing accommodation entries per language to Stays while preserving IDs, content fields, parent metadata, URLs, translation links and native menu references. Nine Experience sections per language are copied into translated Experience entries; existing overview anchor URLs are retained. Repeating the action does not create duplicate entries or overwrite their edits. Original Experience fields remain in the database as a fallback/backup. WP-CLI equivalent: `wp shades organize`.
+
+Edit a Stay's title, featured image and layout fields in Stays. Choose an existing accommodation layout/booking type to connect its booking link; creating a WordPress Stay does not create inventory or prices in the booking service. Hotel/chalet/all-stays overview cards query published Stay entries in their matching language and taxonomy. The supplied templates continue to control accommodation detail layouts.
+
+Edit Experience titles and featured images with native WordPress fields, descriptions in the classic editor, and headlines/button labels/links in ACF. New Experience entries use native content and an optional headline. The Experience overview and its anchor navigation query published entries by language and Order. Existing individual detail URLs are `/en/experience/{slug}/` and their linked Arabic equivalents. Homepage promotional copy remains separately editable in the homepage fields.
+
+The existing Polylang slug integration is reused once. Neither the booking connector destination nor booking records are changed. Classic editor/widgets, logo synchronization, theme screenshot and native GitHub updates remain enabled. Test content organization locally with `wp eval-file tests/content-types-wordpress-test.php`; temporary edits are restored and no service request is made.

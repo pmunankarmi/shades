@@ -22,17 +22,23 @@ function shades_resolve($text){
 }
 function shades_render_page($route=null){
  $id=get_queried_object_id();$lang=shades_lang($id);if($route===null)$route=(string)get_post_meta($id,'_shades_route',true);
+ if(is_singular('shades_experience'))$route='experience';
+ if(is_singular('shades_stay')){$catalog=shades_stay_catalog();$type=get_post_meta($id,'shades_stay_booking_type',true);$route=$catalog[$type]['route']??'stay/hotel/single-room';}
  $manifest=shades_json('manifest.json');if(!isset($manifest[$route])){$route='404';status_header(404);}
  $slug=$manifest[$route]['template'];$info=shades_json($lang.'/'.$slug.'-fields.json');$data=shades_json($lang.'/'.$slug.'.json');
  $html=file_get_contents(__DIR__.'/content/'.$lang.'/'.$slug.'.html');
+ $html=shades_content_template($html,$id,$route,$lang);
  $values=function_exists('get_fields')?(get_fields($id)?:[]):[];$fields=array_merge($info['fields'],shades_json('global-'.$lang.'.json'));$replacements=[];
+ $stay_image='';if(is_singular('shades_stay'))foreach($info['fields'] as $field)if($field['kind']==='i'){$stay_image=$field['name'];break;}
  foreach($fields as $f){$global=strpos($f['name'],'shades_global_')===0;$v=$global?shades_option($f['name'],$f['default']):($values[$f['name']]??get_post_meta($id,$f['name'],true));if($v===''||$v===false||$v===null)$v=$f['default'];
+  if($f['name']===$stay_image&&get_post_thumbnail_id($id))$v=get_post_thumbnail_id($id);
   if($f['kind']==='i'){foreach(['logo-secondary-turquoise.svg'=>'shades_logo','logo-primary-white.svg'=>'shades_logo_white'] as $filename=>$option)if(strpos($f['default'],$filename)!==false)$v=shades_option($option,$v);}
   if($f['kind']==='i')$v=is_numeric($v)&&$v>0?(wp_get_attachment_url((int)$v)?:$f['default']):$v;
   $replacements['{{'.$f['kind'].':'.$f['name'].'}}']=$f['kind']==='t'?esc_html($v):esc_url(shades_resolve($v));
  }
  if($route===''){$dial=shades_json('dial-'.$lang.'.json');foreach($dial['stops'] as &$stop){$v=get_post_meta($id,'shades_dial_'.$stop['id'],true);if($v!=='')$stop['title']=$v;}unset($stop);foreach($dial['offers'] as $period=>&$offer)foreach(['name','time'] as $key){$v=get_post_meta($id,'shades_offer_'.$period.'_'.$key,true);if($v!=='')$offer[$key]=$v;}unset($offer);$replacements['{{dial_config}}']=esc_attr(shades_resolve(wp_json_encode($dial)));}
  $html=strtr($html,$replacements);$html=shades_resolve($html);
+ $html=shades_content_language_link($html,$id,$lang);
  $primary=shades_option('shades_logo',get_theme_mod('custom_logo'));$white=shades_option('shades_logo_white');
  foreach(['logo-secondary-turquoise.svg'=>$primary,'logo-primary-white.svg'=>$white] as $filename=>$attachment){if($attachment&&($url=wp_get_attachment_url($attachment)))$html=str_replace(get_template_directory_uri().'/assets/brand/'.$filename,esc_url($url),$html);}
  // Standard WordPress menus preserve their own hierarchy and translated labels.
@@ -43,10 +49,10 @@ function shades_render_page($route=null){
  $data['lang']=$lang;$data['dir']=$lang==='ar'?'rtl':'ltr';
  foreach(['phone','email','whatsapp','address'] as $key){$v=shades_option('shades_contact_'.$key);if($v!==null)$data['site']['contact'][$key]=$v;}
  $data['booking']['live_hosts']=[];$data['booking']['test_suffix']='.invalid';
- $title=get_post_meta($id,'shades_meta_title',true)?:$info['title'];$desc=get_post_meta($id,'shades_meta_description',true)?:$info['description'];
+ $title=get_post_meta($id,'shades_meta_title',true)?:(is_singular(['shades_stay','shades_experience'])?get_the_title($id).' | Shades Beach':$info['title']);$desc=get_post_meta($id,'shades_meta_description',true)?:$info['description'];
  ?><!doctype html><html <?php language_attributes(); ?> data-page="<?php echo esc_attr($info['page_type']); ?>" class="<?php echo esc_attr(implode(' ',$info['html_class'])); ?>"><head><meta charset="<?php bloginfo('charset'); ?>"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="description" content="<?php echo esc_attr($desc); ?>"><meta name="theme-color" content="#52C3BE"><link rel="icon" type="image/svg+xml" href="<?php echo esc_url(get_template_directory_uri().'/assets/favicon.svg'); ?>"><?php wp_head(); ?></head><body <?php body_class($info['body_class']); ?>><?php wp_body_open(); ?><?php
  echo $html; // Trusted theme templates with separately escaped editorial bindings.
- if(trim(get_post_field('post_content',$id)))echo '<section class="sec"><div class="wrap">'.apply_filters('the_content',get_post_field('post_content',$id)).'</div></section>';
+ if(!is_singular('shades_experience')&&trim(get_post_field('post_content',$id)))echo '<section class="sec"><div class="wrap">'.apply_filters('the_content',get_post_field('post_content',$id)).'</div></section>';
  ?><script>window.SHADES_DATA=<?php echo wp_json_encode($data,JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT); ?>;</script><?php wp_footer(); ?></body></html><?php
 }
 add_filter('nav_menu_submenu_css_class',function($classes){$classes[]='sub';return $classes;});
@@ -59,6 +65,7 @@ add_action('wp_enqueue_scripts',function(){
  wp_localize_script('shades-wp-bridge','ShadesThemeBooking',['enabled'=>(bool)shades_option('shades_booking_enabled',false),'assets'=>$url.'/assets/']);
  $prev='shades-wp-bridge';foreach(['shades','flows','dial','quickbook','home-fx','my'] as $name){if($name==='home-fx'&&!is_front_page())continue;wp_enqueue_script('shades-'.$name,$url.'/assets/js/'.$name.'.js',[$prev],$version,true);$prev='shades-'.$name;}
 });
+require_once __DIR__.'/includes/content-types.php';
 require_once __DIR__.'/includes/fields.php';
 require_once __DIR__.'/includes/import.php';
 require_once __DIR__.'/includes/setup.php';

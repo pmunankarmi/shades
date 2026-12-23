@@ -1,0 +1,43 @@
+{
+  "fields": [
+    {
+      "name": "shades_image_9",
+      "kind": "i",
+      "default": "{{asset}}/img/f-family-1200.webp",
+      "label": "Image"
+    },
+    {
+      "name": "shades_text_43",
+      "kind": "t",
+      "default": "Family",
+      "label": "Title"
+    },
+    {
+      "name": "shades_text_44",
+      "kind": "t",
+      "default": "Everyone in.",
+      "label": "Headline"
+    },
+    {
+      "name": "shades_text_45",
+      "kind": "t",
+      "default": "Kids, young adults and household assistants each have their own rate, and children under eight stay with a parent.",
+      "label": "Description"
+    },
+    {
+      "name": "shades_link_17",
+      "kind": "u",
+      "default": "{{route:en:visit}}",
+      "label": "Booking link"
+    },
+    {
+      "name": "shades_text_46",
+      "kind": "t",
+      "default": "Book a family day",
+      "label": "Button label"
+    }
+  ],
+  "title_field": "shades_text_43",
+  "image_field": "shades_image_9",
+  "body_field": "shades_text_45"
+}

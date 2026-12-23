@@ -1,0 +1,43 @@
+{
+  "fields": [
+    {
+      "name": "shades_image_10",
+      "kind": "i",
+      "default": "{{asset}}/img/f-sunset-1200.webp",
+      "label": "Image"
+    },
+    {
+      "name": "shades_text_47",
+      "kind": "t",
+      "default": "Sunset & Night",
+      "label": "Title"
+    },
+    {
+      "name": "shades_text_48",
+      "kind": "t",
+      "default": "Stay for the sunset.",
+      "label": "Headline"
+    },
+    {
+      "name": "shades_text_49",
+      "kind": "t",
+      "default": "Night Access runs from seven to midnight. Or stay the night in the hotel, a chalet or a glamping pod and watch it come back up.",
+      "label": "Description"
+    },
+    {
+      "name": "shades_link_18",
+      "kind": "u",
+      "default": "{{route:en:stay}}",
+      "label": "Booking link"
+    },
+    {
+      "name": "shades_text_50",
+      "kind": "t",
+      "default": "Stay the night",
+      "label": "Button label"
+    }
+  ],
+  "title_field": "shades_text_47",
+  "image_field": "shades_image_10",
+  "body_field": "shades_text_49"
+}

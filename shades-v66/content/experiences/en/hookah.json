@@ -1,0 +1,43 @@
+{
+  "fields": [
+    {
+      "name": "shades_image_7",
+      "kind": "i",
+      "default": "{{asset}}/img/f-hookah-1200.webp",
+      "label": "Image"
+    },
+    {
+      "name": "shades_text_35",
+      "kind": "t",
+      "default": "Hookah",
+      "label": "Title"
+    },
+    {
+      "name": "shades_text_36",
+      "kind": "t",
+      "default": "Slow evenings.",
+      "label": "Headline"
+    },
+    {
+      "name": "shades_text_37",
+      "kind": "t",
+      "default": "A designated hookah area for the hours after sunset.",
+      "label": "Description"
+    },
+    {
+      "name": "shades_link_15",
+      "kind": "u",
+      "default": "{{route:en:visit}}?slot=After6PM_NoDinner",
+      "label": "Booking link"
+    },
+    {
+      "name": "shades_text_38",
+      "kind": "t",
+      "default": "Night access",
+      "label": "Button label"
+    }
+  ],
+  "title_field": "shades_text_35",
+  "image_field": "shades_image_7",
+  "body_field": "shades_text_37"
+}

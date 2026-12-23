@@ -36,4 +36,16 @@ for lang in ('en', 'ar'):
         checked += 1
 css = (theme / 'assets/css/shades.css').read_text()
 assert '@keyframes fxSun' in css and 'symbol-white.svg' in css
+experiences = json.loads((theme / 'content/experiences/manifest.json').read_text())
+assert len(experiences) == 9
+for lang in ('en', 'ar'):
+    for key in experiences:
+        info = json.loads((theme / f'content/experiences/{lang}/{key}.json').read_text())
+        fields = {f['name']: f['kind'] for f in info['fields']}
+        html = (theme / f'content/experiences/{lang}/{key}.html').read_text()
+        for kind, name in re.findall(r'\{\{([tiu]):([^}]+)\}\}', html):
+            assert fields[name] == kind
+        assert info['title_field'] in fields and info['image_field'] in fields
+        assert info['body_field'] in fields
+        assert f'id="{key}"' in html
 print(f'Passed: {checked} bilingual layouts, field bindings, hotel assets and V7 configuration.')

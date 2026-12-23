@@ -1,0 +1,43 @@
+{
+  "fields": [
+    {
+      "name": "shades_image_8",
+      "kind": "i",
+      "default": "{{asset}}/img/f-entertainment-1200.webp",
+      "label": "Image"
+    },
+    {
+      "name": "shades_text_39",
+      "kind": "t",
+      "default": "Entertainment",
+      "label": "Title"
+    },
+    {
+      "name": "shades_text_40",
+      "kind": "t",
+      "default": "Something on, every week.",
+      "label": "Headline"
+    },
+    {
+      "name": "shades_text_41",
+      "kind": "t",
+      "default": "Weekly activations and performances all year round. Music festivals are ticketed separately.",
+      "label": "Description"
+    },
+    {
+      "name": "shades_link_16",
+      "kind": "u",
+      "default": "{{route:en:whats-on}}",
+      "label": "Booking link"
+    },
+    {
+      "name": "shades_text_42",
+      "kind": "t",
+      "default": "See what's on",
+      "label": "Button label"
+    }
+  ],
+  "title_field": "shades_text_39",
+  "image_field": "shades_image_8",
+  "body_field": "shades_text_41"
+}
