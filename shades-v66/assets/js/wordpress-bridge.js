@@ -12,7 +12,46 @@
  api.login=api.register=api.createMembership=function(){return Promise.reject(new Error(d.lang==='ar'?'يرجى التواصل مع شيدز بخصوص الحساب أو العضوية.':'Please contact Shades for account access or membership applications.'));};
  api.getTimeslots=function(){return Promise.resolve(d.timeslots.filter(function(s){return !s.date||s.date>=api.iso(new Date());}));};api.getAnnouncement=function(){return Promise.resolve({});};api.validateReferral=function(){return Promise.resolve({Valid:false});};api.getStayOpenDates=function(){return Promise.resolve([]);};api.getVisitPrices=function(){return Promise.resolve(null);};
  ['getVisitAvailability','getVisitPrice','getVisitQuoteForGuests','getStayAvailability','getStayPrice','createVisit','createStay','calendarBatch'].forEach(function(name){api[name]=unavailable;});
- if(!enabled){if(document.querySelector('[data-steps],#qb,[data-stay]')){var n=document.createElement('div');n.className='shades-booking-notice';n.setAttribute('role','status');n.textContent=message;document.body.appendChild(n);}return;}
+ if(!enabled){if(d.memberships){d.memberships.packages=[];api.membershipError=message;if(document.querySelectorAll){document.querySelectorAll('[data-membership-price]').forEach(function(el){el.textContent=d.lang==='ar'?'غير متاح':'Unavailable';});document.querySelectorAll('[data-membership-package]').forEach(function(link){link.addEventListener('click',function(e){e.preventDefault();});});}}if(document.querySelector('[data-steps],#qb,[data-stay]')){var n=document.createElement('div');n.className='shades-booking-notice';n.setAttribute('role','status');n.textContent=message;document.body.appendChild(n);}return;}
+ // Guest account cookies remain on the WordPress server, scoped to this visitor.
+ if(typeof c.membership==='function'){
+  api.login=function(email,password){return c.membership('login',{Username:email,Password:password});};
+  api.register=function(email,password){return c.membership('register',{Username:email,Password:password,PasswordConfirm:password});};
+  api.logout=function(){return c.membership('logout');};
+  api.systemUrl=function(path){return path==='forgot-password.php'?'https://service.shades.orionstaging.dev/forgot-password.php':'#';};
+  api.getMembershipPrices=function(){return c.membership('prices').then(function(r){
+   if(!r||r.currency!=='SAR'||!Array.isArray(r.packages))throw new Error('Membership prices are unavailable.');
+   return r.packages;
+  });};
+  api.createMembership=async function(p){
+   var agree=document.getElementById('agree');if(!agree||!agree.checked)throw new Error(d.i18n.agree);
+   if(uncertain.membership)throw new Error('The earlier application was not confirmed. Contact Shades before trying again.');
+   if(busy.membership)throw new Error('An application is already being sent.');
+   var selected=(d.memberships.packages||[]).find(function(q){return q.package===p.package;});
+   var packages=await api.getMembershipPrices(),current=packages.find(function(q){return q.package===p.package;});
+   if(!selected||!current||Number(selected.price)!==Number(current.price)){if(selected&&current)selected.price=current.price;agree.checked=false;throw Object.assign(new Error(d.i18n.priceChanged),{status:422,Changed:true});}
+   var payload=new FormData();
+   payload.append('Package',p.package);payload.append('HearAbout',p.hear||'');payload.append('Referrer',p.referrer||'');
+   payload.append('ReviewedPrice',selected.price);payload.append('agreement','true');
+   payload.append('Guests',JSON.stringify(p.people.map(function(m,i){return {Index:i,Relationship:i?m.rel:'Primary',Title:m.title,Forename:m.first,Surname:m.last,DoB:m.dob,Gender:m.gender,Phone:(window.SHADES?window.SHADES.toAscii(m.phone):String(m.phone||'')).replace(/[\s\-()]/g,''),Email:m.email,IDNo:(window.SHADES?window.SHADES.toAscii(m.id):String(m.id||'')).trim(),IDType:m.idtype,Nationality:m.nat,Residency:m.res,Address:m.addr,Job:m.job,Company:m.co,MemberOther:m.other,MemberOtherBeach:m.otherb||''};})));
+   p.photos.forEach(function(photo,i){payload.append(i?'Guest'+i+'Picture':'PrimaryPicture',photo);});
+   busy.membership=true;
+   try{keys.membership=keys.membership||c.newKey();remember();var r=await c.membership('create',payload,keys.membership);if(!r.Created)throw new Error('Application result was not confirmed.');keys.membership=null;return r;}
+   catch(e){if(e.status&&[400,401,413,422,429,503].includes(e.status))keys.membership=null;else{uncertain.membership=true;e.Unsure=true;}throw e;}
+   finally{busy.membership=false;remember();}
+  };
+ }
+ // Replace static design rates before transactional flows start. Never fall back to them.
+ if(d.memberships&&document.querySelector('#join-flow,.mcard')){
+  var designs=d.memberships.packages.slice();d.memberships.packages=[];
+  api.ready=(typeof api.getMembershipPrices==='function'?api.getMembershipPrices():Promise.reject(new Error(message))).then(function(prices){
+   d.memberships.packages=designs.filter(function(p){return prices.some(function(q){return q.package===p.package;});}).map(function(p){var q=prices.find(function(x){return x.package===p.package;});return Object.assign({},p,{price:q.price,offer_price:null});});
+   if(!d.memberships.packages.length)api.membershipError=d.lang==='ar'?'لا توجد أسعار عضوية متاحة حاليًا.':'No staging membership prices are configured.';
+  }).catch(function(e){api.membershipError=e.message;}).then(function(){
+   document.querySelectorAll('[data-membership-price]').forEach(function(el){var p=d.memberships.packages.find(function(q){return q.package===Number(el.dataset.membershipPrice);});el.textContent=p?(window.SHADES?window.SHADES.fmtMoney(p.price):'SAR '+p.price):(d.lang==='ar'?'غير متاح':'Unavailable');});
+   document.querySelectorAll('[data-membership-package]').forEach(function(link){var p=d.memberships.packages.find(function(q){return q.package===Number(link.dataset.membershipPackage);});link.setAttribute('aria-disabled',p?'false':'true');link.addEventListener('click',function(e){if(link.getAttribute('aria-disabled')==='true')e.preventDefault();});});
+  });
+ }
  api.calendarBatch=function(dates,o){if(o.mode==='stay'&&api.isRequestOnly(o.type))return Promise.resolve(Object.fromEntries(dates.map(function(date){return [date,'Available'];}))); var state=window.SHADES?window.SHADES.store(o.mode==='stay'?'stay':'visit')||{}:{};var n=o.guests|| (o.mode==='stay'?Number(state.guests||2):api.guestPlan(state.counts||{ladies:1}).length);var type=o.type||state.type||'glamp-1',nights=Number(o.nights||state.nights||1);var key=o.mode+':'+type+':'+nights;
   if(!stores[key])stores[key]=new window.ShadesVisitAvailabilityStore(function(batch,guests){return o.mode==='stay'?c.stayCalendar(batch,guests,type,nights):c.calendar(batch,guests);});
   return stores[key].get(dates,n);

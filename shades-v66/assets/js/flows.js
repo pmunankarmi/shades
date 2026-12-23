@@ -75,6 +75,7 @@
     if (r && r.Unsure) return [isAr ? 'لم نتلقَّ ردًا من نظام الحجز، لكن قد يكون طلبك قد وصل. تحقّق من بريدك الإلكتروني قبل إرساله مجددًا.' : 'The booking system did not answer, and your request may have arrived. Check your email before you send it again.'];
     if (r && r.Changed) return [I.priceChanged];
     if (r && r.Busy) return [isAr ? 'تجاوزت عدد المحاولات المسموح به. انتظر دقيقة ثم حاول مجددًا.' : 'Too many attempts. Wait a minute and try again.'];
+    if (r && typeof r.Message === 'string') return [r.Message];
     var what = isAr ? { forename: 'الاسم الأول', surname: 'اسم العائلة', gender: 'الجنس', age: 'الفئة العمرية', email: 'البريد الإلكتروني', phone: 'رقم الجوّال', 'id number': 'رقم الهوية', title: 'اللقب', relationship: 'صلة القرابة أو العلاقة', 'date of birth': 'تاريخ الميلاد', 'id type': 'نوع الهوية', nationality: 'الجنسية', residency: 'مكان الإقامة', address: 'عنوان السكن', 'job title': 'المسمّى الوظيفي', 'company name': 'الشركة', image: 'الصورة الشخصية' }
       : { forename: 'first name', surname: 'last name', gender: 'gender', age: 'age group', email: 'email', phone: 'mobile number', 'id number': 'ID number', title: 'title', relationship: 'relationship', 'date of birth': 'date of birth', 'id type': 'ID type', nationality: 'nationality', residency: 'place of residence', address: 'home address', 'job title': 'job title', 'company name': 'company', image: 'photo' };
     var out = [], other = false;
@@ -365,7 +366,7 @@
     function tier(p) { for (var i = 0; i < M.tiers.length; i++) if (M.tiers[i].id === p.tier) return M.tiers[i]; }
     function dur(p) { for (var i = 0; i < M.durations.length; i++) if (M.durations[i].months === p.months) return L(M.durations[i].label); }
     function name(p) { var t = tier(p), v = p.variant && (t.variants || []).filter(function (x) { return x.id === p.variant; })[0]; return L(v ? v.card : t.label) + ' · ' + dur(p); }
-    function save() { S.store('join', { package: state.package, account: state.account, applicant: state.applicant, members: state.members, hear: state.hear, referrer: state.referrer }); }
+    function save() { S.store('join', { package: state.package }); }
     function extra(p) { return tier(p).members - 1; }
     /* the values are exactly the ones Shades' system accepts */
     var names = null; try { names = isAr && window.Intl && Intl.DisplayNames ? new Intl.DisplayNames(['ar'], { type: 'region' }) : null; } catch (e) {}
@@ -411,7 +412,8 @@
     function readMember(prefix) { keepPhoto(prefix); var o = {}; ['rel', 'title', 'first', 'last', 'dob', 'gender', 'phone', 'email', 'idtype', 'id', 'nat', 'res', 'addr', 'job', 'co', 'other', 'otherb'].forEach(function (k) { o[k] = val(prefix + '-' + k); }); return o; }
     function render() {
       stepper(stepRoot, steps, state.step); var h = '', p = pkg();
-      if (state.step === 0) {
+      if (state.step === 0 && !M.packages.length) { h = '<div class="alert alert-err" role="status">' + esc(API.membershipError || (isAr ? 'أسعار العضوية غير متاحة حاليًا.' : 'Membership prices are unavailable.')) + '</div>';
+      } else if (state.step === 0) {
         h = '<div class="pane-h"><h2>' + (isAr ? 'اختر باقتك' : 'Choose your plan') + '</h2></div><div class="type-cards" style="grid-template-columns:repeat(auto-fill,minmax(220px,1fr))">' +
           M.packages.map(function (q) { return '<button type="button" class="tcard" data-pk="' + q.package + '" aria-pressed="' + (state.package === q.package) + '"><span class="tick">' + ico('check') + '</span><b>' + esc(name(q)) + '</b><span>' + (q.offer_price ? '<s>' + S.fmtMoney(q.price) + '</s> <strong>' + S.fmtMoney(q.offer_price) + '</strong>' : '<strong>' + S.fmtMoney(q.price) + '</strong>') + '</span></button>'; }).join('') + '</div>' + nav(false, true);
       } else if (state.step === 1) {
@@ -441,7 +443,7 @@
       $$('[data-acc]', pane).forEach(function (b) { b.addEventListener('click', function () { state.accountMode = b.getAttribute('data-acc'); render(); }); });
       var back = $('[data-back]', pane); if (back) back.addEventListener('click', function () { state.step--; render(); });
       var next = $('[data-next]', pane); if (next) next.addEventListener('click', function () {
-        if (state.step === 0) { if (!state.package) { S.toast(isAr ? 'اختر باقة' : 'Choose a plan'); return; } S.track('membership_application_started', { package: state.package }); }
+        if (state.step === 0) { if (!pkg()) { S.toast(isAr ? 'اختر باقة متاحة' : 'Choose an available plan'); return; } S.track('membership_application_started', { package: state.package }); }
         if (state.step === 1) {
           if (!S.validateAll(pane)) return; state.account = { email: val('acc-email') }; save();
           if (!API.mock) { /* Shades' own accounts: the application needs a signed-in guest */
@@ -450,7 +452,7 @@
               next.disabled = false; lab.textContent = was;
               if (!r.ok) return showReasons(pane, r);
               state.step++; render();
-            }).catch(function () { next.disabled = false; lab.textContent = was; S.toast(I.netError); });
+            }).catch(function (e) { next.disabled = false; lab.textContent = was; showReasons(pane, {Message:e.message || I.netError}); });
             return;
           }
         }
@@ -469,10 +471,10 @@
           if (!r.Created) throw r; S.track('membership_application_completed', { package: state.package }); S.store('join', null); state.step = 5; render(); var p = pkg();
           confirmation($('[data-conf]', pane), r.Created, [[isAr ? 'الباقة' : 'Plan', name(p)], [I.price, S.fmtMoney(p.offer_price || p.price)], [I.membersIncluded, String(tier(p).members)]],
             isAr ? ['سنراجع طلب عضويتك ونبلغك بالقرار عبر البريد الإلكتروني.', 'سنرسل لك تفاصيل السداد بعد قبول الطلب.'] : ['Shades reviews your application and emails the decision.', 'Payment details follow acceptance.'], 'Shades Beach membership', S.today());
-        }).catch(function (r) { sub.disabled = false; sub.querySelector('span').textContent = isAr ? 'إرسال طلب العضوية' : 'Submit application'; showReasons(pane, r); });
+        }).catch(function (r) { sub.disabled = false; sub.querySelector('span').textContent = isAr ? 'إرسال طلب العضوية' : 'Submit application'; if(r.Changed){state.step=0;render();} showReasons(pane, {Message:r.message || I.netError,Error:r.Error,Changed:r.Changed,Unsure:r.Unsure}); });
       });
     }
-    render();
+    save(); render();
   })();
 
   /* ================= CONTACT FORM ================= */
