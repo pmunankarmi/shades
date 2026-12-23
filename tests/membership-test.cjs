@@ -27,7 +27,7 @@ function setup({fail=false,enabled=true,lang='en'}={}) {
  assert.equal(JSON.parse(create.payload.get('Guests'))[0].Relationship,'Primary');assert.ok(create.payload.get('PrimaryPicture'));assert.equal(create.key,'membership-key-stable-123');
  assert.doesNotMatch(JSON.stringify(t.storage),/test-id|mock-password|Fixture/,'browser attempt storage has no identity/password');
  const changed=setup();await changed.api.ready;changed.setPrice(1100);await assert.rejects(changed.api.createMembership(p),/Price changed/);assert.equal(changed.agree.checked,false);assert.equal(changed.calls.filter(c=>c.action==='create').length,0);
- const missing=setup({fail:true});await missing.api.ready;assert.equal(missing.window.SHADES_DATA.memberships.packages.length,0);assert.match(missing.api.membershipError,/missing/);
+ const missing=setup({fail:true});await missing.api.ready;assert.equal(missing.window.SHADES_DATA.memberships.packages.length,0);assert.match(missing.api.membershipError,/currently unavailable/);
  const disabled=setup({enabled:false});await disabled.api.ready;assert.equal(disabled.window.SHADES_DATA.memberships.packages.length,0);assert.equal(disabled.calls.length,0);
  const arabic=setup({lang:'ar'});await arabic.api.ready;assert.equal(arabic.window.SHADES_DATA.memberships.packages[0].price,999);
  for(const lang of ['en','ar']){
