@@ -1,6 +1,6 @@
 # Shades WordPress theme
 
-The V7.1 Shades Beach design as an English/Arabic classic WordPress theme, with ACF Pro content and the existing Shades Booking Connector integration.
+The V7.2 Shades Beach design as an English/Arabic classic WordPress theme, with ACF Pro content and the existing Shades Booking Connector integration.
 
 ## Install
 
@@ -22,7 +22,7 @@ Only the expected published release asset is accepted. Downloaded ZIPs are check
 
 The booking launcher and stay form retain the supplied design. Chalets, villas and glamping use the configured service for availability, dates, prices and booking requests. No demo rates or simulated confirmation are used in WordPress.
 
-The V7.1 Stay page combines dates, nights, guests, category filters and six stay cards, followed by guest details, terms and receipt. Card prices and availability come from the selected service; preview prices cannot overwrite the selected quote. With Booking Connector 1.11.0 or newer, Send hotel request saves names, dates and primary contact in WordPress only. Guests receive a local H- reference with Pending confirmation status after a successful save. Staff can review requests in Shades Booking → Hotel Requests. No WhatsApp handoff, service booking, hotel quote, payment or automatic confirmation email is created. Hotel room availability and price require staff confirmation. Guest identity/passport numbers are not collected. English and Arabic are supported. Update the connector before updating the theme; old connectors show an update-required message rather than falling back to WhatsApp or the live booking API.
+The V7.2 Stay page combines dates, nights, guests, category filters and six stay cards, followed by guest details, terms and receipt. Card prices and availability come from the selected service; preview prices cannot overwrite the selected quote. With Booking Connector 1.11.0 or newer, Send hotel request saves names, dates and primary contact in WordPress only. Guests receive a local H- reference with Pending confirmation status after a successful save. Staff can review requests in Shades Booking → Hotel Requests. No WhatsApp handoff, service booking, hotel quote, payment or automatic confirmation email is created. Hotel room availability and price require staff confirmation. Guest identity/passport numbers are not collected. English and Arabic are supported. Update the connector before updating the theme; old connectors show an update-required message rather than falling back to WhatsApp or the live booking API.
 
 ## Existing service compatibility
 

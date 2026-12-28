@@ -124,10 +124,38 @@
     var near = new IntersectionObserver(function (es) {
       if (!es[es.length - 1].isIntersecting) return; near.disconnect();
       var b = v.getBoundingClientRect(); v.src = v.getAttribute(b.width / b.height <= .8 ? 'data-film-phone' : 'data-film'); /* the tall one is cut for phones */
+      if (on) play(); /* V7.2: the visible callback can run before the near callback. */
     }, { rootMargin: '700px 0px' });
     near.observe(v);
     new IntersectionObserver(function (es) { on = es[es.length - 1].isIntersecting; if (!v.src) return; if (on) play(); else v.pause(); }).observe(v);
   });
+
+  /* WordPress Stay: keep chat above the visible mobile summary in either direction. */
+  (function () {
+    var summary = $('#stay-flow [data-side]'), chat = $('.wa-fab');
+    if (!summary || !chat) return;
+    var queued = false, header = $('#hdr');
+    function update() {
+      queued = false;
+      if (!window.matchMedia('(max-width:999px)').matches) {
+        document.body.style.removeProperty('--shades-chat-bottom');
+        chat.classList.remove('shades-chat-covered');
+        return;
+      }
+      var rect = summary.getBoundingClientRect(), visible = rect.bottom > 0 && rect.top < window.innerHeight;
+      var bottom = visible ? Math.max(136, window.innerHeight - Math.max(0, rect.top) + 16) : 84;
+      document.body.style.setProperty('--shades-chat-bottom', Math.ceil(bottom) + 'px');
+      // In a short viewport, leave the summary readable when no space remains above it.
+      var headerBottom = header ? Math.max(0, header.getBoundingClientRect().bottom) : 0;
+      chat.classList.toggle('shades-chat-covered', visible && rect.top < headerBottom + chat.offsetHeight + 32);
+    }
+    function schedule() { if (!queued) { queued = true; window.requestAnimationFrame(update); } }
+    if (window.ResizeObserver) new ResizeObserver(schedule).observe(summary);
+    else if (window.MutationObserver) new MutationObserver(schedule).observe(summary, { childList: true, subtree: true, attributes: true, characterData: true });
+    window.addEventListener('resize', schedule, { passive: true });
+    window.addEventListener('scroll', schedule, { passive: true });
+    schedule();
+  })();
 
   /* ---- sun indicator (desktop, subtle) ---- */
   (function () {

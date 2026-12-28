@@ -173,7 +173,7 @@ html[lang=ar] .badge{letter-spacing:0}
 .hero-media .kb{animation:kb 22s ease-in-out infinite alternate}
 @keyframes kb{from{transform:scale(1)}to{transform:scale(1.07)}}
 .hero-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(34,32,31,.78) 0%,rgba(34,32,31,.35) 45%,rgba(34,32,31,.15) 100%)}
-.hero-in{width:min(100% - 2*var(--gut),var(--max));margin-inline:auto;padding:calc(var(--hdr-h) + 24px) 0 40px;display:grid;gap:32px;position:relative}
+.hero-in{width:min(100% - 2*var(--gut),var(--max));margin-inline:auto;padding:calc(var(--hdr-h) + 48px) 0 40px;display:grid;gap:32px;position:relative}
 .hero-copy{max-width:760px}
 .hero-copy h1{margin:10px 0 18px}
 .hero-copy .lead{color:rgba(255,255,255,.86);max-width:44ch;font-size:clamp(1.05rem,1.5vw,1.3rem)}

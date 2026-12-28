@@ -1,3 +1,11 @@
+# Shades Beach 1.5.1 — Website V7.2 and mobile chat spacing
+
+- Apply V7.2 header/hero spacing and the video playback fix for fast scrolling. Page content, media and source booking endpoints are unchanged from V7.1.
+- Position the floating WhatsApp button above the visible Stay summary using its measured screen position. Follows expanded/collapsed summaries, translated text, quote changes and viewport resizing in English and Arabic.
+- Hide the floating control temporarily when a short viewport has no room above the summary; existing contact links remain available. Desktop positioning is unchanged.
+
+WordPress theme changes only. Connector configuration and both booking services are untouched. No booking/application submission is required for verification.
+
 # Shades Beach 1.5.0 — Website V7.1
 
 - V7.1 English/Arabic layouts, three-choice Book Now menu, refreshed home sections, new photographs and responsive lazy-loaded CTA videos. Respects reduced motion and data-saving preferences.
