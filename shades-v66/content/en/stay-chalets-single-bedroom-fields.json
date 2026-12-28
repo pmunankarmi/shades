@@ -245,12 +245,6 @@
       "label": "Image · Single-Bedroom Chalet"
     },
     {
-      "name": "shades_link_4",
-      "kind": "u",
-      "default": "{{route:en:book/stay}}?type=chalet-1",
-      "label": "Link · {{t:shades_text_25}}"
-    },
-    {
       "name": "shades_link_5",
       "kind": "u",
       "default": "{{route:en:refund-policy}}",
@@ -279,6 +273,12 @@
       "kind": "i",
       "default": "{{asset}}/img/DSC06525-1200.webp",
       "label": "Image · Glamping Pods"
+    },
+    {
+      "name": "shades_link_8",
+      "kind": "u",
+      "default": "{{route:en:stay}}?type=chalet-1",
+      "label": "Link · {{t:shades_text_25}}"
     }
   ]
 }

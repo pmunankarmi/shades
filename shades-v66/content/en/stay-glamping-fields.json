@@ -251,12 +251,6 @@
       "label": "Image · Glamping Pods"
     },
     {
-      "name": "shades_link_4",
-      "kind": "u",
-      "default": "{{route:en:book/stay}}?type=glamp-1",
-      "label": "Link · {{t:shades_text_26}}"
-    },
-    {
       "name": "shades_link_5",
       "kind": "u",
       "default": "{{route:en:refund-policy}}",
@@ -285,6 +279,12 @@
       "kind": "i",
       "default": "{{asset}}/img/hotel-double-1200.webp",
       "label": "Image · Double Room"
+    },
+    {
+      "name": "shades_link_8",
+      "kind": "u",
+      "default": "{{route:en:stay}}?type=glamp-1",
+      "label": "Link · {{t:shades_text_26}}"
     }
   ]
 }

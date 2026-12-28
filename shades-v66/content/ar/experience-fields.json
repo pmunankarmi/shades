@@ -5,7 +5,9 @@
   "page_type": "experience",
   "title": "تجربة شيدز | شيدز بيتش",
   "description": "استمتع مع العائلة بالشاطئ والمسبح والبادل في شيدز بيتش بدرة العروس، واكتشف المطعم والجلسات المظلّلة والشيشة والعروض الترفيهية وأجواء الغروب.",
-  "body_class": [],
+  "body_class": [
+    "no-mobcta"
+  ],
   "html_class": [],
   "fields": [
     {
@@ -517,6 +519,12 @@
       "kind": "u",
       "default": "{{route:ar:stay}}",
       "label": "Link · {{t:shades_text_54}}"
+    },
+    {
+      "name": "shades_text_55",
+      "kind": "t",
+      "default": "احجز الآن",
+      "label": "cta · span · احجز الآن"
     }
   ]
 }

@@ -5,7 +5,9 @@
   "page_type": "about",
   "title": "About Shades Beach | Shades Beach",
   "description": "The first beach club in Saudi Arabia, on the shores of Durrat Al Arous near Jeddah.",
-  "body_class": [],
+  "body_class": [
+    "no-mobcta"
+  ],
   "html_class": [
     "gf"
   ],
@@ -161,12 +163,6 @@
       "label": "sec sec-sand · span · Get directions"
     },
     {
-      "name": "shades_text_26",
-      "kind": "t",
-      "default": "Contact",
-      "label": "sec sec-sand · span · Contact"
-    },
-    {
       "name": "shades_text_27",
       "kind": "t",
       "default": "Shades Beach",
@@ -189,18 +185,6 @@
       "kind": "t",
       "default": "starts here.",
       "label": "cta · h2 · starts here."
-    },
-    {
-      "name": "shades_text_31",
-      "kind": "t",
-      "default": "Book a day",
-      "label": "cta · span · Book a day"
-    },
-    {
-      "name": "shades_text_32",
-      "kind": "t",
-      "default": "Explore memberships",
-      "label": "cta · span · Explore memberships"
     },
     {
       "name": "shades_image_1",
@@ -239,12 +223,6 @@
       "label": "Link · {{t:shades_text_25}}"
     },
     {
-      "name": "shades_link_2",
-      "kind": "u",
-      "default": "{{route:en:contact}}",
-      "label": "Link · {{t:shades_text_26}}"
-    },
-    {
       "name": "shades_image_6",
       "kind": "i",
       "default": "{{asset}}/img/DSC06543-1200.webp",
@@ -257,16 +235,10 @@
       "label": "Image · Page image"
     },
     {
-      "name": "shades_link_3",
-      "kind": "u",
-      "default": "{{route:en:visit}}",
-      "label": "Link · {{t:shades_text_31}}"
-    },
-    {
-      "name": "shades_link_4",
-      "kind": "u",
-      "default": "{{route:en:memberships}}",
-      "label": "Link · {{t:shades_text_32}}"
+      "name": "shades_text_33",
+      "kind": "t",
+      "default": "Book now",
+      "label": "cta · span · Book now"
     }
   ]
 }

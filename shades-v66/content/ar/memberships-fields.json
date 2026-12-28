@@ -27,12 +27,6 @@
       "label": "hero hero-sub acc-membership · span · إلى عضو في شيدز."
     },
     {
-      "name": "shades_text_4",
-      "kind": "t",
-      "default": "استعرض الباقات",
-      "label": "hero hero-sub acc-membership · span · استعرض الباقات"
-    },
-    {
       "name": "shades_text_5",
       "kind": "t",
       "default": "باقات العضوية",
@@ -87,12 +81,6 @@
       "label": "plans · small · سنة كاملة · عضوية لشخص واحد. استمتعي بالشاطئ "
     },
     {
-      "name": "shades_text_14",
-      "kind": "t",
-      "default": "12,000 ر.س",
-      "label": "plans · span · 12,000 ر.س"
-    },
-    {
       "name": "shades_text_15",
       "kind": "t",
       "default": "لمدة سنة كاملة",
@@ -133,12 +121,6 @@
       "kind": "t",
       "default": "سنة كاملة · عضوية لشخص واحد. استمتع بالشاطئ في الوقت الذي يناسبك.",
       "label": "plans · small · سنة كاملة · عضوية لشخص واحد. استمتع بالشاطئ ف"
-    },
-    {
-      "name": "shades_text_22",
-      "kind": "t",
-      "default": "16,500 ر.س",
-      "label": "plans · span · 16,500 ر.س"
     },
     {
       "name": "shades_text_23",
@@ -183,12 +165,6 @@
       "label": "plans · small · 6 أشهر · عضوية لشخص واحد. استمتعي بالشاطئ في "
     },
     {
-      "name": "shades_text_30",
-      "kind": "t",
-      "default": "8,000 ر.س",
-      "label": "plans · span · 8,000 ر.س"
-    },
-    {
       "name": "shades_text_31",
       "kind": "t",
       "default": "لمدة 6 أشهر",
@@ -229,12 +205,6 @@
       "kind": "t",
       "default": "سنة كاملة · للأزواج، عضوية واحدة تجمعكما.",
       "label": "plans · small · سنة كاملة · للأزواج، عضوية واحدة تجمعكما."
-    },
-    {
-      "name": "shades_text_38",
-      "kind": "t",
-      "default": "24,000 ر.س",
-      "label": "plans · span · 24,000 ر.س"
     },
     {
       "name": "shades_text_39",
@@ -279,12 +249,6 @@
       "label": "plans · small · 6 أشهر · للأزواج، عضوية واحدة تجمعكما."
     },
     {
-      "name": "shades_text_46",
-      "kind": "t",
-      "default": "16,000 ر.س",
-      "label": "plans · span · 16,000 ر.س"
-    },
-    {
       "name": "shades_text_47",
       "kind": "t",
       "default": "لمدة 6 أشهر",
@@ -327,12 +291,6 @@
       "label": "plans · small · سنة كاملة · عضوية تجمع حتى أربعة أشخاص لتقضوا"
     },
     {
-      "name": "shades_text_54",
-      "kind": "t",
-      "default": "42,000 ر.س",
-      "label": "plans · span · 42,000 ر.س"
-    },
-    {
       "name": "shades_text_55",
       "kind": "t",
       "default": "لمدة سنة كاملة",
@@ -373,12 +331,6 @@
       "kind": "t",
       "default": "6 أشهر · عضوية تجمع حتى أربعة أشخاص لتقضوا الموسم معًا.",
       "label": "plans · small · 6 أشهر · عضوية تجمع حتى أربعة أشخاص لتقضوا ال"
-    },
-    {
-      "name": "shades_text_62",
-      "kind": "t",
-      "default": "26,000 ر.س",
-      "label": "plans · span · 26,000 ر.س"
     },
     {
       "name": "shades_text_63",
@@ -669,54 +621,6 @@
       "label": "compare · th · السعر"
     },
     {
-      "name": "shades_text_111",
-      "kind": "t",
-      "default": "12,000 ر.س",
-      "label": "compare · span · 12,000 ر.س"
-    },
-    {
-      "name": "shades_text_112",
-      "kind": "t",
-      "default": "16,500 ر.س",
-      "label": "compare · span · 16,500 ر.س"
-    },
-    {
-      "name": "shades_text_113",
-      "kind": "t",
-      "default": "24,000 ر.س",
-      "label": "compare · span · 24,000 ر.س"
-    },
-    {
-      "name": "shades_text_114",
-      "kind": "t",
-      "default": "42,000 ر.س",
-      "label": "compare · span · 42,000 ر.س"
-    },
-    {
-      "name": "shades_text_115",
-      "kind": "t",
-      "default": "قدّم طلبك",
-      "label": "compare · span · قدّم طلبك"
-    },
-    {
-      "name": "shades_text_116",
-      "kind": "t",
-      "default": "قدّم طلبك",
-      "label": "compare · span · قدّم طلبك"
-    },
-    {
-      "name": "shades_text_117",
-      "kind": "t",
-      "default": "قدّم طلبك",
-      "label": "compare · span · قدّم طلبك"
-    },
-    {
-      "name": "shades_text_118",
-      "kind": "t",
-      "default": "قدّم طلبك",
-      "label": "compare · span · قدّم طلبك"
-    },
-    {
       "name": "shades_text_119",
       "kind": "t",
       "default": "6 أشهر",
@@ -897,42 +801,6 @@
       "label": "compare · th · السعر"
     },
     {
-      "name": "shades_text_149",
-      "kind": "t",
-      "default": "8,000 ر.س",
-      "label": "compare · span · 8,000 ر.س"
-    },
-    {
-      "name": "shades_text_150",
-      "kind": "t",
-      "default": "16,000 ر.س",
-      "label": "compare · span · 16,000 ر.س"
-    },
-    {
-      "name": "shades_text_151",
-      "kind": "t",
-      "default": "26,000 ر.س",
-      "label": "compare · span · 26,000 ر.س"
-    },
-    {
-      "name": "shades_text_152",
-      "kind": "t",
-      "default": "قدّم طلبك",
-      "label": "compare · span · قدّم طلبك"
-    },
-    {
-      "name": "shades_text_153",
-      "kind": "t",
-      "default": "قدّم طلبك",
-      "label": "compare · span · قدّم طلبك"
-    },
-    {
-      "name": "shades_text_154",
-      "kind": "t",
-      "default": "قدّم طلبك",
-      "label": "compare · span · قدّم طلبك"
-    },
-    {
       "name": "shades_text_155",
       "kind": "t",
       "default": "الأسئلة الشائعة",
@@ -957,94 +825,46 @@
       "label": "Image · أصدقاء عند المسبح في شيدز بيتش"
     },
     {
-      "name": "shades_link_1",
-      "kind": "u",
-      "default": "#plans",
-      "label": "Link · {{t:shades_text_4}}"
-    },
-    {
       "name": "shades_link_2",
       "kind": "u",
       "default": "{{route:ar:memberships/apply}}?package=1",
-      "label": "Link · {{t:shades_text_19}}"
+      "label": "Link · {{t:shades_text_18}}"
     },
     {
       "name": "shades_link_3",
       "kind": "u",
       "default": "{{route:ar:memberships/apply}}?package=11",
-      "label": "Link · {{t:shades_text_27}}"
+      "label": "Link · {{t:shades_text_26}}"
     },
     {
       "name": "shades_link_4",
       "kind": "u",
       "default": "{{route:ar:memberships/apply}}?package=4",
-      "label": "Link · {{t:shades_text_35}}"
+      "label": "Link · {{t:shades_text_34}}"
     },
     {
       "name": "shades_link_5",
       "kind": "u",
       "default": "{{route:ar:memberships/apply}}?package=2",
-      "label": "Link · {{t:shades_text_43}}"
+      "label": "Link · {{t:shades_text_42}}"
     },
     {
       "name": "shades_link_6",
       "kind": "u",
       "default": "{{route:ar:memberships/apply}}?package=5",
-      "label": "Link · {{t:shades_text_51}}"
+      "label": "Link · {{t:shades_text_50}}"
     },
     {
       "name": "shades_link_7",
       "kind": "u",
       "default": "{{route:ar:memberships/apply}}?package=3",
-      "label": "Link · {{t:shades_text_59}}"
+      "label": "Link · {{t:shades_text_58}}"
     },
     {
       "name": "shades_link_8",
       "kind": "u",
       "default": "{{route:ar:memberships/apply}}?package=6",
-      "label": "Link · {{t:shades_text_67}}"
-    },
-    {
-      "name": "shades_link_9",
-      "kind": "u",
-      "default": "{{route:ar:memberships/apply}}?package=1",
-      "label": "Link · {{t:shades_text_115}}"
-    },
-    {
-      "name": "shades_link_10",
-      "kind": "u",
-      "default": "{{route:ar:memberships/apply}}?package=11",
-      "label": "Link · {{t:shades_text_116}}"
-    },
-    {
-      "name": "shades_link_11",
-      "kind": "u",
-      "default": "{{route:ar:memberships/apply}}?package=2",
-      "label": "Link · {{t:shades_text_117}}"
-    },
-    {
-      "name": "shades_link_12",
-      "kind": "u",
-      "default": "{{route:ar:memberships/apply}}?package=3",
-      "label": "Link · {{t:shades_text_118}}"
-    },
-    {
-      "name": "shades_link_13",
-      "kind": "u",
-      "default": "{{route:ar:memberships/apply}}?package=4",
-      "label": "Link · {{t:shades_text_152}}"
-    },
-    {
-      "name": "shades_link_14",
-      "kind": "u",
-      "default": "{{route:ar:memberships/apply}}?package=5",
-      "label": "Link · {{t:shades_text_153}}"
-    },
-    {
-      "name": "shades_link_15",
-      "kind": "u",
-      "default": "{{route:ar:memberships/apply}}?package=6",
-      "label": "Link · {{t:shades_text_154}}"
+      "label": "Link · {{t:shades_text_66}}"
     }
   ]
 }

@@ -14,25 +14,19 @@
       "name": "shades_text_1",
       "kind": "t",
       "default": "من الاثنين إلى السبت · من 9 صباحًا حتى منتصف الليل",
-      "label": "hero hero-sub acc-day · span · من الاثنين إلى السبت · من 9 صباحًا حتى منتصف "
+      "label": "hero hero-sub hero-short acc-day · span · من الاثنين إلى السبت · من 9 صباحًا حتى منتصف "
     },
     {
       "name": "shades_text_2",
       "kind": "t",
       "default": "يومك أجمل",
-      "label": "hero hero-sub acc-day · span · يومك أجمل"
+      "label": "hero hero-sub hero-short acc-day · span · يومك أجمل"
     },
     {
       "name": "shades_text_3",
       "kind": "t",
       "default": "على الشاطئ.",
-      "label": "hero hero-sub acc-day · span · على الشاطئ."
-    },
-    {
-      "name": "shades_text_4",
-      "kind": "t",
-      "default": "ابدأ الحجز",
-      "label": "hero hero-sub acc-day · span · ابدأ الحجز"
+      "label": "hero hero-sub hero-short acc-day · span · على الشاطئ."
     },
     {
       "name": "shades_text_5",
@@ -323,28 +317,22 @@
       "label": "Image · صباح على شاطئ شيدز بيتش"
     },
     {
-      "name": "shades_link_1",
-      "kind": "u",
-      "default": "#book",
-      "label": "Link · {{t:shades_text_4}}"
-    },
-    {
       "name": "shades_link_2",
       "kind": "u",
       "default": "https://www.google.com/maps/search/?api=1&query=Shades+Beach+Durrat+Al+Arous",
-      "label": "Link · {{t:shades_text_11}}"
+      "label": "Link · {{t:shades_text_10}}"
     },
     {
       "name": "shades_link_3",
       "kind": "u",
       "default": "{{route:ar:terms}}",
-      "label": "Link · {{t:shades_text_49}}"
+      "label": "Link · {{t:shades_text_48}}"
     },
     {
       "name": "shades_link_4",
       "kind": "u",
       "default": "{{route:ar:refund-policy}}",
-      "label": "Link · {{t:shades_text_51}}"
+      "label": "Link · {{t:shades_text_50}}"
     }
   ]
 }

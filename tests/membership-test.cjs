@@ -34,7 +34,7 @@ function setup({fail=false,enabled=true,lang='en',preview=false}={}) {
  for(const lang of ['en','ar']){
   const html=fs.readFileSync(`${themeRoot}/content/${lang}/memberships.html`,'utf8');
   assert.equal((html.match(/data-membership-price=/g)||[]).length,14,'cards and comparison prices bound');
-  assert.equal((html.match(/data-membership-package=/g)||[]).length,14,'cards and comparison CTAs bound');
+  assert.equal((html.match(/data-membership-package=/g)||[]).length,7,'V7.1 card CTAs bound; duplicate comparison CTAs removed in the source design');
  }
  console.log('Passed membership bridge: read-only startup, service pricing, supported packages, account mapping, photos, consent, price changes and disabled/missing-service states. All service calls mocked.');
 })().catch(e=>{console.error(e);process.exitCode=1});

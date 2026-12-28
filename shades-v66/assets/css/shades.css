@@ -415,6 +415,10 @@ html[lang=ar] .fld-btn .fl b{letter-spacing:0;font-size:.8rem}
 /* ---------- final CTA ---------- */
 .cta{position:relative;min-height:52svh;display:grid;place-items:center;text-align:center;color:#fff;overflow:hidden;isolation:isolate;background:var(--deep)}
 .cta img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.cta-media{position:absolute;inset:0;z-index:-2}
+.cta-media img{z-index:0}
+.cta-film{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s linear}
+.cta-film.is-on{opacity:1}
 .cta::after{content:"";position:absolute;inset:0;background:rgba(34,32,31,.45);z-index:-1}
 .cta-in{padding:80px var(--gut);max-width:900px}
 .cta-in h2{font-size:clamp(2.4rem,7vw,6rem)}
@@ -464,7 +468,7 @@ html[lang=ar] .ft-col h3{letter-spacing:0}
 @media (min-width:900px){
   .launcher{place-items:center}
   .launch-panel{border-radius:var(--r-lg);width:min(100% - 48px,1180px);padding:40px 44px 32px;animation:pop var(--t) var(--ease)}
-  .launch-grid{grid-template-columns:repeat(5,1fr);gap:14px}
+  .launch-grid{grid-template-columns:repeat(3,1fr);gap:16px}
   .launch-card{display:block;padding:0;border:0;aspect-ratio:4/5;color:#fff;background:var(--deep);isolation:isolate}
   .launch-card .launch-img{position:absolute;inset:0;width:100%;height:100%;border-radius:0;z-index:-1;transition:transform var(--t-slow) var(--ease)}
   .launch-card::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(34,32,31,.9) 0%,rgba(34,32,31,.1) 60%);z-index:0}
@@ -505,7 +509,7 @@ html[lang=ar] .ft-col h3{letter-spacing:0}
 @media (min-width:900px){.wa-fab{bottom:24px;padding:12px 18px}.wa-fab span{display:inline}}
 .mob-cta{position:fixed;inset:auto 0 0 0;z-index:66;padding:10px var(--gut) calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.92);backdrop-filter:blur(10px);box-shadow:0 -1px 0 rgba(73,69,67,.08);transform:translateY(110%);transition:transform var(--t) var(--ease)}
 .mob-cta.is-on{transform:none}
-body.no-mobcta .mob-cta{display:none}
+@media (max-width:899px){body.no-mobcta .wa-fab{bottom:calc(18px + env(safe-area-inset-bottom))}}
 @media (min-width:900px){.mob-cta{display:none}}
 body.has-mobcta{padding-bottom:0}
 
@@ -533,6 +537,7 @@ body.has-mobcta{padding-bottom:0}
 .sum-bar{display:none}
 @media (min-width:1000px){
   .co{grid-template-columns:1fr 380px;align-items:start;gap:48px}
+  .co-side{align-self:stretch}   /* as tall as the steps, so the summary can follow the page */
   .sumcard{position:sticky;top:calc(var(--hdr-h) + 20px)}
 }
 @media (max-width:999px){
@@ -927,6 +932,53 @@ html[lang=ar] .ht-hero h1.display{line-height:1.45}
 html[lang=ar] .ht-say{line-height:1.7}
 html[lang=ar] .ht-copy p,html[lang=ar] .ht-offers p,html[lang=ar] .ht-philo p,html[lang=ar] .ht-contact p,html[lang=ar] .ht-book-head p{line-height:1.8}
 
+/* ---------- the one booking page for every stay: date and guests on top, the six places under them (28 Dec 2026) ---------- */
+.bk-bar{margin-bottom:16px}
+.bk-kinds{margin-bottom:18px}
+.bk-list{display:grid;gap:12px;scroll-margin-top:calc(var(--hdr-h) + 16px)}
+.bk-card{position:relative;display:grid;grid-template-columns:minmax(118px,36%) 1fr;border:1.5px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff;transition:border-color var(--t-fast),box-shadow var(--t-fast)}
+.bk-card[hidden]{display:none}
+.bk-img{position:relative;overflow:hidden;background:var(--paper-2)}
+.bk-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity var(--t-fast)}
+.bk-body{display:flex;flex-direction:column;align-items:flex-start;gap:5px;padding:14px 16px 12px;min-width:0}
+.bk-body .kicker{margin:0;font-size:.72rem}
+.bk-body h3{font-family:var(--font-display);font-weight:800;font-size:1.2rem;line-height:1.1}
+.bk-meta{color:var(--ink-2);font-size:.86rem}
+.bk-price{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 6px;margin-top:4px;transition:opacity var(--t-fast)}
+.bk-price b{font-family:var(--font-display);font-weight:800;font-size:1.2rem;white-space:nowrap}
+.bk-price b.on-req{font-size:1.02rem}
+.bk-price span{color:var(--mute);font-size:.84rem}
+.bk-price.is-wait{opacity:.45}
+.bk-note{color:var(--ink-2);font-size:.84rem;font-weight:600}
+.bk-more{position:relative;z-index:2;margin-top:auto;padding-block:6px}
+.bk-pick{position:absolute;inset:0;z-index:1;border-radius:inherit;background:none;cursor:pointer}
+.bk-tick{position:absolute;top:12px;inset-inline-end:12px;width:28px;height:28px;border-radius:50%;border:2px solid var(--line-2);background:#fff;color:transparent;display:flex;align-items:center;justify-content:center;transition:background var(--t-fast),border-color var(--t-fast)}
+.bk-tick .ic{width:16px;height:16px}
+.bk-card.is-on{border-color:var(--teal);box-shadow:0 0 0 2px var(--teal)}
+.bk-card.is-on .bk-tick{background:var(--teal);border-color:var(--teal);color:var(--on-teal)}
+.bk-card.is-off .bk-img img{opacity:.55}
+@media (hover:hover){.bk-card:hover{border-color:var(--teal)}}   /* the pictures stay still, as everywhere on the site */
+.bk-go{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.bk-go .avail{max-width:100%}
+@media (max-width:639px){
+  .bk-bar{grid-template-columns:1fr 1fr;gap:8px}
+  .bk-bar .fld-btn{min-height:62px;padding:10px 12px}
+  .bk-bar .fld-btn:first-child{grid-column:1/-1}
+}
+@media (min-width:640px){
+  .bk-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .bk-card{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+  .bk-img{aspect-ratio:16/10}
+  .bk-body{padding:16px 18px 14px}
+  .bk-body h3{font-size:1.35rem}
+}
+@media (max-width:999px){
+  .bk-page .sumcard.is-collapsed .sum-tot{display:none}
+  body.bk-page .wa-fab{bottom:136px}   /* clear of the summary bar and its button */
+  .bk-page .sumcard.is-collapsed .avail.ok,.bk-page .sumcard.is-collapsed .avail.wait{display:none}
+}
+html[lang=ar] .bk-body h3{line-height:1.45}
+
 /* =====================================================================
    Home page: the shutter and the motion around it.
    Everything below waits for .fx, which the script sets on <html>, so the
@@ -944,14 +996,14 @@ html[lang=ar] .ht-copy p,html[lang=ar] .ht-offers p,html[lang=ar] .ht-philo p,ht
 @property --fx-f{syntax:'<number>';inherits:true;initial-value:0}
 .fx-slats{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
 .fx-slats i{position:absolute;top:0;bottom:0;display:block;background-repeat:no-repeat;animation:fxSun 1s linear both}
-.fx-slats i,.fx .cta:not(.is-open) img{--fx-dir:90deg;
+.fx-slats i,.fx .cta:not(.is-open) .cta-media{--fx-dir:90deg;
   -webkit-mask-image:linear-gradient(rgba(0,0,0,var(--fx-f)),rgba(0,0,0,var(--fx-f))),linear-gradient(var(--fx-dir),#000 calc(var(--fx-s)*135% - 35%),transparent calc(var(--fx-s)*135%)),url(../brand/symbol-white.svg),radial-gradient(circle closest-side,#000 calc(var(--fx-r)*100%),transparent calc(var(--fx-r)*100% + 1.5px));
   mask-image:linear-gradient(rgba(0,0,0,var(--fx-f)),rgba(0,0,0,var(--fx-f))),linear-gradient(var(--fx-dir),#000 calc(var(--fx-s)*135% - 35%),transparent calc(var(--fx-s)*135%)),url(../brand/symbol-white.svg),radial-gradient(circle closest-side,#000 calc(var(--fx-r)*100%),transparent calc(var(--fx-r)*100% + 1.5px));
   -webkit-mask-size:100% 100%,100% 100%,var(--fx-cell) var(--fx-cell),var(--fx-cell) var(--fx-cell);mask-size:100% 100%,100% 100%,var(--fx-cell) var(--fx-cell),var(--fx-cell) var(--fx-cell);
   -webkit-mask-repeat:no-repeat,no-repeat,repeat,repeat;mask-repeat:no-repeat,no-repeat,repeat,repeat;
   -webkit-mask-position:0 0,0 0,50% 50%,50% 50%;mask-position:0 0,0 0,50% 50%,50% 50%;
   -webkit-mask-composite:source-over,source-in,source-in;mask-composite:add,intersect,intersect}
-[dir=rtl] .fx-slats i,[dir=rtl] .fx .cta:not(.is-open) img{--fx-dir:270deg}
+[dir=rtl] .fx-slats i,[dir=rtl] .fx .cta:not(.is-open) .cta-media{--fx-dir:270deg}
 @keyframes fxSun{0%{--fx-s:0.000;--fx-r:0.000;--fx-f:0.000}3.33%{--fx-s:0.129;--fx-r:0.102;--fx-f:0.000}6.67%{--fx-s:0.249;--fx-r:0.199;--fx-f:0.000}10%{--fx-s:0.360;--fx-r:0.291;--fx-f:0.000}13.33%{--fx-s:0.462;--fx-r:0.378;--fx-f:0.000}16.67%{--fx-s:0.556;--fx-r:0.459;--fx-f:0.000}20%{--fx-s:0.640;--fx-r:0.535;--fx-f:0.000}23.33%{--fx-s:0.716;--fx-r:0.605;--fx-f:0.000}26.67%{--fx-s:0.782;--fx-r:0.671;--fx-f:0.000}30%{--fx-s:0.840;--fx-r:0.731;--fx-f:0.000}33.33%{--fx-s:0.889;--fx-r:0.785;--fx-f:0.007}36.67%{--fx-s:0.929;--fx-r:0.835;--fx-f:0.025}40%{--fx-s:0.960;--fx-r:0.879;--fx-f:0.055}43.33%{--fx-s:0.982;--fx-r:0.917;--fx-f:0.095}46.67%{--fx-s:0.996;--fx-r:0.951;--fx-f:0.143}50%{--fx-s:1.000;--fx-r:0.979;--fx-f:0.198}53.33%{--fx-s:1.000;--fx-r:1.002;--fx-f:0.259}56.67%{--fx-s:1.000;--fx-r:1.019;--fx-f:0.325}60%{--fx-s:1.000;--fx-r:1.031;--fx-f:0.394}63.33%{--fx-s:1.000;--fx-r:1.038;--fx-f:0.464}66.67%{--fx-s:1.000;--fx-r:1.040;--fx-f:0.536}70%{--fx-s:1.000;--fx-r:1.040;--fx-f:0.606}73.33%{--fx-s:1.000;--fx-r:1.040;--fx-f:0.675}76.67%{--fx-s:1.000;--fx-r:1.040;--fx-f:0.741}80%{--fx-s:1.000;--fx-r:1.040;--fx-f:0.802}83.33%{--fx-s:1.000;--fx-r:1.040;--fx-f:0.857}86.67%{--fx-s:1.000;--fx-r:1.040;--fx-f:0.905}90%{--fx-s:1.000;--fx-r:1.040;--fx-f:0.945}93.33%{--fx-s:1.000;--fx-r:1.040;--fx-f:0.975}96.67%{--fx-s:1.000;--fx-r:1.040;--fx-f:0.993}100%{--fx-s:1.000;--fx-r:1.040;--fx-f:1.000}}
 .no-fade img{transition:none!important}
 
@@ -1071,7 +1123,7 @@ body.in-hero .wa-fab{opacity:0;pointer-events:none;transform:translateY(12px)}
 
 /* ---------- the last picture: the suns open with the scroll (masks above, values set by home-fx.js) ---------- */
 .fx .cta{--open:0;--fx-cell:clamp(96px,10vw,170px);min-height:72svh}
-.fx .cta img{transform:scale(calc(1.16 - var(--open)*.16));will-change:transform}
+.fx .cta-media{transform:scale(calc(1.16 - var(--open)*.16));will-change:transform}
 
 /* ---------- footer: the email can wrap, so a tablet never scrolls sideways ---------- */
 .ft-col{min-width:0}
@@ -1105,7 +1157,7 @@ body.in-hero .wa-fab{opacity:0;pointer-events:none;transform:translateY(12px)}
    Only the sky shows them: they sink behind the sea line (--hz, set from the film) */
 .dial-glow{position:absolute;left:0;top:0;width:min(90vmin,760px);aspect-ratio:1;margin:calc(min(90vmin,760px)/-2) 0 0 calc(min(90vmin,760px)/-2);pointer-events:none;border-radius:50%;background:radial-gradient(closest-side,rgba(255,244,214,.5),rgba(255,226,160,.16) 42%,rgba(255,226,160,0) 72%);opacity:0}
 /* the sun and the moon only show where the film has open sky: they pass behind the palms, umbrellas and roofs and sink into the sea.
-   sky-mask-l/p.png are cut from the film's own frames (see _higgsfield/sky/make_sky_mask.py) and sit on it like the film does (cover, centred) */
+   sky-mask-l/p.png are cut from the film's own frames and sit on it like the film does (cover, centred) */
 .dial-sky{position:absolute;inset:0;pointer-events:none;-webkit-mask:url(../img/sky-mask-l.png) 50% 50%/cover no-repeat;mask:url(../img/sky-mask-l.png) 50% 50%/cover no-repeat}
 @media (max-aspect-ratio:1/1){.dial-sky{-webkit-mask-image:url(../img/sky-mask-p.png);mask-image:url(../img/sky-mask-p.png)}}
 /* opened straight from a folder the browser refuses picture masks: fall back to hiding only below the sea line */

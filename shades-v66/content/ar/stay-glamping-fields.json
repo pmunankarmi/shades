@@ -249,12 +249,6 @@
       "label": "Image · أكواخ التخييم الفاخر"
     },
     {
-      "name": "shades_link_4",
-      "kind": "u",
-      "default": "{{route:ar:book/stay}}?type=glamp-1",
-      "label": "Link · {{t:shades_text_26}}"
-    },
-    {
       "name": "shades_link_5",
       "kind": "u",
       "default": "{{route:ar:refund-policy}}",
@@ -283,6 +277,12 @@
       "kind": "i",
       "default": "{{asset}}/img/hotel-double-1200.webp",
       "label": "Image · غرفة مزدوجة"
+    },
+    {
+      "name": "shades_link_8",
+      "kind": "u",
+      "default": "{{route:ar:stay}}?type=glamp-1",
+      "label": "Link · {{t:shades_text_26}}"
     }
   ]
 }

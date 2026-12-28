@@ -15,7 +15,8 @@ add_action('init',function(){
 function shades_json($relative){static $cache=[];if(!isset($cache[$relative]))$cache[$relative]=json_decode(file_get_contents(__DIR__.'/content/'.$relative),true)?:[];return $cache[$relative];}
 function shades_lang($id=null){$lang=function_exists('pll_get_post_language')?pll_get_post_language($id?:get_queried_object_id()):'';return in_array($lang,['en','ar'],true)?$lang:((function_exists('pll_current_language') && pll_current_language()==='ar')?'ar':'en');}
 function shades_option($key,$default=null){$v=function_exists('get_field')?get_field($key,'option'):get_option('options_'.$key,null);return $v===null||$v===false||$v===''?$default:$v;}
-function shades_route_url($route,$lang){$map=get_option('shades_v66_pages',[]);if(!empty($map[$lang][$route]))return get_permalink($map[$lang][$route]);return home_url('/'.$lang.'/'.($route!==''?trim($route,'/').'/':''));}
+function shades_canonical_route($route){return ['book/stay'=>'stay','whats-on/jazz-night'=>'whats-on'][$route]??$route;}
+function shades_route_url($route,$lang){$route=shades_canonical_route($route);$map=get_option('shades_v66_pages',[]);if(!empty($map[$lang][$route]))return get_permalink($map[$lang][$route]);return home_url('/'.$lang.'/'.($route!==''?trim($route,'/').'/':''));}
 function shades_resolve($text){
  $text=str_replace('{{asset}}',get_template_directory_uri().'/assets/',(string)$text);
  return preg_replace_callback('/\{\{route:(en|ar):([^}]*)\}\}/',function($m){return shades_route_url($m[2],$m[1]);},$text);
@@ -33,7 +34,7 @@ function shades_render_page($route=null){
  foreach($fields as $f){$global=strpos($f['name'],'shades_global_')===0;$v=$global?shades_option($f['name'],$f['default']):($values[$f['name']]??get_post_meta($id,$f['name'],true));if($v===''||$v===false||$v===null)$v=$f['default'];
   if($f['name']===$stay_image&&get_post_thumbnail_id($id))$v=get_post_thumbnail_id($id);
   if($f['kind']==='i'){foreach(['logo-secondary-turquoise.svg'=>'shades_logo','logo-primary-white.svg'=>'shades_logo_white'] as $filename=>$option)if(strpos($f['default'],$filename)!==false)$v=shades_option($option,$v);}
-  if($f['kind']==='i')$v=is_numeric($v)&&$v>0?(wp_get_attachment_url((int)$v)?:$f['default']):$v;
+  if(in_array($f['kind'],['i','v'],true))$v=is_numeric($v)&&$v>0?(wp_get_attachment_url((int)$v)?:$f['default']):$v;
   $replacements['{{'.$f['kind'].':'.$f['name'].'}}']=$f['kind']==='t'?esc_html($v):esc_url(shades_resolve($v));
  }
  if($route===''){$dial=shades_json('dial-'.$lang.'.json');foreach($dial['stops'] as &$stop){$v=get_post_meta($id,'shades_dial_'.$stop['id'],true);if($v!=='')$stop['title']=$v;}unset($stop);foreach($dial['offers'] as $period=>&$offer)foreach(['name','time'] as $key){$v=get_post_meta($id,'shades_offer_'.$period.'_'.$key,true);if($v!=='')$offer[$key]=$v;}unset($offer);$replacements['{{dial_config}}']=esc_attr(shades_resolve(wp_json_encode($dial)));}
@@ -46,6 +47,7 @@ function shades_render_page($route=null){
  if($nav)$html=preg_replace('~(<nav class="nav"[^>]*>).*?(</nav>)~s','$1'.$nav.'$2',$html,1);
  $locations=get_nav_menu_locations();$mobile='';if(!empty($locations['primary_'.$lang]))foreach(wp_get_nav_menu_items($locations['primary_'.$lang])?:[] as $item)$mobile.='<li><a href="'.esc_url($item->url).'"><span class="mi-t">'.esc_html($item->title).'</span></a></li>';if($mobile)$html=preg_replace('~<ul class="mnav-list">.*?</ul>~s','<ul class="mnav-list">'.$mobile.'</ul>',$html,1);
  foreach($data['routes'] as &$url)$url=shades_resolve($url);unset($url);
+ if(isset($data['stays']['items']))$data['stays']['items']=shades_booking_stay_items($data['stays']['items'],$lang);
  $data['lang']=$lang;$data['dir']=$lang==='ar'?'rtl':'ltr';
  foreach(['phone','email','whatsapp','address'] as $key){$v=shades_option('shades_contact_'.$key);if($v!==null)$data['site']['contact'][$key]=$v;}
  $data['booking']['live_hosts']=[];$data['booking']['test_suffix']='.invalid';
@@ -70,6 +72,12 @@ require_once __DIR__.'/includes/fields.php';
 require_once __DIR__.'/includes/import.php';
 require_once __DIR__.'/includes/setup.php';
 
+// Preserve old booking links, query selections and bilingual routes after V7.1.
+add_action('template_redirect',function(){
+ if(!is_page())return;$route=(string)get_post_meta(get_queried_object_id(),'_shades_route',true);$target=shades_canonical_route($route);
+ if($route===$target)return;$url=shades_route_url($target,shades_lang());$query=wp_parse_url(wp_unslash($_SERVER['REQUEST_URI']??''),PHP_URL_QUERY);
+ if($query)$url.='?'.$query;wp_safe_redirect($url,302);exit;
+},5);
 add_action('template_redirect',function(){if(is_page()&&($route=get_post_meta(get_queried_object_id(),'_shades_group_redirect',true))){wp_safe_redirect(shades_route_url($route,shades_lang()),302);exit;}});
 // Resolve imported bilingual pages by ID before WordPress's language-neutral path cache.
 add_filter('request',function($vars){

@@ -23,7 +23,7 @@ function shades_run_import($from_admin=false){
   $id=wp_insert_post(wp_slash(['post_type'=>'page','post_title'=>$title,'post_name'=>$name,'post_parent'=>$parent,'post_status'=>'publish','post_content'=>'']),true);if(is_wp_error($id))throw new RuntimeException($id->get_error_message());
   update_post_meta($id,'_shades_seed',$lang.':'.$route);update_post_meta($id,'_shades_route',$route);update_post_meta($id,'_wp_page_template','templates/'.$slug.'.php');pll_set_post_language($id,$lang);wp_update_post(['ID'=>$id,'post_name'=>$name]);$pages[$lang][$route]=$id;
   update_post_meta($id,'shades_meta_title',$info['title']);update_post_meta($id,'shades_meta_description',$info['description']);
-  foreach($info['fields'] as $f){$v=$f['default'];if($f['kind']==='i')$v=$media[str_replace('{{asset}}','',$v)]??0;shades_seed_field($f,$v,$id,$slug);}
+  foreach($info['fields'] as $f){$v=$f['default'];if(in_array($f['kind'],['i','v'],true))$v=$media[str_replace('{{asset}}','',$v)]??0;shades_seed_field($f,$v,$id,$slug);}
  }}
  update_option('shades_v66_pages',$pages,false);
  // Resolve imported editorial links only after every page exists, preserving later edits.
@@ -31,7 +31,7 @@ function shades_run_import($from_admin=false){
  foreach(['en','ar'] as $language)foreach(shades_json('global-'.$language.'.json') as $f)if($f['kind']==='u'){$current=get_option('options_'.$f['name'],'');if(strpos($current,'{{')!==false)update_option('options_'.$f['name'],shades_resolve($current));}
 
  foreach($pages['en'] as $route=>$m)if(isset($pages['ar'][$route]))pll_save_post_translations(['en'=>$pages['en'][$route],'ar'=>$pages['ar'][$route]]);
- foreach(['en','ar'] as $lang)foreach(shades_json('global-'.$lang.'.json') as $f){if(get_option('options_'.$f['name'],null)!==null)continue;$v=$f['default'];if($f['kind']==='u')$v=shades_resolve($v);if($f['kind']==='i')$v=$media[str_replace('{{asset}}','',$v)]??0;shades_seed_field($f,$v,'option','global');}
+ foreach(['en','ar'] as $lang)foreach(shades_json('global-'.$lang.'.json') as $f){if(get_option('options_'.$f['name'],null)!==null)continue;$v=$f['default'];if($f['kind']==='u')$v=shades_resolve($v);if(in_array($f['kind'],['i','v'],true))$v=$media[str_replace('{{asset}}','',$v)]??0;shades_seed_field($f,$v,'option','global');}
  if(!get_option('shades_v66_configured')){
   update_option('show_on_front','page');update_option('page_on_front',$pages['en']['']);update_option('blogname','Shades Beach');update_option('blogdescription','');update_option('blog_public',0);update_option('permalink_structure','/%postname%/');
   $logo=shades_import_media('brand/logo-secondary-turquoise.svg');$white=shades_import_media('brand/logo-primary-white.svg');update_field('field_shades_logo',$logo,'option');update_field('field_shades_logo_white',$white,'option');set_theme_mod('custom_logo',$logo);update_field('field_shades_booking_enabled',false,'option');

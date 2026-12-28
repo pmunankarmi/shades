@@ -5,7 +5,9 @@
   "page_type": "",
   "title": "Privacy Policy | Shades Beach",
   "description": "Shades Beach is a premium beach club in Durrat Al Arous near Jeddah: day access, a hotel, chalets, glamping and memberships.",
-  "body_class": [],
+  "body_class": [
+    "no-mobcta"
+  ],
   "html_class": [
     "gf"
   ],

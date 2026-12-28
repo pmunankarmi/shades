@@ -5,7 +5,9 @@
   "page_type": "whats-on",
   "title": "What's on | Shades Beach",
   "description": "Upcoming events and weekly activations at Shades Beach.",
-  "body_class": [],
+  "body_class": [
+    "no-mobcta"
+  ],
   "html_class": [
     "gf"
   ],

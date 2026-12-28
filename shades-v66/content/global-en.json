@@ -27,7 +27,7 @@
     "name": "shades_global_en_42f60749f00c",
     "kind": "t",
     "default": "Hotel",
-    "label": "Site · span · Hotel"
+    "label": "ft · a · Hotel"
   },
   {
     "name": "shades_global_en_d789c040c967",
@@ -39,7 +39,7 @@
     "name": "shades_global_en_84140ae86761",
     "kind": "t",
     "default": "Glamping",
-    "label": "Site · span · Glamping"
+    "label": "ft · a · Glamping"
   },
   {
     "name": "shades_global_en_66a3407aaf1e",
@@ -117,7 +117,7 @@
     "name": "shades_global_en_8ee2a46da5a6",
     "kind": "t",
     "default": "Book now",
-    "label": "Site · span · Book now"
+    "label": "Site · p · Book now"
   },
   {
     "name": "shades_global_en_d79acaabe9bf",
@@ -315,7 +315,7 @@
     "name": "shades_global_en_46b469f57afb",
     "kind": "u",
     "default": "{{route:en:stay}}",
-    "label": "Link · {{t:shades_global_en_efb6079dcd64}}"
+    "label": "Link · {{t:shades_global_en_efb6079dcd64}} {{t:"
   },
   {
     "name": "shades_global_en_dca80ed53134",
@@ -754,5 +754,59 @@
     "kind": "u",
     "default": "{{route:ar:whats-on/jazz-night}}",
     "label": "Link · {{t:shades_global_en_f10477d7d747}}"
+  },
+  {
+    "name": "shades_global_en_8aaeeeb1eebe",
+    "kind": "t",
+    "default": "Hotel rooms, chalets and glamping.",
+    "label": "Site · span · Hotel rooms, chalets and glamping."
+  },
+  {
+    "name": "shades_global_en_41eb12104f83",
+    "kind": "i",
+    "default": "{{asset}}/img/hero-stay-1200.webp",
+    "label": "Image · launch-img"
+  },
+  {
+    "name": "shades_global_en_2401f0636506",
+    "kind": "u",
+    "default": "{{route:en:stay}}?type=villa-1",
+    "label": "Link · {{t:shades_global_en_1e1a24be9434}}"
+  },
+  {
+    "name": "shades_global_en_992ca6542dcd",
+    "kind": "u",
+    "default": "{{route:en:stay}}?type=chalet-1",
+    "label": "Link · {{t:shades_global_en_1e1a24be9434}}"
+  },
+  {
+    "name": "shades_global_en_010b287de4d7",
+    "kind": "u",
+    "default": "{{route:en:stay}}?type=glamp-1",
+    "label": "Link · {{t:shades_global_en_1e1a24be9434}}"
+  },
+  {
+    "name": "shades_global_en_53bccee3ec32",
+    "kind": "u",
+    "default": "{{route:en:stay}}?type=hotel-2",
+    "label": "Link · {{t:shades_global_en_6fa6e26c7d12}}"
+  },
+  {
+    "name": "shades_global_en_97410ddd251a",
+    "kind": "u",
+    "default": "{{route:en:stay}}?kind=hotel",
+    "label": "Link · {{t:shades_global_en_adf93edb881d}}"
+  },
+  {
+    "name": "shades_global_en_f0e08018f280",
+    "kind": "u",
+    "default": "{{route:en:stay}}?type=hotel-1",
+    "label": "Link · {{t:shades_global_en_6fa6e26c7d12}}"
+  },
+  {
+    "name": "shades_global_en_16fd2c42aa90",
+    "kind": "u",
+    "default": "{{route:en:stay}}?type=hotel-3",
+    "label": "Link · {{t:shades_global_en_6fa6e26c7d12}}"
   }
 ]

@@ -5,7 +5,9 @@
   "page_type": "about",
   "title": "عن شيدز بيتش | شيدز بيتش",
   "description": "أول نادٍ شاطئي في المملكة العربية السعودية، على شواطئ درة العروس بالقرب من جدة.",
-  "body_class": [],
+  "body_class": [
+    "no-mobcta"
+  ],
   "html_class": [],
   "fields": [
     {
@@ -159,12 +161,6 @@
       "label": "sec sec-sand · span · اعرض مسار الوصول"
     },
     {
-      "name": "shades_text_26",
-      "kind": "t",
-      "default": "تواصل معنا",
-      "label": "sec sec-sand · span · تواصل معنا"
-    },
-    {
       "name": "shades_text_27",
       "kind": "t",
       "default": "شيدز بيتش",
@@ -187,18 +183,6 @@
       "kind": "t",
       "default": "تبدأ هنا.",
       "label": "cta · h2 · تبدأ هنا."
-    },
-    {
-      "name": "shades_text_31",
-      "kind": "t",
-      "default": "احجز زيارة ليوم واحد",
-      "label": "cta · span · احجز زيارة ليوم واحد"
-    },
-    {
-      "name": "shades_text_32",
-      "kind": "t",
-      "default": "استكشف العضويات",
-      "label": "cta · span · استكشف العضويات"
     },
     {
       "name": "shades_image_1",
@@ -237,12 +221,6 @@
       "label": "Link · {{t:shades_text_25}}"
     },
     {
-      "name": "shades_link_2",
-      "kind": "u",
-      "default": "{{route:ar:contact}}",
-      "label": "Link · {{t:shades_text_26}}"
-    },
-    {
       "name": "shades_image_6",
       "kind": "i",
       "default": "{{asset}}/img/DSC06543-1200.webp",
@@ -255,16 +233,10 @@
       "label": "Image · Page image"
     },
     {
-      "name": "shades_link_3",
-      "kind": "u",
-      "default": "{{route:ar:visit}}",
-      "label": "Link · {{t:shades_text_31}}"
-    },
-    {
-      "name": "shades_link_4",
-      "kind": "u",
-      "default": "{{route:ar:memberships}}",
-      "label": "Link · {{t:shades_text_32}}"
+      "name": "shades_text_33",
+      "kind": "t",
+      "default": "احجز الآن",
+      "label": "cta · span · احجز الآن"
     }
   ]
 }

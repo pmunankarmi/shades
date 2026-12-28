@@ -17,6 +17,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Install test dependencies
+        run: npm ci --ignore-scripts
       - name: PHP and JavaScript syntax
         run: |
           find shades-v66 tests -name '*.php' -print0 | xargs -0 -n1 php -l
@@ -28,6 +30,7 @@ jobs:
           node tests/membership-test.cjs
           node tests/confirmation-test.cjs
           node tests/stay-flow-test.cjs
+          node tests/stay-v71-test.cjs
           node tests/hotel-bridge-test.cjs
           node tests/booking-errors-test.cjs
           python3 tests/layout-test.py

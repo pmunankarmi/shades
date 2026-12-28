@@ -243,12 +243,6 @@
       "label": "Image · شاليه بغرفتي نوم"
     },
     {
-      "name": "shades_link_4",
-      "kind": "u",
-      "default": "{{route:ar:book/stay}}?type=villa-1",
-      "label": "Link · {{t:shades_text_25}}"
-    },
-    {
       "name": "shades_link_5",
       "kind": "u",
       "default": "{{route:ar:refund-policy}}",
@@ -277,6 +271,12 @@
       "kind": "i",
       "default": "{{asset}}/img/DSC06525-1200.webp",
       "label": "Image · أكواخ التخييم الفاخر"
+    },
+    {
+      "name": "shades_link_8",
+      "kind": "u",
+      "default": "{{route:ar:stay}}?type=villa-1",
+      "label": "Link · {{t:shades_text_25}}"
     }
   ]
 }

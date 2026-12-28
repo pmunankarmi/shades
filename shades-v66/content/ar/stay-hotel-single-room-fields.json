@@ -165,12 +165,6 @@
       "label": "Image · غرفة فردية"
     },
     {
-      "name": "shades_link_4",
-      "kind": "u",
-      "default": "{{route:ar:book/stay}}?type=hotel-1",
-      "label": "Link · {{t:shades_text_12}}"
-    },
-    {
       "name": "shades_link_5",
       "kind": "u",
       "default": "{{route:ar:refund-policy}}",
@@ -199,6 +193,12 @@
       "kind": "i",
       "default": "{{asset}}/img/hotel-triple-1200.webp",
       "label": "Image · غرفة ثلاثية"
+    },
+    {
+      "name": "shades_link_8",
+      "kind": "u",
+      "default": "{{route:ar:stay}}?type=hotel-1",
+      "label": "Link · {{t:shades_text_12}}"
     }
   ]
 }

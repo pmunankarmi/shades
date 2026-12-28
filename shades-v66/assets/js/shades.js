@@ -112,6 +112,23 @@
   var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) { es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); } }); }, { rootMargin: '0px 0px -8% 0px' }) : null;
   $$('.rv,.mask').forEach(function (x) { if (io) io.observe(x); else x.classList.add('is-in'); });
 
+  /* ---- moving photos: the photo is there first, its film comes in over it, and runs only while it is on screen ---- */
+  $$('video[data-film]').forEach(function (v) {
+    var c = navigator.connection || {};
+    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches || c.saveData) return; /* the photo stays */
+    var on = false;
+    function play() { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+    v.muted = true;
+    v.addEventListener('playing', function () { v.classList.add('is-on'); });
+    v.addEventListener('canplay', function () { if (on) play(); });
+    var near = new IntersectionObserver(function (es) {
+      if (!es[es.length - 1].isIntersecting) return; near.disconnect();
+      var b = v.getBoundingClientRect(); v.src = v.getAttribute(b.width / b.height <= .8 ? 'data-film-phone' : 'data-film'); /* the tall one is cut for phones */
+    }, { rootMargin: '700px 0px' });
+    near.observe(v);
+    new IntersectionObserver(function (es) { on = es[es.length - 1].isIntersecting; if (!v.src) return; if (on) play(); else v.pause(); }).observe(v);
+  });
+
   /* ---- sun indicator (desktop, subtle) ---- */
   (function () {
     var s = $('.sun-dot'); if (!s) return;
@@ -186,9 +203,9 @@
     var self = this, rows;
     var descs = isAr ? { ladies: '19 سنة فأكثر', gentlemen: '19 سنة فأكثر', couples: 'سيدة ورجل', youngAdults: 'من 11 إلى 18 سنة', kids: 'من 3 إلى 10 سنوات', householdAssistants: 'العمالة المنزلية ومربّيات الأطفال' }
                      : { ladies: '19 and over', gentlemen: '19 and over', couples: 'One lady and one gentleman', youngAdults: '11 to 18 years', kids: '3 to 10 years', householdAssistants: 'Helpers and nannies' };
-    if (this.kind === 'stay') rows = [{ k: 'guests', label: isAr ? 'الضيوف' : 'Guests', desc: API.stayType(this.o.type) && API.isRequestOnly(this.o.type) ? L(API.stayType(this.o.type).name) : (isAr ? 'يسمح النظام حاليًا بضيفين كحد أقصى لكل حجز' : 'Up to 2 per reservation on the current system'), max: API.maxGuests(this.o.type), min: 1 }];
+    if (this.kind === 'stay') rows = [{ k: 'guests', label: isAr ? 'الضيوف' : 'Guests', desc: this.o.desc || (API.stayType(this.o.type) && API.isRequestOnly(this.o.type) ? L(API.stayType(this.o.type).name) : (isAr ? 'يسمح النظام حاليًا بضيفين كحد أقصى لكل حجز' : 'Up to 2 per reservation on the current system')), max: this.o.max || API.maxGuests(this.o.type), min: 1 }];
     else rows = CATS.map(function (k) { return { k: k, label: I[k], desc: descs[k], max: 20, min: 0 }; });
-    var max = this.kind === 'stay' ? API.maxGuests(this.o.type) : (D.site.booking.max_guests_per_visit || 20);
+    var max = this.kind === 'stay' ? (this.o.max || API.maxGuests(this.o.type)) : (D.site.booking.max_guests_per_visit || 20);
     var tot = this.kind === 'stay' ? (this.counts.guests || 0) : total(this.counts);
     var h = rows.map(function (r) {
       var v = self.counts[r.k] || 0, addMore = self.kind === 'stay' ? v < r.max : (tot + (r.k === 'couples' ? 2 : 1)) <= max;
@@ -211,16 +228,16 @@
   }
 
   /* ---- pickers as sheets ---- */
-  function pickDate(mode, selected, nights, onPick, title, type, guests) {
+  function pickDate(mode, selected, nights, onPick, title, type, guests, note) {
     var wrap = document.createElement('div');
-    wrap.innerHTML = '<div class="sheet-h"><h3>' + esc(title || I.selectDate) + '</h3><button type="button" class="tool tool-ic" data-sheet-close aria-label="' + I.close + '"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="cal" data-cal></div>' + (mode === 'stay' ? '<p class="tiny muted" style="margin-top:12px">' + (API.isRequestOnly(type) ? (isAr ? 'اختر أي تاريخ، وسنؤكّد لك حجز الغرفة عبر البريد الإلكتروني.' : 'Pick any date. Shades confirms the room by email.') : isAr ? 'التواريخ المتاحة تأتي من نظام الحجز للإقامة المختارة.' : 'Dates shown as available come from the booking service for the selected stay.') + '</p>' : '');
+    wrap.innerHTML = '<div class="sheet-h"><h3>' + esc(title || I.selectDate) + '</h3><button type="button" class="tool tool-ic" data-sheet-close aria-label="' + I.close + '"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="cal" data-cal></div>' + (mode === 'stay' ? '<p class="tiny muted" style="margin-top:12px">' + (note ? esc(note) : API.isRequestOnly(type) ? (isAr ? 'اختر أي تاريخ، وسنؤكّد لك حجز الغرفة عبر البريد الإلكتروني.' : 'Pick any date. Shades confirms the room by email.') : isAr ? 'التواريخ المتاحة تأتي من نظام الحجز للإقامة المختارة.' : 'Dates shown as available come from the booking service for the selected stay.') + '</p>' : '');
     openSheet(wrap);
     new Calendar($('[data-cal]', wrap), { mode: mode, type: type, guests: guests, selected: selected, nights: nights, onSelect: function (iso) { setTimeout(function () { closeSheet(); onPick(iso); }, 160); } });
   }
-  function pickGuests(kind, counts, onDone, title, type) {
+  function pickGuests(kind, counts, onDone, title, type, limit) {
     var wrap = document.createElement('div'), st;
     wrap.innerHTML = '<div class="sheet-h"><h3>' + esc(title || (isAr ? 'الضيوف' : 'Guests')) + '</h3><button type="button" class="tool tool-ic" data-sheet-close aria-label="' + I.close + '"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div data-stp></div><div class="sheet-foot"><button type="button" class="btn btn-dark btn-block" data-done><span>' + I.done + '</span></button></div>';
-    st = new GuestStepper($('[data-stp]', wrap), counts, { kind: kind, type: type });
+    st = new GuestStepper($('[data-stp]', wrap), counts, Object.assign({ kind: kind, type: type }, limit && typeof limit === 'object' ? limit : {}));
     $('[data-done]', wrap).addEventListener('click', function () { closeSheet(); onDone(st.counts); });
     openSheet(wrap, function () { onDone(st.counts); });
   }

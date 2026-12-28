@@ -6,7 +6,7 @@ root=Path(__file__).resolve().parents[1];source=root/'shades-v66'
 header=(source/'style.css').read_text();version=re.search(r'^Version:\s*(\d+\.\d+\.\d+)$',header,re.M).group(1)
 if len(sys.argv)>1 and sys.argv[1].removeprefix('v')!=version:raise SystemExit('Theme version does not match requested release')
 output=root/'dist';output.mkdir(exist_ok=True);target=output/'shades-v66.zip'
-allowed={'.php','.css','.js','.html','.json','.svg','.png','.jpg','.jpeg','.webp','.gif','.woff','.woff2','.ttf','.otf','.pdf','.md','.txt'}
+allowed={'.php','.css','.js','.html','.json','.svg','.png','.jpg','.jpeg','.webp','.gif','.woff','.woff2','.ttf','.otf','.pdf','.md','.txt','.mp4'}
 with zipfile.ZipFile(target,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as archive:
  for path in sorted(source.rglob('*')):
   relative=path.relative_to(source)

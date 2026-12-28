@@ -130,7 +130,32 @@ function shades_stay_cards($lang,$group=''){
 }
 function shades_stay_term($group,$lang){$terms=get_option('shades_stay_terms',[]);return (int)($terms[$lang][$group]??0);}
 
+// Read the same translated native Stay entries for booking cards and their summaries.
+function shades_booking_stay_posts($lang){
+ static $cache=[];if(isset($cache[$lang]))return $cache[$lang];$cache[$lang]=[];
+ if(!get_option('shades_content_migrated'))return $cache[$lang];
+ foreach(get_posts(['post_type'=>'shades_stay','post_status'=>'publish','numberposts'=>-1,'lang'=>$lang,'orderby'=>['menu_order'=>'ASC','ID'=>'ASC'],'suppress_filters'=>false]) as $post){
+  $type=get_post_meta($post->ID,'shades_stay_booking_type',true);if(isset(shades_stay_catalog()[$type])&&!isset($cache[$lang][$type]))$cache[$lang][$type]=$post;
+ }
+ return $cache[$lang];
+}
+function shades_booking_stay_items($items,$lang){
+ $posts=shades_booking_stay_posts($lang);foreach($items as &$item)if(isset($posts[$item['id']]))$item['name'][$lang]=wp_strip_all_tags(get_the_title($posts[$item['id']]));unset($item);return $items;
+}
+function shades_booking_stay_cards($html,$lang){
+ $posts=shades_booking_stay_posts($lang);if(!$posts)return $html;
+ return preg_replace_callback('~<article\b[^>]*data-bk-card="([^"]+)"[^>]*>.*?</article>~s',function($m)use($posts){
+  $post=$posts[$m[1]]??null;if(!$post)return $m[0];$card=$m[0];$title=get_the_title($post);
+  $card=preg_replace_callback('~<h3>.*?</h3>~s',function()use($title){return '<h3>'.esc_html($title).'</h3>';},$card,1);
+  $image=get_the_post_thumbnail($post->ID,'large',['loading'=>'lazy','decoding'=>'async']);
+  if($image)$card=preg_replace_callback('~(<div class="bk-img">).*?(</div>)~s',function($im)use($image){return $im[1].$image.$im[2];},$card,1);
+  $card=preg_replace_callback('~<a\b[^>]*class="[^"]*bk-more[^"]*"[^>]*>~',function($a)use($post,$title){$link=preg_replace('~href="[^"]*"~','href="'.esc_url(get_permalink($post)).'"',$a[0]);return preg_replace('~aria-label="[^"]*"~','aria-label="'.esc_attr($title).'"',$link);},$card,1);
+  return preg_replace_callback('~<button\b[^>]*class="bk-pick"[^>]*>~',function($a)use($title){return preg_replace_callback('~aria-label="[^"]*"~',function()use($title){return 'aria-label="'.esc_attr($title).'"';},$a[0]);},$card,1);
+ },$html);
+}
+
 function shades_content_template($html,$id,$route,$lang){
+ if($route==='stay')$html=shades_booking_stay_cards($html,$lang);
  if(is_singular('shades_stay')&&!isset(shades_stay_catalog()[get_post_meta($id,'shades_stay_booking_type',true)])){
   $post=get_post($id);$body='<main id="main"><section class="sec"><div class="wrap"><h1 class="display">'.esc_html(get_the_title($post)).'</h1>'.get_the_post_thumbnail($id,'large').'<p>'.esc_html(get_the_excerpt($post)).'</p></div></section></main>';
   return preg_replace_callback('~<main\b[^>]*>.*?</main>~s',function()use($body){return $body;},$html,1);

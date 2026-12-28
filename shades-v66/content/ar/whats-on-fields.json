@@ -5,7 +5,9 @@
   "page_type": "whats-on",
   "title": "الفعاليات | شيدز بيتش",
   "description": "اكتشف الفعاليات المقبلة والأنشطة الأسبوعية في شيدز بيتش.",
-  "body_class": [],
+  "body_class": [
+    "no-mobcta"
+  ],
   "html_class": [],
   "fields": [
     {

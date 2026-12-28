@@ -29,6 +29,7 @@ function setup(enabled=true,defer=false){
   assert.equal(delayed.api.reviewed[kind],null);delayed.waiting[1](300);await latest;delayed.waiting[0](230);await first;
   assert.equal(delayed.api.reviewed[kind].totalWithTaxes,300,'late older quote cannot overwrite reviewed '+kind+' price');assert.equal(delayed.calls.filter(c=>c[0]==='create').length,0);
  }
+ const previews=setup();await previews.api.getStayPrice('glamp-1','2027-01-04','2027-01-05',null,2);previews.setTotal(400);await previews.api.peekStayPrice('villa-1','2027-01-04','2027-01-05',null,2);assert.equal(previews.api.reviewed.stay.totalWithTaxes,230,'card preview must not change the selected reviewed price');
  await assert.rejects(setup(false).api.createVisit(visit),/not enabled/);
  console.log('Passed: ZIP form payloads, 3-night quote rendering, price-change consent, uncertain submission protection, disabled integration. Mock connector only; no network requests.');
 })();

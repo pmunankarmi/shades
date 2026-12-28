@@ -27,12 +27,6 @@
       "label": "hero hero-sub acc-stay ht-hero · span · احجز إقامتك"
     },
     {
-      "name": "shades_text_25",
-      "kind": "t",
-      "default": "اكتشف شيدز",
-      "label": "hero hero-sub acc-stay ht-hero · span · اكتشف شيدز"
-    },
-    {
       "name": "shades_text_26",
       "kind": "t",
       "default": "استيقظ بجوار البحر، واستمتع بأشعة الشمس، واكتشف مكانًا يجعل لكل لحظة طابعًا خاصًا.",
@@ -141,12 +135,6 @@
       "label": "rooms · p · سواء كنت تستعد لمغامرة جديدة أو تسترخي بعد يو"
     },
     {
-      "name": "shades_text_44",
-      "kind": "t",
-      "default": "اكتشف غرفنا",
-      "label": "rooms · span · اكتشف غرفنا"
-    },
-    {
       "name": "shades_text_4",
       "kind": "t",
       "default": "الفندق",
@@ -169,12 +157,6 @@
       "kind": "t",
       "default": "السعر عند الطلب",
       "label": "rooms · b · السعر عند الطلب"
-    },
-    {
-      "name": "shades_text_8",
-      "kind": "t",
-      "default": "احجز هذه الغرفة",
-      "label": "rooms · span · احجز هذه الغرفة"
     },
     {
       "name": "shades_text_9",
@@ -207,12 +189,6 @@
       "label": "rooms · b · السعر عند الطلب"
     },
     {
-      "name": "shades_text_14",
-      "kind": "t",
-      "default": "احجز هذه الغرفة",
-      "label": "rooms · span · احجز هذه الغرفة"
-    },
-    {
       "name": "shades_text_15",
       "kind": "t",
       "default": "التفاصيل",
@@ -241,12 +217,6 @@
       "kind": "t",
       "default": "السعر عند الطلب",
       "label": "rooms · b · السعر عند الطلب"
-    },
-    {
-      "name": "shades_text_20",
-      "kind": "t",
-      "default": "احجز هذه الغرفة",
-      "label": "rooms · span · احجز هذه الغرفة"
     },
     {
       "name": "shades_text_21",
@@ -291,12 +261,6 @@
       "label": "ht-chapters · p · من هدوء الصباح إلى لحظات الغروب التي لا تُنسى"
     },
     {
-      "name": "shades_text_50",
-      "kind": "t",
-      "default": "اكتشف شاطئ شيدز",
-      "label": "ht-chapters · span · اكتشف شاطئ شيدز"
-    },
-    {
       "name": "shades_text_51",
       "kind": "t",
       "default": "المأكولات والمشروبات",
@@ -333,12 +297,6 @@
       "label": "ht-chapters · p · تأتي من أجل النكهات… وتبقى من أجل الأجواء."
     },
     {
-      "name": "shades_text_57",
-      "kind": "t",
-      "default": "اكتشف المطعم",
-      "label": "ht-chapters · span · اكتشف المطعم"
-    },
-    {
       "name": "shades_text_58",
       "kind": "t",
       "default": "الترفيه والتجارب",
@@ -367,12 +325,6 @@
       "kind": "t",
       "default": "سواء كنت تبحث عن الحيوية أو الهدوء أو لحظات قيّمة مع من تحب، ستجد دائمًا المزيد لتكتشفه في شيدز.",
       "label": "ht-chapters · p · سواء كنت تبحث عن الحيوية أو الهدوء أو لحظات ق"
-    },
-    {
-      "name": "shades_text_63",
-      "kind": "t",
-      "default": "اكتشف التجارب",
-      "label": "ht-chapters · span · اكتشف التجارب"
     },
     {
       "name": "shades_text_64",
@@ -439,12 +391,6 @@
       "kind": "t",
       "default": "عطلتك المثالية أقرب مما تتخيل.",
       "label": "sec ht-offers · p · عطلتك المثالية أقرب مما تتخيل."
-    },
-    {
-      "name": "shades_text_75",
-      "kind": "t",
-      "default": "اكتشف عروضنا الخاصة",
-      "label": "sec ht-offers · span · اكتشف عروضنا الخاصة"
     },
     {
       "name": "shades_text_76",
@@ -582,7 +528,7 @@
       "name": "shades_text_98",
       "kind": "t",
       "default": "تواصل معنا",
-      "label": "sec ht-contact · span · تواصل معنا"
+      "label": "sec ht-contact · a · تواصل معنا"
     },
     {
       "name": "shades_text_99",
@@ -615,18 +561,6 @@
       "label": "Image · تسجيل الوصول في استقبال شيدز بيتش"
     },
     {
-      "name": "shades_link_13",
-      "kind": "u",
-      "default": "{{route:ar:book/stay}}?kind=hotel",
-      "label": "Link · {{t:shades_text_3}}"
-    },
-    {
-      "name": "shades_link_14",
-      "kind": "u",
-      "default": "{{route:ar:}}",
-      "label": "Link · {{t:shades_text_4}}"
-    },
-    {
       "name": "shades_image_5",
       "kind": "i",
       "default": "{{asset}}/img/hotel-lobby-1200.webp",
@@ -637,12 +571,6 @@
       "kind": "i",
       "default": "{{asset}}/img/t-2300-1200.webp",
       "label": "Image · نزهة مسائية بين الحدائق"
-    },
-    {
-      "name": "shades_link_15",
-      "kind": "u",
-      "default": "#room-list",
-      "label": "Link · {{t:shades_text_23}}"
     },
     {
       "name": "shades_link_1",
@@ -660,19 +588,13 @@
       "name": "shades_link_2",
       "kind": "u",
       "default": "{{route:ar:stay/hotel/single-room}}",
-      "label": "Link · {{t:shades_text_25}}"
-    },
-    {
-      "name": "shades_link_3",
-      "kind": "u",
-      "default": "{{route:ar:book/stay}}?type=hotel-1",
-      "label": "Link · {{t:shades_text_28}}"
+      "label": "Link · {{t:shades_text_23}}"
     },
     {
       "name": "shades_link_4",
       "kind": "u",
       "default": "{{route:ar:stay/hotel/single-room}}",
-      "label": "Link · {{t:shades_text_29}}"
+      "label": "Link · {{t:shades_text_26}}"
     },
     {
       "name": "shades_link_5",
@@ -690,19 +612,13 @@
       "name": "shades_link_6",
       "kind": "u",
       "default": "{{route:ar:stay/hotel/double-room}}",
-      "label": "Link · {{t:shades_text_31}}"
-    },
-    {
-      "name": "shades_link_7",
-      "kind": "u",
-      "default": "{{route:ar:book/stay}}?type=hotel-2",
-      "label": "Link · {{t:shades_text_34}}"
+      "label": "Link · {{t:shades_text_28}}"
     },
     {
       "name": "shades_link_8",
       "kind": "u",
       "default": "{{route:ar:stay/hotel/double-room}}",
-      "label": "Link · {{t:shades_text_35}}"
+      "label": "Link · {{t:shades_text_31}}"
     },
     {
       "name": "shades_link_9",
@@ -720,19 +636,13 @@
       "name": "shades_link_10",
       "kind": "u",
       "default": "{{route:ar:stay/hotel/triple-room}}",
-      "label": "Link · {{t:shades_text_37}}"
-    },
-    {
-      "name": "shades_link_11",
-      "kind": "u",
-      "default": "{{route:ar:book/stay}}?type=hotel-3",
-      "label": "Link · {{t:shades_text_40}}"
+      "label": "Link · {{t:shades_text_33}}"
     },
     {
       "name": "shades_link_12",
       "kind": "u",
       "default": "{{route:ar:stay/hotel/triple-room}}",
-      "label": "Link · {{t:shades_text_41}}"
+      "label": "Link · {{t:shades_text_36}}"
     },
     {
       "name": "shades_image_7",
@@ -741,34 +651,16 @@
       "label": "Image · ضيوف يتمشّون على شاطئ شيدز"
     },
     {
-      "name": "shades_link_16",
-      "kind": "u",
-      "default": "{{route:ar:experience}}#beach",
-      "label": "Link · {{t:shades_text_48}}"
-    },
-    {
       "name": "shades_image_8",
       "kind": "i",
       "default": "{{asset}}/img/ev-food-1200.webp",
       "label": "Image · الغداء في المطعم"
     },
     {
-      "name": "shades_link_17",
-      "kind": "u",
-      "default": "{{route:ar:experience}}#fnb",
-      "label": "Link · {{t:shades_text_55}}"
-    },
-    {
       "name": "shades_image_9",
       "kind": "i",
       "default": "{{asset}}/img/f-pool-1200.webp",
       "label": "Image · ضيوف في المسبح"
-    },
-    {
-      "name": "shades_link_18",
-      "kind": "u",
-      "default": "{{route:ar:experience}}",
-      "label": "Link · {{t:shades_text_61}}"
     },
     {
       "name": "shades_image_10",
@@ -780,13 +672,7 @@
       "name": "shades_link_19",
       "kind": "u",
       "default": "{{route:ar:contact}}#message",
-      "label": "Link · {{t:shades_text_67}}"
-    },
-    {
-      "name": "shades_link_20",
-      "kind": "u",
-      "default": "{{route:ar:whats-on}}",
-      "label": "Link · {{t:shades_text_73}}"
+      "label": "Link · {{t:shades_text_59}}"
     },
     {
       "name": "shades_image_11",
@@ -795,16 +681,22 @@
       "label": "Image · Page image"
     },
     {
-      "name": "shades_link_21",
-      "kind": "u",
-      "default": "{{route:ar:book/stay}}?type=hotel-2",
-      "label": "Link · {{t:shades_text_91}}"
-    },
-    {
       "name": "shades_link_22",
       "kind": "u",
       "default": "{{route:ar:contact}}",
-      "label": "Link · {{t:shades_text_96}}"
+      "label": "Link · {{t:shades_text_87}}"
+    },
+    {
+      "name": "shades_link_23",
+      "kind": "u",
+      "default": "{{route:ar:stay}}?kind=hotel",
+      "label": "Link · {{t:shades_text_3}}"
+    },
+    {
+      "name": "shades_link_24",
+      "kind": "u",
+      "default": "{{route:ar:stay}}?type=hotel-2",
+      "label": "Link · {{t:shades_text_82}}"
     }
   ]
 }

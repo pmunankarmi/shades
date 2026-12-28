@@ -1,7 +1,7 @@
 {
   "lang": "en",
   "dir": "ltr",
-  "buildDate": "2026-12-22",
+  "buildDate": "2026-12-28",
   "site": {
     "contact": {
       "phone": "+966549028080",
@@ -829,7 +829,7 @@
     "chalet-1": "{{route:en:stay/chalets/single-bedroom}}",
     "villa-1": "{{route:en:stay/chalets/double-bedroom}}",
     "glamp-1": "{{route:en:stay/glamping}}",
-    "book-stay": "{{route:en:book/stay}}",
+    "book-stay": "{{route:en:stay}}",
     "memberships": "{{route:en:memberships}}",
     "join": "{{route:en:memberships/apply}}",
     "experience": "{{route:en:experience}}",

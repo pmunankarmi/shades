@@ -29,12 +29,6 @@
       "label": "hero hero-sub acc-membership · span · Belong."
     },
     {
-      "name": "shades_text_4",
-      "kind": "t",
-      "default": "See plans",
-      "label": "hero hero-sub acc-membership · span · See plans"
-    },
-    {
       "name": "shades_text_5",
       "kind": "t",
       "default": "Plans",
@@ -89,12 +83,6 @@
       "label": "plans · small · 1 year · One member. Your beach, your schedul"
     },
     {
-      "name": "shades_text_14",
-      "kind": "t",
-      "default": "SAR 12,000",
-      "label": "plans · span · SAR 12,000"
-    },
-    {
       "name": "shades_text_15",
       "kind": "t",
       "default": "for 1 year",
@@ -135,12 +123,6 @@
       "kind": "t",
       "default": "1 year · One member. Your beach, your schedule.",
       "label": "plans · small · 1 year · One member. Your beach, your schedul"
-    },
-    {
-      "name": "shades_text_22",
-      "kind": "t",
-      "default": "SAR 16,500",
-      "label": "plans · span · SAR 16,500"
     },
     {
       "name": "shades_text_23",
@@ -185,12 +167,6 @@
       "label": "plans · small · 6 months · One member. Your beach, your sched"
     },
     {
-      "name": "shades_text_30",
-      "kind": "t",
-      "default": "SAR 8,000",
-      "label": "plans · span · SAR 8,000"
-    },
-    {
       "name": "shades_text_31",
       "kind": "t",
       "default": "for 6 months",
@@ -231,12 +207,6 @@
       "kind": "t",
       "default": "1 year · For couples. Two members on one membership.",
       "label": "plans · small · 1 year · For couples. Two members on one memb"
-    },
-    {
-      "name": "shades_text_38",
-      "kind": "t",
-      "default": "SAR 24,000",
-      "label": "plans · span · SAR 24,000"
     },
     {
       "name": "shades_text_39",
@@ -281,12 +251,6 @@
       "label": "plans · small · 6 months · For couples. Two members on one me"
     },
     {
-      "name": "shades_text_46",
-      "kind": "t",
-      "default": "SAR 16,000",
-      "label": "plans · span · SAR 16,000"
-    },
-    {
       "name": "shades_text_47",
       "kind": "t",
       "default": "for 6 months",
@@ -329,12 +293,6 @@
       "label": "plans · small · 1 year · Up to four members. The whole crew, "
     },
     {
-      "name": "shades_text_54",
-      "kind": "t",
-      "default": "SAR 42,000",
-      "label": "plans · span · SAR 42,000"
-    },
-    {
       "name": "shades_text_55",
       "kind": "t",
       "default": "for 1 year",
@@ -375,12 +333,6 @@
       "kind": "t",
       "default": "6 months · Up to four members. The whole crew, all season.",
       "label": "plans · small · 6 months · Up to four members. The whole crew"
-    },
-    {
-      "name": "shades_text_62",
-      "kind": "t",
-      "default": "SAR 26,000",
-      "label": "plans · span · SAR 26,000"
     },
     {
       "name": "shades_text_63",
@@ -671,54 +623,6 @@
       "label": "compare · th · Price"
     },
     {
-      "name": "shades_text_111",
-      "kind": "t",
-      "default": "SAR 12,000",
-      "label": "compare · span · SAR 12,000"
-    },
-    {
-      "name": "shades_text_112",
-      "kind": "t",
-      "default": "SAR 16,500",
-      "label": "compare · span · SAR 16,500"
-    },
-    {
-      "name": "shades_text_113",
-      "kind": "t",
-      "default": "SAR 24,000",
-      "label": "compare · span · SAR 24,000"
-    },
-    {
-      "name": "shades_text_114",
-      "kind": "t",
-      "default": "SAR 42,000",
-      "label": "compare · span · SAR 42,000"
-    },
-    {
-      "name": "shades_text_115",
-      "kind": "t",
-      "default": "Apply",
-      "label": "compare · span · Apply"
-    },
-    {
-      "name": "shades_text_116",
-      "kind": "t",
-      "default": "Apply",
-      "label": "compare · span · Apply"
-    },
-    {
-      "name": "shades_text_117",
-      "kind": "t",
-      "default": "Apply",
-      "label": "compare · span · Apply"
-    },
-    {
-      "name": "shades_text_118",
-      "kind": "t",
-      "default": "Apply",
-      "label": "compare · span · Apply"
-    },
-    {
       "name": "shades_text_119",
       "kind": "t",
       "default": "6 months",
@@ -899,42 +803,6 @@
       "label": "compare · th · Price"
     },
     {
-      "name": "shades_text_149",
-      "kind": "t",
-      "default": "SAR 8,000",
-      "label": "compare · span · SAR 8,000"
-    },
-    {
-      "name": "shades_text_150",
-      "kind": "t",
-      "default": "SAR 16,000",
-      "label": "compare · span · SAR 16,000"
-    },
-    {
-      "name": "shades_text_151",
-      "kind": "t",
-      "default": "SAR 26,000",
-      "label": "compare · span · SAR 26,000"
-    },
-    {
-      "name": "shades_text_152",
-      "kind": "t",
-      "default": "Apply",
-      "label": "compare · span · Apply"
-    },
-    {
-      "name": "shades_text_153",
-      "kind": "t",
-      "default": "Apply",
-      "label": "compare · span · Apply"
-    },
-    {
-      "name": "shades_text_154",
-      "kind": "t",
-      "default": "Apply",
-      "label": "compare · span · Apply"
-    },
-    {
       "name": "shades_text_155",
       "kind": "t",
       "default": "Questions",
@@ -959,94 +827,46 @@
       "label": "Image · Friends by the pool at Shades Beach"
     },
     {
-      "name": "shades_link_1",
-      "kind": "u",
-      "default": "#plans",
-      "label": "Link · {{t:shades_text_4}}"
-    },
-    {
       "name": "shades_link_2",
       "kind": "u",
       "default": "{{route:en:memberships/apply}}?package=1",
-      "label": "Link · {{t:shades_text_19}}"
+      "label": "Link · {{t:shades_text_18}}"
     },
     {
       "name": "shades_link_3",
       "kind": "u",
       "default": "{{route:en:memberships/apply}}?package=11",
-      "label": "Link · {{t:shades_text_27}}"
+      "label": "Link · {{t:shades_text_26}}"
     },
     {
       "name": "shades_link_4",
       "kind": "u",
       "default": "{{route:en:memberships/apply}}?package=4",
-      "label": "Link · {{t:shades_text_35}}"
+      "label": "Link · {{t:shades_text_34}}"
     },
     {
       "name": "shades_link_5",
       "kind": "u",
       "default": "{{route:en:memberships/apply}}?package=2",
-      "label": "Link · {{t:shades_text_43}}"
+      "label": "Link · {{t:shades_text_42}}"
     },
     {
       "name": "shades_link_6",
       "kind": "u",
       "default": "{{route:en:memberships/apply}}?package=5",
-      "label": "Link · {{t:shades_text_51}}"
+      "label": "Link · {{t:shades_text_50}}"
     },
     {
       "name": "shades_link_7",
       "kind": "u",
       "default": "{{route:en:memberships/apply}}?package=3",
-      "label": "Link · {{t:shades_text_59}}"
+      "label": "Link · {{t:shades_text_58}}"
     },
     {
       "name": "shades_link_8",
       "kind": "u",
       "default": "{{route:en:memberships/apply}}?package=6",
-      "label": "Link · {{t:shades_text_67}}"
-    },
-    {
-      "name": "shades_link_9",
-      "kind": "u",
-      "default": "{{route:en:memberships/apply}}?package=1",
-      "label": "Link · {{t:shades_text_115}}"
-    },
-    {
-      "name": "shades_link_10",
-      "kind": "u",
-      "default": "{{route:en:memberships/apply}}?package=11",
-      "label": "Link · {{t:shades_text_116}}"
-    },
-    {
-      "name": "shades_link_11",
-      "kind": "u",
-      "default": "{{route:en:memberships/apply}}?package=2",
-      "label": "Link · {{t:shades_text_117}}"
-    },
-    {
-      "name": "shades_link_12",
-      "kind": "u",
-      "default": "{{route:en:memberships/apply}}?package=3",
-      "label": "Link · {{t:shades_text_118}}"
-    },
-    {
-      "name": "shades_link_13",
-      "kind": "u",
-      "default": "{{route:en:memberships/apply}}?package=4",
-      "label": "Link · {{t:shades_text_152}}"
-    },
-    {
-      "name": "shades_link_14",
-      "kind": "u",
-      "default": "{{route:en:memberships/apply}}?package=5",
-      "label": "Link · {{t:shades_text_153}}"
-    },
-    {
-      "name": "shades_link_15",
-      "kind": "u",
-      "default": "{{route:en:memberships/apply}}?package=6",
-      "label": "Link · {{t:shades_text_154}}"
+      "label": "Link · {{t:shades_text_66}}"
     }
   ]
 }

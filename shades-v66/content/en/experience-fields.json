@@ -5,7 +5,9 @@
   "page_type": "experience",
   "title": "The experience | Shades Beach",
   "description": "Beach, pool, padel, food, gazebo, hookah, entertainment, family and sunset at Shades Beach, Durrat Al Arous.",
-  "body_class": [],
+  "body_class": [
+    "no-mobcta"
+  ],
   "html_class": [
     "gf"
   ],
@@ -519,6 +521,12 @@
       "kind": "u",
       "default": "{{route:en:stay}}",
       "label": "Link · {{t:shades_text_54}}"
+    },
+    {
+      "name": "shades_text_55",
+      "kind": "t",
+      "default": "Book now",
+      "label": "cta · span · Book now"
     }
   ]
 }

@@ -16,25 +16,19 @@
       "name": "shades_text_1",
       "kind": "t",
       "default": "Monday to Saturday · 9:00 AM to 12:00 AM",
-      "label": "hero hero-sub acc-day · span · Monday to Saturday · 9:00 AM to 12:00 AM"
+      "label": "hero hero-sub hero-short acc-day · span · Monday to Saturday · 9:00 AM to 12:00 AM"
     },
     {
       "name": "shades_text_2",
       "kind": "t",
       "default": "Today looks",
-      "label": "hero hero-sub acc-day · span · Today looks"
+      "label": "hero hero-sub hero-short acc-day · span · Today looks"
     },
     {
       "name": "shades_text_3",
       "kind": "t",
       "default": "better from here.",
-      "label": "hero hero-sub acc-day · span · better from here."
-    },
-    {
-      "name": "shades_text_4",
-      "kind": "t",
-      "default": "Start booking",
-      "label": "hero hero-sub acc-day · span · Start booking"
+      "label": "hero hero-sub hero-short acc-day · span · better from here."
     },
     {
       "name": "shades_text_5",
@@ -325,28 +319,22 @@
       "label": "Image · Morning on the beach at Shades Beach"
     },
     {
-      "name": "shades_link_1",
-      "kind": "u",
-      "default": "#book",
-      "label": "Link · {{t:shades_text_4}}"
-    },
-    {
       "name": "shades_link_2",
       "kind": "u",
       "default": "https://www.google.com/maps/search/?api=1&query=Shades+Beach+Durrat+Al+Arous",
-      "label": "Link · {{t:shades_text_11}}"
+      "label": "Link · {{t:shades_text_10}}"
     },
     {
       "name": "shades_link_3",
       "kind": "u",
       "default": "{{route:en:terms}}",
-      "label": "Link · {{t:shades_text_49}}"
+      "label": "Link · {{t:shades_text_48}}"
     },
     {
       "name": "shades_link_4",
       "kind": "u",
       "default": "{{route:en:refund-policy}}",
-      "label": "Link · {{t:shades_text_51}}"
+      "label": "Link · {{t:shades_text_50}}"
     }
   ]
 }

@@ -29,12 +29,6 @@
       "label": "hero hero-sub acc-stay ht-hero · span · Book Your Stay"
     },
     {
-      "name": "shades_text_25",
-      "kind": "t",
-      "default": "Explore Shades",
-      "label": "hero hero-sub acc-stay ht-hero · span · Explore Shades"
-    },
-    {
       "name": "shades_text_26",
       "kind": "t",
       "default": "Wake up by the sea, embrace the sunshine and discover a place where every moment feels a little more special.",
@@ -143,12 +137,6 @@
       "label": "rooms · p · Whether you are waking up to a new adventure "
     },
     {
-      "name": "shades_text_44",
-      "kind": "t",
-      "default": "Explore Our Rooms",
-      "label": "rooms · span · Explore Our Rooms"
-    },
-    {
       "name": "shades_text_4",
       "kind": "t",
       "default": "Hotel",
@@ -171,12 +159,6 @@
       "kind": "t",
       "default": "Price on request",
       "label": "rooms · b · Price on request"
-    },
-    {
-      "name": "shades_text_8",
-      "kind": "t",
-      "default": "Book this room",
-      "label": "rooms · span · Book this room"
     },
     {
       "name": "shades_text_9",
@@ -209,12 +191,6 @@
       "label": "rooms · b · Price on request"
     },
     {
-      "name": "shades_text_14",
-      "kind": "t",
-      "default": "Book this room",
-      "label": "rooms · span · Book this room"
-    },
-    {
       "name": "shades_text_15",
       "kind": "t",
       "default": "Details",
@@ -243,12 +219,6 @@
       "kind": "t",
       "default": "Price on request",
       "label": "rooms · b · Price on request"
-    },
-    {
-      "name": "shades_text_20",
-      "kind": "t",
-      "default": "Book this room",
-      "label": "rooms · span · Book this room"
     },
     {
       "name": "shades_text_21",
@@ -293,12 +263,6 @@
       "label": "ht-chapters · p · From peaceful mornings to unforgettable sunse"
     },
     {
-      "name": "shades_text_50",
-      "kind": "t",
-      "default": "Discover Shades Beach",
-      "label": "ht-chapters · span · Discover Shades Beach"
-    },
-    {
       "name": "shades_text_51",
       "kind": "t",
       "default": "Dining",
@@ -335,12 +299,6 @@
       "label": "ht-chapters · p · Come for the flavours. Stay for the atmospher"
     },
     {
-      "name": "shades_text_57",
-      "kind": "t",
-      "default": "Explore Dining",
-      "label": "ht-chapters · span · Explore Dining"
-    },
-    {
       "name": "shades_text_58",
       "kind": "t",
       "default": "Leisure & Experience",
@@ -369,12 +327,6 @@
       "kind": "t",
       "default": "Whether you are seeking energy, tranquillity or meaningful moments with the people who matter most, there is always more to experience at Shades.",
       "label": "ht-chapters · p · Whether you are seeking energy, tranquillity "
-    },
-    {
-      "name": "shades_text_63",
-      "kind": "t",
-      "default": "Discover Experiences",
-      "label": "ht-chapters · span · Discover Experiences"
     },
     {
       "name": "shades_text_64",
@@ -441,12 +393,6 @@
       "kind": "t",
       "default": "Your next memorable escape is closer than you think.",
       "label": "sec ht-offers · p · Your next memorable escape is closer than you"
-    },
-    {
-      "name": "shades_text_75",
-      "kind": "t",
-      "default": "View Special Offers",
-      "label": "sec ht-offers · span · View Special Offers"
     },
     {
       "name": "shades_text_76",
@@ -584,7 +530,7 @@
       "name": "shades_text_98",
       "kind": "t",
       "default": "Get in Touch",
-      "label": "sec ht-contact · span · Get in Touch"
+      "label": "sec ht-contact · a · Get in Touch"
     },
     {
       "name": "shades_text_99",
@@ -617,18 +563,6 @@
       "label": "Image · Checking in at the Shades Beach reception"
     },
     {
-      "name": "shades_link_13",
-      "kind": "u",
-      "default": "{{route:en:book/stay}}?kind=hotel",
-      "label": "Link · {{t:shades_text_3}}"
-    },
-    {
-      "name": "shades_link_14",
-      "kind": "u",
-      "default": "{{route:en:}}",
-      "label": "Link · {{t:shades_text_4}}"
-    },
-    {
       "name": "shades_image_5",
       "kind": "i",
       "default": "{{asset}}/img/hotel-lobby-1200.webp",
@@ -639,12 +573,6 @@
       "kind": "i",
       "default": "{{asset}}/img/t-2300-1200.webp",
       "label": "Image · An evening walk through the gardens"
-    },
-    {
-      "name": "shades_link_15",
-      "kind": "u",
-      "default": "#room-list",
-      "label": "Link · {{t:shades_text_23}}"
     },
     {
       "name": "shades_link_1",
@@ -662,19 +590,13 @@
       "name": "shades_link_2",
       "kind": "u",
       "default": "{{route:en:stay/hotel/single-room}}",
-      "label": "Link · {{t:shades_text_25}}"
-    },
-    {
-      "name": "shades_link_3",
-      "kind": "u",
-      "default": "{{route:en:book/stay}}?type=hotel-1",
-      "label": "Link · {{t:shades_text_28}}"
+      "label": "Link · {{t:shades_text_23}}"
     },
     {
       "name": "shades_link_4",
       "kind": "u",
       "default": "{{route:en:stay/hotel/single-room}}",
-      "label": "Link · {{t:shades_text_29}}"
+      "label": "Link · {{t:shades_text_26}}"
     },
     {
       "name": "shades_link_5",
@@ -692,19 +614,13 @@
       "name": "shades_link_6",
       "kind": "u",
       "default": "{{route:en:stay/hotel/double-room}}",
-      "label": "Link · {{t:shades_text_31}}"
-    },
-    {
-      "name": "shades_link_7",
-      "kind": "u",
-      "default": "{{route:en:book/stay}}?type=hotel-2",
-      "label": "Link · {{t:shades_text_34}}"
+      "label": "Link · {{t:shades_text_28}}"
     },
     {
       "name": "shades_link_8",
       "kind": "u",
       "default": "{{route:en:stay/hotel/double-room}}",
-      "label": "Link · {{t:shades_text_35}}"
+      "label": "Link · {{t:shades_text_31}}"
     },
     {
       "name": "shades_link_9",
@@ -722,19 +638,13 @@
       "name": "shades_link_10",
       "kind": "u",
       "default": "{{route:en:stay/hotel/triple-room}}",
-      "label": "Link · {{t:shades_text_37}}"
-    },
-    {
-      "name": "shades_link_11",
-      "kind": "u",
-      "default": "{{route:en:book/stay}}?type=hotel-3",
-      "label": "Link · {{t:shades_text_40}}"
+      "label": "Link · {{t:shades_text_33}}"
     },
     {
       "name": "shades_link_12",
       "kind": "u",
       "default": "{{route:en:stay/hotel/triple-room}}",
-      "label": "Link · {{t:shades_text_41}}"
+      "label": "Link · {{t:shades_text_36}}"
     },
     {
       "name": "shades_image_7",
@@ -743,34 +653,16 @@
       "label": "Image · Guests walking on the beach at Shades"
     },
     {
-      "name": "shades_link_16",
-      "kind": "u",
-      "default": "{{route:en:experience}}#beach",
-      "label": "Link · {{t:shades_text_48}}"
-    },
-    {
       "name": "shades_image_8",
       "kind": "i",
       "default": "{{asset}}/img/ev-food-1200.webp",
       "label": "Image · Lunch at the restaurant"
     },
     {
-      "name": "shades_link_17",
-      "kind": "u",
-      "default": "{{route:en:experience}}#fnb",
-      "label": "Link · {{t:shades_text_55}}"
-    },
-    {
       "name": "shades_image_9",
       "kind": "i",
       "default": "{{asset}}/img/f-pool-1200.webp",
       "label": "Image · Guests in the pool"
-    },
-    {
-      "name": "shades_link_18",
-      "kind": "u",
-      "default": "{{route:en:experience}}",
-      "label": "Link · {{t:shades_text_61}}"
     },
     {
       "name": "shades_image_10",
@@ -782,13 +674,7 @@
       "name": "shades_link_19",
       "kind": "u",
       "default": "{{route:en:contact}}#message",
-      "label": "Link · {{t:shades_text_67}}"
-    },
-    {
-      "name": "shades_link_20",
-      "kind": "u",
-      "default": "{{route:en:whats-on}}",
-      "label": "Link · {{t:shades_text_73}}"
+      "label": "Link · {{t:shades_text_59}}"
     },
     {
       "name": "shades_image_11",
@@ -797,16 +683,22 @@
       "label": "Image · Page image"
     },
     {
-      "name": "shades_link_21",
-      "kind": "u",
-      "default": "{{route:en:book/stay}}?type=hotel-2",
-      "label": "Link · {{t:shades_text_91}}"
-    },
-    {
       "name": "shades_link_22",
       "kind": "u",
       "default": "{{route:en:contact}}",
-      "label": "Link · {{t:shades_text_96}}"
+      "label": "Link · {{t:shades_text_87}}"
+    },
+    {
+      "name": "shades_link_23",
+      "kind": "u",
+      "default": "{{route:en:stay}}?kind=hotel",
+      "label": "Link · {{t:shades_text_3}}"
+    },
+    {
+      "name": "shades_link_24",
+      "kind": "u",
+      "default": "{{route:en:stay}}?type=hotel-2",
+      "label": "Link · {{t:shades_text_82}}"
     }
   ]
 }
